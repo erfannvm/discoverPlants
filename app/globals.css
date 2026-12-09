@@ -5,14 +5,14 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #ccddff;
+  --background: #bfe7d2;
   --foreground: #171717;
 }
 
 /* Dark Mode: Text- und Hintergrundfarbe tauschen */
 .dark {
   --background: #171717;
-  --foreground: #ccddff;
+  --foreground: #bfe7d2;
 }
 
 @theme inline {
