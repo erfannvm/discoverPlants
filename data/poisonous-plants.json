@@ -1,0 +1,1771 @@
+[
+  {
+    "id": "aconitum-napellus",
+    "title": "Blauer Eisenhut",
+    "scientificTitle": "Aconitum napellus",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze"
+    ],
+    "toxicPartsText": "alle Pflanzenteile",
+    "toxins": "Aconitin (Alkaloid)",
+    "symptoms": "Kribbeln und Taubheitsgefühl im Mund, Übelkeit, Erbrechen, Unterkühlung, Herzrhythmusstörungen, Krämpfe, Herz- und Atemlähmung, Tod",
+    "picture": "/images/poisonous/aconitum-napellus.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Aconitum-napellus_4435.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Blauer Eisenhut",
+        "url": "https://de.wikipedia.org/wiki/Blauer_Eisenhut"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Schon in der Antike als Pfeil- und Mordgift bekannt; Aconitin kann auch über die Haut aufgenommen werden."
+  },
+  {
+    "id": "aethusa-cynapium",
+    "title": "Hundspetersilie",
+    "scientificTitle": "Aethusa cynapium",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze"
+    ],
+    "toxicPartsText": "alle Pflanzenteile",
+    "toxins": "Aethusin (Polyin)",
+    "symptoms": "Brennen im Mund, Übelkeit, Erbrechen, Durchfall, Krämpfe, Tod durch Atemlähmung",
+    "picture": "/images/poisonous/aethusa-cynapium.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Aethusa_cynapium_inflorescence.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Hundspetersilie",
+        "url": "https://de.wikipedia.org/wiki/Hundspetersilie"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Wird leicht mit Petersilie verwechselt; anders als diese riechen die zerriebenen Blätter unangenehm knoblauchartig."
+  },
+  {
+    "id": "arum-spp",
+    "title": "Aronstab",
+    "scientificTitle": "Arum spp.",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Ganze Pflanze"
+    ],
+    "toxicPartsText": "alle Pflanzenteile",
+    "toxins": "Oxalat, Saponin, Coniin (Alkaloid)",
+    "symptoms": "Übelkeit, Erbrechen, Durchfälle, Rötungen",
+    "picture": "/images/poisonous/arum-spp.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Arum_maculatum_0_700.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Gefleckter Aronstab",
+        "url": "https://de.wikipedia.org/wiki/Gefleckter_Aronstab"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Die leuchtend roten Beeren locken vor allem Kinder an; schon der Pflanzensaft reizt Haut und Schleimhäute."
+  },
+  {
+    "id": "atropa-belladonna",
+    "title": "Tollkirsche",
+    "scientificTitle": "Atropa belladonna",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Früchte & Beeren"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem Beeren",
+    "toxins": "Atropin (Alkaloid)",
+    "symptoms": "Gerötete, trockene Haut, stark erweiterte Pupillen, Herzrasen, Halluzinationen, Tobsucht, Schüttelkrämpfe, Tod",
+    "picture": "/images/poisonous/atropa-belladonna.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Flickr_-_don_macauley_-_Deadly_Nightshade.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Schwarze Tollkirsche",
+        "url": "https://de.wikipedia.org/wiki/Schwarze_Tollkirsche"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Der Name „belladonna“ (schöne Frau) erinnert daran, dass Frauen sich früher mit dem Saft die Pupillen weiteten; Atropin wird heute in der Augenheilkunde und als Gegengift eingesetzt."
+  },
+  {
+    "id": "brugmansia-spp",
+    "title": "Engelstrompete",
+    "scientificTitle": "Brugmansia spp.",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze"
+    ],
+    "toxicPartsText": "alle Pflanzenteile",
+    "toxins": "Scopolamin, Hyoscyamin (Alkaloide)",
+    "symptoms": "Bewusstseinsstörungen, Sedierung, Tod durch Herzversagen",
+    "picture": "/images/poisonous/brugmansia-spp.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:AngelTrumpet_Mounts_Asit.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Engelstrompeten",
+        "url": "https://de.wikipedia.org/wiki/Engelstrompeten"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Beliebte Kübelpflanze, die wegen ihrer halluzinogenen Wirkung immer wieder als Rauschmittel missbraucht wird – teils mit tödlichem Ausgang."
+  },
+  {
+    "id": "brunfelsia-pauciflora",
+    "title": "Brunfelsia",
+    "scientificTitle": "Brunfelsia pauciflora",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Wurzel & Knolle"
+    ],
+    "toxicPartsText": "Wurzel",
+    "toxins": "Brunfelsamidin (Alkaloid), Scopoletin (Cumarin-Derivat)",
+    "symptoms": "Erbrechen, Krämpfe, Atemlähmung",
+    "picture": "/images/poisonous/brunfelsia-pauciflora.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Brunfelsia_pauciflora_%28BG_Zurich%29-02.JPG",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Brunfelsia",
+        "url": "https://de.wikipedia.org/wiki/Brunfelsia"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Die Wurzel wird in Südamerika als traditionelles Heilmittel („Manacá“) verwendet; bei Hunden sind Vergiftungen mit Krampfanfällen beschrieben."
+  },
+  {
+    "id": "buxus-sempervirens",
+    "title": "Buchsbaum",
+    "scientificTitle": "Buxus sempervirens",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Blätter & Stängel"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem Blätter",
+    "toxins": "Cyclobuxin D (Alkaloid)",
+    "symptoms": "Übelkeit, Erbrechen, Durchfall, Krämpfe, Lähmungen, Tod durch Atemlähmung",
+    "picture": "/images/poisonous/buxus-sempervirens.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Buxus-sempervirens.JPG",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Gewöhnlicher Buchsbaum",
+        "url": "https://de.wikipedia.org/wiki/Gewöhnlicher_Buchsbaum"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Früher wurde Buchsbaum gegen Fieber und Rheuma verwendet; wegen seiner Giftigkeit gilt das heute als überholt."
+  },
+  {
+    "id": "chaerophyllum-temulum",
+    "title": "Taumel-Kälberkropf",
+    "scientificTitle": "Chaerophyllum temulum",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Blätter & Stängel"
+    ],
+    "toxicPartsText": "grüne Teile, auch als Heu",
+    "toxins": "Falcarinol (Polyin)",
+    "symptoms": "Schwindel, taumelnder Gang, Lähmungen",
+    "picture": "/images/poisonous/chaerophyllum-temulum.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:20140330Anthriscus_cerefolium1.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Hecken-Kälberkropf",
+        "url": "https://de.wikipedia.org/wiki/Hecken-Kälberkropf"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Der Name geht auf den taumelnden Gang zurück, den eine Vergiftung vor allem bei Weidetieren auslöst."
+  },
+  {
+    "id": "cicuta-virosa",
+    "title": "Wasserschierling",
+    "scientificTitle": "Cicuta virosa",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze"
+    ],
+    "toxicPartsText": "alle Pflanzenteile",
+    "toxins": "Cicutoxin (Polyin)",
+    "symptoms": "Übelkeit, Erbrechen, schwere Krampfanfälle, Tod durch Atemlähmung",
+    "picture": "/images/poisonous/cicuta-virosa.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Cicuta_virosa_002.JPG",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Wasserschierling",
+        "url": "https://de.wikipedia.org/wiki/Wasserschierling"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Gilt als eine der giftigsten Pflanzen Mitteleuropas; Vergiftungen entstehen meist, weil der Wurzelstock mit essbaren Wurzeln verwechselt wird."
+  },
+  {
+    "id": "colchicum-autumnale",
+    "title": "Herbstzeitlose",
+    "scientificTitle": "Colchicum autumnale",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Samen"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem Samen",
+    "toxins": "Colchicin (Alkaloid)",
+    "symptoms": "Brennen in Mund und Rachen, Übelkeit, Erbrechen, choleraartige Durchfälle, Tod durch Atemlähmung (tödliche Dosis 20–40 mg Colchicin)",
+    "picture": "/images/poisonous/colchicum-autumnale.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Colchicum_autumnale_ENBLA03.jpeg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Herbstzeitlose",
+        "url": "https://de.wikipedia.org/wiki/Herbstzeitlose"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Colchicin wird in niedriger Dosis bis heute gegen akute Gichtanfälle eingesetzt; die Blätter werden im Frühjahr leicht mit Bärlauch verwechselt."
+  },
+  {
+    "id": "conium-maculatum",
+    "title": "Gefleckter Schierling",
+    "scientificTitle": "Conium maculatum",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Samen"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem Samen",
+    "toxins": "Coniin (Alkaloid)",
+    "symptoms": "Aufsteigende Lähmung bis zum Atemstillstand bei erhaltenem Bewusstsein",
+    "picture": "/images/poisonous/conium-maculatum.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Conium_maculatum_Kiev2.JPG",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Gefleckter Schierling",
+        "url": "https://de.wikipedia.org/wiki/Gefleckter_Schierling"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Mit einem Schierlingsbecher wurde 399 v. Chr. der Philosoph Sokrates hingerichtet."
+  },
+  {
+    "id": "convallaria-majalis",
+    "title": "Maiglöckchen",
+    "scientificTitle": "Convallaria majalis",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Blätter & Stängel",
+      "Blüten",
+      "Früchte & Beeren"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem Blätter, Blüten und Beeren",
+    "toxins": "Convallatoxin (Cardenolid)",
+    "symptoms": "Übelkeit, Erbrechen, Durchfall, Herzrhythmusstörungen, Kreislaufkollaps, in hohen Dosen Tod",
+    "picture": "/images/poisonous/convallaria-majalis.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Lily_of_the_valley_777.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Maiglöckchen",
+        "url": "https://de.wikipedia.org/wiki/Maiglöckchen"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Maiglöckchen-Extrakte wurden früher bei Herzschwäche eingesetzt; die Blätter werden im Frühjahr mit Bärlauch verwechselt."
+  },
+  {
+    "id": "cyclamen-spp",
+    "title": "Alpenveilchen",
+    "scientificTitle": "Cyclamen spp.",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Wurzel & Knolle",
+      "Blätter & Stängel"
+    ],
+    "toxicPartsText": "Blätter, Knolle",
+    "toxins": "Cyclamin (Saponin)",
+    "symptoms": "Übelkeit, Erbrechen, Durchfall, Krämpfe, Schwindel, Kreislaufstörungen",
+    "picture": "/images/poisonous/cyclamen-spp.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Alpenveilchen_Messenien.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Alpenveilchen",
+        "url": "https://de.wikipedia.org/wiki/Alpenveilchen"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Am giftigsten ist die Knolle; sie wurde früher als Abführ- und Brechmittel verwendet."
+  },
+  {
+    "id": "daphne-mezereum",
+    "title": "Echter Seidelbast",
+    "scientificTitle": "Daphne mezereum",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Früchte & Beeren",
+      "Rinde & Holz"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem Beeren und Rinde",
+    "toxins": "Mezerein, Daphnetoxin (Diterpene)",
+    "symptoms": "Brennen und Blasen im Mund, Übelkeit, Erbrechen, Durchfall, Herz-Kreislauf-Störungen",
+    "picture": "/images/poisonous/daphne-mezereum.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Daphne_mezereum_003.JPG",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Echter Seidelbast",
+        "url": "https://de.wikipedia.org/wiki/Echter_Seidelbast"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Schon der Hautkontakt mit Saft oder Rinde kann Rötungen und Blasen auslösen; die Rinde wurde früher als hautreizendes Mittel verwendet."
+  },
+  {
+    "id": "datura-stramonium",
+    "title": "Stechapfel",
+    "scientificTitle": "Datura stramonium",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze"
+    ],
+    "toxicPartsText": "alle Pflanzenteile",
+    "toxins": "Atropin, Scopolamin (Alkaloide)",
+    "symptoms": "Mundtrockenheit, erweiterte Pupillen, Fieber, Herzrasen, Bewusstseinsstörungen, Halluzinationen",
+    "picture": "/images/poisonous/datura-stramonium.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Datura_stramonium_002.JPG",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Gemeiner Stechapfel",
+        "url": "https://de.wikipedia.org/wiki/Gemeiner_Stechapfel"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Wurde als Rauschmittel und in „Hexensalben“ verwendet; früher rauchte man die Blätter sogar in Asthmazigaretten."
+  },
+  {
+    "id": "delphinium-elatum",
+    "title": "Hoher Rittersporn",
+    "scientificTitle": "Delphinium elatum",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Ganze Pflanze"
+    ],
+    "toxicPartsText": "alle Pflanzenteile",
+    "toxins": "Elatin (Alkaloid)",
+    "symptoms": "Brennen im Mund, Übelkeit, Erbrechen, Durchfall, Muskelschwäche, Herzrhythmusstörungen, Atemlähmung",
+    "picture": "/images/poisonous/delphinium-elatum.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Delphinium-elatum-023.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Hoher Rittersporn",
+        "url": "https://de.wikipedia.org/wiki/Hoher_Rittersporn"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Die Alkaloide wirken ähnlich wie die des verwandten Eisenhuts; Vergiftungen betreffen vor allem Weidetiere."
+  },
+  {
+    "id": "digitalis-purpurea",
+    "title": "Roter Fingerhut",
+    "scientificTitle": "Digitalis purpurea",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Blätter & Stängel"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem Blätter",
+    "toxins": "Digitoxin (Cardenolid)",
+    "symptoms": "Übelkeit, Erbrechen, Herzrhythmusstörungen, Sehstörungen (Gelb-Grün-Sehen), Halluzinationen",
+    "picture": "/images/poisonous/digitalis-purpurea.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Digitalis_purpurea_003.JPG",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Roter Fingerhut",
+        "url": "https://de.wikipedia.org/wiki/Roter_Fingerhut"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Der Arzt William Withering beschrieb 1785 die Wirkung bei Herzschwäche; Digitalis-Glykoside werden bis heute als Herzmedikament eingesetzt."
+  },
+  {
+    "id": "dieffenbachia-spp",
+    "title": "Dieffenbachien",
+    "scientificTitle": "Dieffenbachia spp.",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Blätter & Stängel",
+      "Pflanzensaft"
+    ],
+    "toxicPartsText": "grüne Teile, vor allem Pflanzensaft",
+    "toxins": "Oxalsäure, Kalziumoxalatkristalle",
+    "symptoms": "Schmerzhafte Schwellung von Mund und Rachen, Hautreizung, Brechreiz, bei Verschlucken Herzrhythmusstörungen",
+    "picture": "/images/poisonous/dieffenbachia-spp.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Dieffenbachia_bauseii_a1.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Dieffenbachien",
+        "url": "https://de.wikipedia.org/wiki/Dieffenbachien"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Der englische Name „dumb cane“ (stummes Rohr) kommt daher, dass die Schwellung im Mund das Sprechen erschwert."
+  },
+  {
+    "id": "dryopteris-spp",
+    "title": "Wurmfarne",
+    "scientificTitle": "Dryopteris spp.",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Wurzel & Knolle"
+    ],
+    "toxicPartsText": "Wurzelstock (Rhizom)",
+    "toxins": "Thiaminase (Enzym), Filicin, Aspidin",
+    "symptoms": "Übelkeit, Erbrechen, Durchfall, Sehstörungen bis zur Erblindung, Krämpfe, Atemlähmung",
+    "picture": "/images/poisonous/dryopteris-spp.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Dryopteris_filix-mas1.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Echter Wurmfarn",
+        "url": "https://de.wikipedia.org/wiki/Echter_Wurmfarn"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Der Wurzelstock des Gewöhnlichen Wurmfarns war früher ein Mittel gegen Bandwürmer; dabei kam es immer wieder zu schweren Vergiftungen."
+  },
+  {
+    "id": "erysimum-cheiri",
+    "title": "Goldlack",
+    "scientificTitle": "Erysimum cheiri",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Samen"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem Samen",
+    "toxins": "Cheirotoxin (Herzglykosid)",
+    "symptoms": "Hautreizung, Herzrhythmusstörungen",
+    "picture": "/images/poisonous/erysimum-cheiri.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:20150414Erysimum_cheiri3.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Goldlack",
+        "url": "https://de.wikipedia.org/wiki/Goldlack"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Die Samen enthalten herzwirksame Glykoside ähnlich denen des Fingerhuts; Vergiftungen beim Menschen sind selten."
+  },
+  {
+    "id": "eschscholzia-californica",
+    "title": "Kalifornischer Mohn",
+    "scientificTitle": "Eschscholzia californica",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Ganze Pflanze"
+    ],
+    "toxicPartsText": "alle Pflanzenteile",
+    "toxins": "Isochinolin-Alkaloide (u. a. Californidin, Protopin)",
+    "symptoms": "Benommenheit, Schläfrigkeit, Übelkeit",
+    "picture": "/images/poisonous/eschscholzia-californica.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Eschscholzia_Californica_BluetenUndFrucht.JPG",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Kalifornischer Mohn",
+        "url": "https://de.wikipedia.org/wiki/Kalifornischer_Mohn"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Wird in der Pflanzenheilkunde als mildes Beruhigungs- und Schlafmittel verwendet; eine Wirkung ist kaum durch Studien belegt."
+  },
+  {
+    "id": "euonymus-europaeus",
+    "title": "Pfaffenhütchen",
+    "scientificTitle": "Euonymus europaeus",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Ganze Pflanze"
+    ],
+    "toxicPartsText": "alle Pflanzenteile",
+    "toxins": "Steroidglykoside",
+    "symptoms": "Bauchschmerzen, Übelkeit, Erbrechen, Durchfall, Kreislaufstörungen",
+    "picture": "/images/poisonous/euonymus-europaeus.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:20140926Euonymus_europaeus1.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Gewöhnlicher Spindelstrauch",
+        "url": "https://de.wikipedia.org/wiki/Gewöhnlicher_Spindelstrauch"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Die Früchte ähneln der Kopfbedeckung katholischer Priester (Birett), daher der Name; früher wurden sie gegen Läuse verwendet."
+  },
+  {
+    "id": "euphorbia-pulcherrima",
+    "title": "Weihnachtsstern",
+    "scientificTitle": "Euphorbia pulcherrima",
+    "toxicity": "gering-giftig",
+    "toxicParts": [
+      "Pflanzensaft"
+    ],
+    "toxicPartsText": "Milchsaft (in allen Pflanzenteilen)",
+    "toxins": "13-Hydroxyingenol, Ingenol",
+    "symptoms": "Haut- und Augenreizungen, Übelkeit, Erbrechen, Durchfall",
+    "picture": "/images/poisonous/euphorbia-pulcherrima.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Pink_and_green_pointsettia.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Weihnachtsstern (Pflanze)",
+        "url": "https://de.wikipedia.org/wiki/Weihnachtsstern_(Pflanze)"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Die Giftigkeit wurde lange überschätzt; die Zuchtformen im Topf enthalten deutlich weniger Giftstoffe als Wildformen."
+  },
+  {
+    "id": "ficus-elastica",
+    "title": "Gummibaum",
+    "scientificTitle": "Ficus elastica",
+    "toxicity": "gering-giftig",
+    "toxicParts": [
+      "Blätter & Stängel",
+      "Pflanzensaft"
+    ],
+    "toxicPartsText": "Pflanzensaft, vor allem Blätter",
+    "toxins": "Ficin (Enzym) im Milchsaft",
+    "symptoms": "Haut- und Schleimhautreizungen, Magen-Darm-Beschwerden, Erbrechen",
+    "picture": "/images/poisonous/ficus-elastica.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Broto_da_seringueira_do_sul.JPG",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Gummibaum",
+        "url": "https://de.wikipedia.org/wiki/Gummibaum"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Aus dem Milchsaft wurde früher Kautschuk gewonnen, daher der Name; der Saft reizt vor allem Haut und Schleimhäute."
+  },
+  {
+    "id": "gloriosa-superba",
+    "title": "Ruhmeskrone",
+    "scientificTitle": "Gloriosa superba",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Wurzel & Knolle"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem Knolle",
+    "toxins": "Colchicin (Alkaloid)",
+    "symptoms": "Übelkeit, Erbrechen, Durchfall, Atemlähmung",
+    "picture": "/images/poisonous/gloriosa-superba.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Gloriosa_superba_1.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Ruhmeskrone",
+        "url": "https://de.wikipedia.org/wiki/Ruhmeskrone"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Enthält wie die Herbstzeitlose Colchicin; Vergiftungen entstehen meist durch Verwechslung der Knolle mit Yams oder Süßkartoffeln."
+  },
+  {
+    "id": "hedera-helix",
+    "title": "Efeu",
+    "scientificTitle": "Hedera helix",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Früchte & Beeren"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem Beeren",
+    "toxins": "alpha-Hederin (Saponin)",
+    "symptoms": "Übelkeit, Erbrechen, Durchfall, Kopfschmerzen; bei Hautkontakt Reizungen",
+    "picture": "/images/poisonous/hedera-helix.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:20151224Hedera_helix1.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Gemeiner Efeu",
+        "url": "https://de.wikipedia.org/wiki/Gemeiner_Efeu"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Extrakte aus Efeublättern sind als Hustenmittel zugelassen; giftig sind vor allem die Beeren."
+  },
+  {
+    "id": "helleborus-foetidus",
+    "title": "Stinkende Nieswurz",
+    "scientificTitle": "Helleborus foetidus",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze"
+    ],
+    "toxicPartsText": "alle Pflanzenteile",
+    "toxins": "Herzwirksame Bufadienolide, Protoanemonin",
+    "symptoms": "Brennen im Mund, Übelkeit, Erbrechen, Durchfall, Herzrhythmusstörungen, Krämpfe",
+    "picture": "/images/poisonous/helleborus-foetidus.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:2007-04-06Helleborus_foetidus21Habitus.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Stinkende Nieswurz",
+        "url": "https://de.wikipedia.org/wiki/Stinkende_Nieswurz"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Der Name kommt vom unangenehmen Geruch der zerriebenen Blätter."
+  },
+  {
+    "id": "helleborus-niger",
+    "title": "Christrose",
+    "scientificTitle": "Helleborus niger",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze"
+    ],
+    "toxicPartsText": "alle Pflanzenteile",
+    "toxins": "Hellebrigenin (Bufadienolid)",
+    "symptoms": "Übelkeit, Erbrechen, Durchfall, Herzrhythmusstörungen",
+    "picture": "/images/poisonous/helleborus-niger.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Helleborus_niger_Ende_Februar.JPG",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Schneerose",
+        "url": "https://de.wikipedia.org/wiki/Schneerose"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Das Wurzelpulver wurde früher als Niespulver und Brechmittel verwendet – daher der Name Nieswurz."
+  },
+  {
+    "id": "heracleum-mantegazzianum",
+    "title": "Riesen-Bärenklau",
+    "scientificTitle": "Heracleum mantegazzianum",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Ganze Pflanze"
+    ],
+    "toxicPartsText": "Kontakt: alle Pflanzenteile",
+    "toxins": "Furocumarine",
+    "symptoms": "Rötung, Blasen, Juckreiz, Verbrennungen ersten bis zweiten Grades (Photodermatitis)",
+    "picture": "/images/poisonous/heracleum-mantegazzianum.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Heracleum_mantegazzianum_Sausal_-_leaf.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Riesen-Bärenklau",
+        "url": "https://de.wikipedia.org/wiki/Riesen-Bärenklau"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Der Saft macht die Haut lichtempfindlich: Erst unter Sonnenlicht entstehen die verbrennungsähnlichen Blasen, die monatelang Flecken hinterlassen können."
+  },
+  {
+    "id": "hyacinthus-orientalis",
+    "title": "Hyazinthe",
+    "scientificTitle": "Hyacinthus orientalis",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Wurzel & Knolle"
+    ],
+    "toxicPartsText": "Zwiebel",
+    "toxins": "Oxalsäure (Calciumoxalat-Kristalle)",
+    "symptoms": "Haut- und Schleimhautreizungen, Übelkeit, Erbrechen, Durchfall",
+    "picture": "/images/poisonous/hyacinthus-orientalis.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:2015-04-10_07_43_26_Purple_hyacinths_on_Hoga_Road_in_Sterling%2C_Virginia.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Gartenhyazinthe",
+        "url": "https://de.wikipedia.org/wiki/Gartenhyazinthe"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Beim Umgang mit den Zwiebeln kann eine juckende Hautentzündung entstehen („Hyazinthenkrätze“)."
+  },
+  {
+    "id": "hyoscyamus-niger",
+    "title": "Bilsenkraut",
+    "scientificTitle": "Hyoscyamus niger",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze"
+    ],
+    "toxicPartsText": "alle Pflanzenteile",
+    "toxins": "Hyoscyamin, Scopolamin (Alkaloide)",
+    "symptoms": "Mundtrockenheit, erweiterte Pupillen, Herzrasen, Unruhe, Halluzinationen, Atemlähmung",
+    "picture": "/images/poisonous/hyoscyamus-niger.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Hyoscyamus_niger%2C_Solanaceae.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Schwarzes Bilsenkraut",
+        "url": "https://de.wikipedia.org/wiki/Schwarzes_Bilsenkraut"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Im Mittelalter wurde Bilsenkraut als Rausch- und Zaubermittel und als Zusatz zum Bier verwendet."
+  },
+  {
+    "id": "ilex-spp",
+    "title": "Stechpalmen",
+    "scientificTitle": "Ilex spp.",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Blätter & Stängel",
+      "Früchte & Beeren"
+    ],
+    "toxicPartsText": "Blätter, Beeren",
+    "toxins": "Rutin, Ursolsäure, Menisdaurin, Ilicin, Triterpene, Saponine",
+    "symptoms": "Übelkeit, Erbrechen, Herzrhythmusstörungen, Lähmungen, Nierenschäden, Durchfall, Magenentzündung, Schläfrigkeit",
+    "picture": "/images/poisonous/ilex-spp.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Acebo_%22Botanico_de_Madrid%22.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Europäische Stechpalme",
+        "url": "https://de.wikipedia.org/wiki/Europäische_Stechpalme"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Stechpalmenzweige sind beliebte Weihnachtsdekoration; für Kinder können schon etwa 20 Beeren gefährlich sein."
+  },
+  {
+    "id": "iris-spp",
+    "title": "Iris",
+    "scientificTitle": "Iris spp.",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Wurzel & Knolle"
+    ],
+    "toxicPartsText": "Wurzelstock (Rhizom)",
+    "toxins": "16-Hydroxyiridal (Diterpen)",
+    "symptoms": "Übelkeit, Erbrechen, Durchfall, Hautreizungen",
+    "picture": "/images/poisonous/iris-spp.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Iris_sibirica_in_natural_monument_Novoveska_draha_in_2011_%2818%29.JPG",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Schwertlilien",
+        "url": "https://de.wikipedia.org/wiki/Schwertlilien"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Der getrocknete Wurzelstock der Florentiner Iris („Veilchenwurzel“) wurde früher in der Parfümherstellung verwendet."
+  },
+  {
+    "id": "laburnum-anagyroides",
+    "title": "Goldregen",
+    "scientificTitle": "Laburnum anagyroides",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Samen"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem Samen",
+    "toxins": "Cytisin (Alkaloid)",
+    "symptoms": "Übelkeit, Erbrechen, Unruhe, Krämpfe, Lähmung bis zum Atemstillstand",
+    "picture": "/images/poisonous/laburnum-anagyroides.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:20130514Laburnum_%C3%97_watereri1.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Gemeiner Goldregen",
+        "url": "https://de.wikipedia.org/wiki/Gemeiner_Goldregen"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Vergiftungen betreffen vor allem Kinder, die die erbsenähnlichen Samen essen; Cytisin wird heute als Mittel zur Rauchentwöhnung verwendet."
+  },
+  {
+    "id": "lamprocapnos-spectabilis",
+    "title": "Tränendes Herz",
+    "scientificTitle": "Lamprocapnos spectabilis",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Wurzel & Knolle"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem die Wurzeln",
+    "toxins": "Isochinolin-Alkaloide (u. a. Protopin)",
+    "symptoms": "Übelkeit, Erbrechen, Durchfall, Krämpfe; bei Hautkontakt Reizungen",
+    "picture": "/images/poisonous/lamprocapnos-spectabilis.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Tr%C3%A4nendes_Herz_5284.JPG",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Tränendes Herz",
+        "url": "https://de.wikipedia.org/wiki/Tränendes_Herz"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Beliebte Zierpflanze in Bauerngärten; Vergiftungen beim Menschen sind selten."
+  },
+  {
+    "id": "nerium-oleander",
+    "title": "Oleander",
+    "scientificTitle": "Nerium oleander",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Blätter & Stängel"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem Blätter",
+    "toxins": "Oleandrin (Cardenolid)",
+    "symptoms": "Übelkeit, Erbrechen, Durchfall, Herzrhythmusstörungen, Kreislaufkollaps",
+    "picture": "/images/poisonous/nerium-oleander.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:20080311_Nerium_Oleander_Flowers.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Oleander",
+        "url": "https://de.wikipedia.org/wiki/Oleander"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Gehört zu den giftigsten Zierpflanzen; seine Herzglykoside wirken ähnlich wie die des Fingerhuts."
+  },
+  {
+    "id": "nicotiana-rustica",
+    "title": "Bauern-Tabak",
+    "scientificTitle": "Nicotiana rustica",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze"
+    ],
+    "toxicPartsText": "alle Pflanzenteile",
+    "toxins": "Nicotin (auch Nornicotin, Anabasin, Nicotyrin)",
+    "symptoms": "Schwindel, Übelkeit, Erbrechen, Durchfall, Schwitzen, Kopfschmerzen, Zittern. Bei schweren Vergiftungen auch Kreislaufkollaps, kalter Schweiß, Krämpfe, Bewusstseinsverlust und Herzstillstand",
+    "picture": "/images/poisonous/nicotiana-rustica.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Nicotiana_rustica_WPC.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Bauern-Tabak",
+        "url": "https://de.wikipedia.org/wiki/Bauern-Tabak"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Enthält deutlich mehr Nikotin als Virginischer Tabak und wurde schon von den Ureinwohnern Amerikas rituell geraucht."
+  },
+  {
+    "id": "nicotiana-tabacum",
+    "title": "Virginischer Tabak",
+    "scientificTitle": "Nicotiana tabacum",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze"
+    ],
+    "toxicPartsText": "alle Pflanzenteile",
+    "toxins": "Nicotin (auch Nornicotin, Anabasin, Nicotyrin)",
+    "symptoms": "Schwindel, Übelkeit, Erbrechen, Durchfall, Schwitzen, Kopfschmerzen, Zittern. Bei schweren Vergiftungen auch Kreislaufkollaps, kalter Schweiß, Krämpfe, Bewusstseinsverlust und Herzstillstand",
+    "picture": "/images/poisonous/nicotiana-tabacum.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Bl%C3%BChende_Tabakpflanze.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Virginischer Tabak",
+        "url": "https://de.wikipedia.org/wiki/Virginischer_Tabak"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Nikotin wurde früher als Insektizid eingesetzt; schon eine verschluckte Zigarette kann bei Kleinkindern Vergiftungszeichen auslösen."
+  },
+  {
+    "id": "paris-quadrifolia",
+    "title": "Einbeere",
+    "scientificTitle": "Paris quadrifolia",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze"
+    ],
+    "toxicPartsText": "alle Pflanzenteile",
+    "toxins": "Pennogenin (Saponin)",
+    "symptoms": "Übelkeit, Erbrechen, Durchfall, Kopfschmerzen, Pupillenverengung, Nierenschäden, Störungen des Nervensystems",
+    "picture": "/images/poisonous/paris-quadrifolia.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Paris_quadrifolia_PID1636-1.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Einbeere",
+        "url": "https://de.wikipedia.org/wiki/Einbeere"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Die einzelne blauschwarze Beere wird leicht mit einer Heidelbeere verwechselt."
+  },
+  {
+    "id": "phaseolus-vulgaris",
+    "title": "Gartenbohne",
+    "scientificTitle": "Phaseolus vulgaris",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Früchte & Beeren",
+      "Samen"
+    ],
+    "toxicPartsText": "rohe Bohnenhülsen und ihre Samen",
+    "toxins": "Phasin (Lektin)",
+    "symptoms": "Übelkeit, Erbrechen, blutige Durchfälle, Fieber, Krampfanfälle, Schock",
+    "picture": "/images/poisonous/phaseolus-vulgaris.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Starr_081031-0364_Phaseolus_vulgaris.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Gartenbohne",
+        "url": "https://de.wikipedia.org/wiki/Gartenbohne"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Das Lektin Phasin wird durch mindestens 15 Minuten Kochen zerstört; gegarte Bohnen sind unbedenklich."
+  },
+  {
+    "id": "pteridium-aquilinum",
+    "title": "Adlerfarn",
+    "scientificTitle": "Pteridium aquilinum",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Ganze Pflanze"
+    ],
+    "toxicPartsText": "alle Pflanzenteile",
+    "toxins": "Ptaquilosid, Thiaminase (Enzym), Blausäureglykoside",
+    "symptoms": "Beim Menschen vor allem langfristig erhöhtes Krebsrisiko; bei Weidetieren Vitamin-B1-Mangel, Blutungen und Blasentumoren",
+    "picture": "/images/poisonous/pteridium-aquilinum.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Adlerfarn_Lindberg.JPG",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Adlerfarn",
+        "url": "https://de.wikipedia.org/wiki/Adlerfarn"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "In Japan werden die jungen Triebe nach aufwendiger Zubereitung gegessen; ein Zusammenhang mit Magenkrebs wird diskutiert."
+  },
+  {
+    "id": "prunus-armeniaca",
+    "title": "Aprikose, Marille",
+    "scientificTitle": "Prunus armeniaca",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Samen"
+    ],
+    "toxicPartsText": "Samen",
+    "toxins": "Amygdalin (Cyanogenes Glykosid)",
+    "symptoms": "Übelkeit, Erbrechen, Atemnot, Krämpfe, Ohnmacht (Cyanidvergiftung)",
+    "picture": "/images/poisonous/prunus-armeniaca.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Apricot_kernel_in_bowl.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Aprikose",
+        "url": "https://de.wikipedia.org/wiki/Aprikose"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Bittere Aprikosenkerne setzen im Körper Blausäure frei; schon wenige Kerne können bei Kindern Vergiftungen auslösen."
+  },
+  {
+    "id": "prunus-laurocerasus",
+    "title": "Kirschlorbeer",
+    "scientificTitle": "Prunus laurocerasus",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Blätter & Stängel",
+      "Samen"
+    ],
+    "toxicPartsText": "Blätter, Samenkern",
+    "toxins": "Amygdalin (Cyanogenes Glykosid)",
+    "symptoms": "Bauchschmerzen, Übelkeit, Erbrechen; in großen Mengen Atemnot und Krämpfe (Blausäurevergiftung)",
+    "picture": "/images/poisonous/prunus-laurocerasus.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Laurierkers_in_bloei.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Lorbeerkirsche",
+        "url": "https://de.wikipedia.org/wiki/Lorbeerkirsche"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Das Fruchtfleisch ist kaum giftig; gefährlich sind zerkaute Samen und Blätter, aus denen Blausäure entsteht."
+  },
+  {
+    "id": "ranunculus-spp",
+    "title": "Hahnenfuß, diverse",
+    "scientificTitle": "Ranunculus spp.",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Ganze Pflanze"
+    ],
+    "toxicPartsText": "alle Pflanzenteile",
+    "toxins": "Protoanemonin (Lacton)",
+    "symptoms": "Haut- und Schleimhautreizungen, Übelkeit, Erbrechen, Durchfall, Nierenreizung",
+    "picture": "/images/poisonous/ranunculus-spp.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:20160506Ranunculus_acris2.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Hahnenfuß",
+        "url": "https://de.wikipedia.org/wiki/Hahnenfuß"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Weidetiere meiden frischen Hahnenfuß; im Heu wird das Gift beim Trocknen abgebaut."
+  },
+  {
+    "id": "rheum-rhabarbarum",
+    "title": "Rhabarber",
+    "scientificTitle": "Rheum rhabarbarum",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Blätter & Stängel"
+    ],
+    "toxicPartsText": "Blätter (Blattspreite)",
+    "toxins": "Oxalsäure, Anthrachinon",
+    "symptoms": "Übelkeit, Erbrechen, Krämpfe, Nierenschäden",
+    "picture": "/images/poisonous/rheum-rhabarbarum.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Rheum_rhabarbarum_01.JPG",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Gemeiner Rhabarber",
+        "url": "https://de.wikipedia.org/wiki/Gemeiner_Rhabarber"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Die Stiele werden als Gemüse gegessen; die Oxalsäure in den Blättern kann Nierenschäden verursachen."
+  },
+  {
+    "id": "ricinus-communis",
+    "title": "Wunderbaum",
+    "scientificTitle": "Ricinus communis",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Samen"
+    ],
+    "toxicPartsText": "Samen",
+    "toxins": "Rizin (Lectin)",
+    "symptoms": "Übelkeit, Fieber, Herzrhythmusstörungen, blutige Durchfälle, Tod",
+    "picture": "/images/poisonous/ricinus-communis.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Castor_Oil_Plant_-_Flickr_-_treegrow.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Ricinus communis",
+        "url": "https://de.wikipedia.org/wiki/Ricinus_communis"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Schon wenige zerkaute Samen können tödlich sein; das aus den Samen gepresste Rizinusöl enthält dagegen kein Rizin und wird als Abführmittel verwendet."
+  },
+  {
+    "id": "rhododendron-spp",
+    "title": "Rhododendron",
+    "scientificTitle": "Rhododendron spp.",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Ganze Pflanze"
+    ],
+    "toxicPartsText": "alle Pflanzenteile",
+    "toxins": "Grayanotoxine (Andromedotoxin, Diterpene)",
+    "symptoms": "Übelkeit, Erbrechen, Durchfall, Krämpfe, Blutdruckabfall, verlangsamter Herzschlag",
+    "picture": "/images/poisonous/rhododendron-spp.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:0_Rhododendron_-_Celles_%28Hainaut%29_3.JPG",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Rhododendren",
+        "url": "https://de.wikipedia.org/wiki/Rhododendren"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Auch Honig aus Rhododendron-Blüten („Mad Honey“ aus der Schwarzmeerregion) kann Vergiftungen auslösen."
+  },
+  {
+    "id": "robinia-spp",
+    "title": "Robinien",
+    "scientificTitle": "Robinia spp.",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Samen",
+      "Rinde & Holz"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem Rinde und Samen",
+    "toxins": "Robin und Phasin (Lektine)",
+    "symptoms": "Bauchschmerzen, Übelkeit, Erbrechen, Benommenheit",
+    "picture": "/images/poisonous/robinia-spp.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Gew%C3%B6hnliche_Robinie.JPG",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Gewöhnliche Robinie",
+        "url": "https://de.wikipedia.org/wiki/Gewöhnliche_Robinie"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Die Blüten sind dagegen essbar und werden zum Beispiel in Teig ausgebacken."
+  },
+  {
+    "id": "sambucus-spp",
+    "title": "Holunder",
+    "scientificTitle": "Sambucus spp.",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Blätter & Stängel",
+      "Früchte & Beeren",
+      "Rinde & Holz"
+    ],
+    "toxicPartsText": "Beeren (roh), Blätter, Triebe, Rinde",
+    "toxins": "Sambunigrin (Cyanogenes Glykosid)",
+    "symptoms": "Übelkeit, Erbrechen, Durchfall",
+    "picture": "/images/poisonous/sambucus-spp.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:20140513Sambucus_racemosa1.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Schwarzer Holunder",
+        "url": "https://de.wikipedia.org/wiki/Schwarzer_Holunder"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Gekochte Holunderbeeren sind unbedenklich, weil das Sambunigrin beim Erhitzen zerstört wird."
+  },
+  {
+    "id": "solanum-dulcamara",
+    "title": "Bittersüßer Nachtschatten",
+    "scientificTitle": "Solanum dulcamara",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Früchte & Beeren"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem unreife Früchte",
+    "toxins": "Solasodin, Soladulcidin, Tomatidenol (Alkaloide)",
+    "symptoms": "Erbrechen, Durchfall, Lähmung bis hin zur Atemlähmung",
+    "picture": "/images/poisonous/solanum-dulcamara.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:20140819Solanum_dulcamara2.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Bittersüßer Nachtschatten",
+        "url": "https://de.wikipedia.org/wiki/Bittersüßer_Nachtschatten"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Die Stängel wurden früher als Mittel gegen Hautkrankheiten und Rheuma verwendet."
+  },
+  {
+    "id": "solanum-lycopersicum",
+    "title": "Tomate, Paradeiser",
+    "scientificTitle": "Solanum lycopersicum",
+    "toxicity": "gering-giftig",
+    "toxicParts": [
+      "Blätter & Stängel",
+      "Früchte & Beeren"
+    ],
+    "toxicPartsText": "grüne Teile, unreife Früchte",
+    "toxins": "Tomatin, Solanin (Alkaloide)",
+    "symptoms": "Übelkeit, Erbrechen, Bauchschmerzen, Durchfall; nach Tee aus Blättern sind Todesfälle beschrieben",
+    "picture": "/images/poisonous/solanum-lycopersicum.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:20160820Solanum_lycopersicum1.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Tomate",
+        "url": "https://de.wikipedia.org/wiki/Tomate"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Reife Tomaten enthalten kaum noch Tomatin; selbst grüne Tomaten führen nur in ungewöhnlich großen Mengen zu Beschwerden."
+  },
+  {
+    "id": "solanum-melongena",
+    "title": "Aubergine",
+    "scientificTitle": "Solanum melongena",
+    "toxicity": "gering-giftig",
+    "toxicParts": [
+      "Blätter & Stängel",
+      "Früchte & Beeren"
+    ],
+    "toxicPartsText": "grüne Teile, unreife Früchte",
+    "toxins": "Solanin (Alkaloid)",
+    "symptoms": "Übelkeit, Erbrechen, Durchfall",
+    "picture": "/images/poisonous/solanum-melongena.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Aesthetic_Brinjal.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Aubergine",
+        "url": "https://de.wikipedia.org/wiki/Aubergine"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Reife Auberginen enthalten nur sehr wenig Solanin; roh gegessen können sie trotzdem Magen-Darm-Beschwerden auslösen."
+  },
+  {
+    "id": "solanum-nigrum",
+    "title": "Schwarzer Nachtschatten",
+    "scientificTitle": "Solanum nigrum",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Früchte & Beeren"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem unreife Früchte",
+    "toxins": "Solasodin, Soladulcidin, Tomatidenol (Alkaloide)",
+    "symptoms": "Erbrechen, Durchfall, Lähmung bis hin zur Atemlähmung",
+    "picture": "/images/poisonous/solanum-nigrum.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Black_Nightshade_-_Flickr_-_treegrow_%282%29.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Schwarzer Nachtschatten",
+        "url": "https://de.wikipedia.org/wiki/Schwarzer_Nachtschatten"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "In manchen Ländern werden die reifen schwarzen Beeren gekocht gegessen; giftig sind vor allem die unreifen Beeren."
+  },
+  {
+    "id": "solanum-pseudocapsicum",
+    "title": "Korallenstrauch",
+    "scientificTitle": "Solanum pseudocapsicum",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Früchte & Beeren"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem Beeren",
+    "toxins": "Solanocapsin und weitere Alkaloide",
+    "symptoms": "Übelkeit, Brechreiz, Bauchschmerzen, Durchfall; schon zwei Beeren können Beschwerden auslösen",
+    "picture": "/images/poisonous/solanum-pseudocapsicum.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Solanum_pseudocapsicum.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Korallenstrauch",
+        "url": "https://de.wikipedia.org/wiki/Korallenstrauch"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Beliebte Zimmerpflanze; die orangeroten Beeren sehen aus wie kleine Tomaten und locken Kinder an."
+  },
+  {
+    "id": "solanum-tuberosum",
+    "title": "Kartoffel",
+    "scientificTitle": "Solanum tuberosum",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Wurzel & Knolle"
+    ],
+    "toxicPartsText": "alle Pflanzenteile über der Erde, grüne Knollen",
+    "toxins": "Solanin (Alkaloid)",
+    "symptoms": "Übelkeit, Erbrechen, Durchfall, Kopfschmerzen; in seltenen schweren Fällen Atemlähmung",
+    "picture": "/images/poisonous/solanum-tuberosum.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Aardappel_groene_knollen_%28Solanum_tuberosum%29.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Kartoffel",
+        "url": "https://de.wikipedia.org/wiki/Kartoffel"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Grüne Stellen und Keime sollten großzügig weggeschnitten werden, denn Solanin wird beim Kochen kaum zerstört."
+  },
+  {
+    "id": "strychnos-ignatii",
+    "title": "Ignatius-Brechnuss",
+    "scientificTitle": "Strychnos ignatii",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Samen"
+    ],
+    "toxicPartsText": "Samen",
+    "toxins": "Strychnin, Brucin (Alkaloide)",
+    "symptoms": "Unruhe, Muskelzuckungen, schwere Krämpfe bei vollem Bewusstsein, Tod durch Atemlähmung",
+    "picture": "/images/poisonous/strychnos-ignatii.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Strychnos_ignatii,_the_Strychnine_Plant_(13936549163).jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Ignatius-Brechnuss",
+        "url": "https://de.wikipedia.org/wiki/Ignatius-Brechnuss"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Benannt nach dem Jesuitenorden (Ignatius von Loyola), der die Samen im 17. Jahrhundert von den Philippinen nach Europa brachte."
+  },
+  {
+    "id": "strychnos-nux-vomica",
+    "title": "Brechnuss",
+    "scientificTitle": "Strychnos nux-vomica",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Samen"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem Samen",
+    "toxins": "Strychnin (Alkaloid)",
+    "symptoms": "Unruhe, Muskelzuckungen, schwere Krämpfe bei vollem Bewusstsein, Tod durch Atemlähmung",
+    "picture": "/images/poisonous/strychnos-nux-vomica.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Strychnos_nux-vomica_%286941721082%29.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Gewöhnliche Brechnuss",
+        "url": "https://de.wikipedia.org/wiki/Gewöhnliche_Brechnuss"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Strychnin wurde früher als Rattengift und in kleinen Mengen als Aufputschmittel verwendet, sogar bei Olympischen Spielen."
+  },
+  {
+    "id": "tanacetum-chrysanthemum-vulgare",
+    "title": "Rainfarn",
+    "scientificTitle": "Tanacetum (Chrysanthemum) vulgare",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Blätter & Stängel",
+      "Blüten"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem Blüten und Stängel",
+    "toxins": "Thujon",
+    "symptoms": "Erbrechen, Magen-Darm-Entzündung, Pupillenerweiterung, Krämpfe, Herzrhythmusstörungen, Nieren- und Leberschäden; in schweren Fällen Kreislauf- und Atemstillstand",
+    "picture": "/images/poisonous/tanacetum-chrysanthemum-vulgare.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:20170806Tanacetum_vulgare1.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Rainfarn",
+        "url": "https://de.wikipedia.org/wiki/Rainfarn"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Rainfarn wurde früher als Wurmmittel und zum Vertreiben von Insekten verwendet."
+  },
+  {
+    "id": "taxus-baccata",
+    "title": "Eiben",
+    "scientificTitle": "Taxus baccata",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Blätter & Stängel",
+      "Samen"
+    ],
+    "toxicPartsText": "alle Pflanzenteile außer dem roten Samenmantel, vor allem Nadeln und Samen",
+    "toxins": "Taxin (Alkaloid)",
+    "symptoms": "Übelkeit, Erbrechen, Bewusstseinsstörungen, Herzrhythmusstörungen, Kreislaufkollaps, Atemlähmung",
+    "picture": "/images/poisonous/taxus-baccata.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Yew_Berries.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Europäische Eibe",
+        "url": "https://de.wikipedia.org/wiki/Europäische_Eibe"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Ungiftig ist nur der rote Samenmantel; aus der Pazifischen Eibe wurde das Krebsmedikament Paclitaxel gewonnen."
+  },
+  {
+    "id": "thuja",
+    "title": "Lebensbäume",
+    "scientificTitle": "Thuja",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Blätter & Stängel"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem Zweigspitzen und Zapfen",
+    "toxins": "Thujon (ätherisches Öl)",
+    "symptoms": "Hautreizungen, Magen-Darm-Beschwerden, Verwirrung, Krämpfe, Leber- und Nierenschäden",
+    "picture": "/images/poisonous/thuja.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Thuja_occidentalis_004.JPG",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Lebensbäume (Gattung)",
+        "url": "https://de.wikipedia.org/wiki/Lebensbäume_(Gattung)"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Thuja-Zubereitungen werden in der Homöopathie gegen Warzen verwendet; eine Wirkung ist nicht belegt."
+  },
+  {
+    "id": "thevetia-peruviana",
+    "title": "Schellenbaum, Karibischer oder Tropischer Oleander",
+    "scientificTitle": "Thevetia peruviana",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Samen"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem Samen",
+    "toxins": "Thevetin (Cardenolid)",
+    "symptoms": "Übelkeit, Erbrechen, Herzrhythmusstörungen, Bewusstseinsstörungen, Kreislaufkollaps",
+    "picture": "/images/poisonous/thevetia-peruviana.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Starr_061129-1728_Thevetia_peruviana.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Schellenbaum (Pflanze)",
+        "url": "https://de.wikipedia.org/wiki/Schellenbaum_(Pflanze)"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "In Südasien, besonders auf Sri Lanka, sind Vergiftungen durch die Samen häufig."
+  },
+  {
+    "id": "urtica-ferox",
+    "title": "Ongaonga",
+    "scientificTitle": "Urtica ferox",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Blätter & Stängel"
+    ],
+    "toxicPartsText": "Kontakt: Blätter",
+    "toxins": "Nesselgift aus den Brennhaaren (u. a. Histamin, Serotonin, Acetylcholin)",
+    "symptoms": "Brennreiz mit Rötungen und Blasen, Nervenstörungen",
+    "picture": "/images/poisonous/urtica-ferox.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Ongaonga-Karori.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Urtica ferox",
+        "url": "https://de.wikipedia.org/wiki/Urtica_ferox"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Der Neuseeländische Baumnessel-Strauch ist sehr gefürchtet: 1961 starb ein junger Mann einige Stunden nach dem Kontakt mit der Pflanze."
+  },
+  {
+    "id": "veratrum-album",
+    "title": "Weißer Germer",
+    "scientificTitle": "Veratrum album",
+    "toxicity": "sehr-giftig",
+    "toxicParts": [
+      "Ganze Pflanze",
+      "Wurzel & Knolle"
+    ],
+    "toxicPartsText": "alle Pflanzenteile, vor allem Wurzel",
+    "toxins": "Protoveratrin, Germerin (Alkaloide)",
+    "symptoms": "Übelkeit, Erbrechen, Durchfall, Krämpfe, Herzrhythmusstörungen, Blutdruckabfall, Atemnot",
+    "picture": "/images/poisonous/veratrum-album.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:VERATRUM_ALBUM_-_GENTO_-_IB-962_%28Veladre%29.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Weißer Germer",
+        "url": "https://de.wikipedia.org/wiki/Weißer_Germer"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Wird leicht mit dem Gelben Enzian verwechselt, aus dessen Wurzeln Enzianschnaps gebrannt wird."
+  },
+  {
+    "id": "wisteria-sinensis",
+    "title": "Blauregen, Glyzinie",
+    "scientificTitle": "Wisteria sinensis",
+    "toxicity": "giftig",
+    "toxicParts": [
+      "Früchte & Beeren",
+      "Samen"
+    ],
+    "toxicPartsText": "Samen, Hülsen",
+    "toxins": "Wisteria-Lektin, Wistarin (Glykosid)",
+    "symptoms": "Übelkeit, Erbrechen, Bauchschmerzen, Kreislaufbeschwerden",
+    "picture": "/images/poisonous/wisteria-sinensis.webp",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Glycine_grappe_FR_2012.jpg",
+    "pictureCredit": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Liste giftiger Pflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_giftiger_Pflanzen"
+      },
+      {
+        "label": "Wikipedia: Chinesische Wisteria",
+        "url": "https://de.wikipedia.org/wiki/Chinesische_Wisteria"
+      }
+    ],
+    "otherSpecies": [],
+    "note": "Vergiftungen betreffen meist Kinder, die die bohnenähnlichen Samen essen; der Verlauf ist meist mild."
+  }
+]

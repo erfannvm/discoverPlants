@@ -2,8 +2,15 @@
 "use client"; // ← Diese Zeile macht es zur Client Component!
 
 import { useState } from "react";
+import type { ListText } from "@/lib/i18n";
 
-export default function SearchBar({ onSearch }: { onSearch: (term: string) => void }) {
+export default function SearchBar({
+  onSearch,
+  text,
+}: {
+  onSearch: (term: string) => void;
+  text: ListText;
+}) {
   const [term, setTerm] = useState("");
 
   return (
@@ -14,9 +21,9 @@ export default function SearchBar({ onSearch }: { onSearch: (term: string) => vo
         setTerm(e.target.value);
         onSearch(e.target.value);
       }}
-      placeholder="Pflanze suchen …"
-      aria-label="Pflanzen durchsuchen"
-      className="w-full rounded-lg border border-black/[.15] bg-white/60 px-4 py-2 outline-none focus:border-foreground dark:border-white/[.2] dark:bg-black/20"
+      placeholder={text.searchPlaceholder}
+      aria-label={text.searchLabel}
+      className="w-full rounded-lg border border-black/[.15] bg-white/60 px-4 py-2 outline-none focus:border-accent focus:ring-2 focus:ring-accent/60 dark:border-white/[.2] dark:bg-black/20"
     />
   );
 }

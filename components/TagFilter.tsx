@@ -1,58 +1,62 @@
-// components/AreaFilter.tsx
+// components/TagFilter.tsx — klickbare Filterfelder (Anwendungsgebiete bzw. giftige Pflanzenteile)
 "use client";
 
-import { APPLICATION_AREAS, type ApplicationArea } from "@/lib/application-areas";
+import type { PlantListConfig } from "@/lib/plant-list";
 
-// Gemeinsames Aussehen der Felder; ausgewählte Felder sind gefüllt (wie der aktive Reiter oben)
+// Gemeinsames Aussehen der Felder; ausgewählte Felder sind in der Seitenfarbe gefüllt
+// (--accent: auf Medicinal Plants Pastellgrün, auf Poisonous Plants Lila – siehe globals.css)
 const BASE =
   "rounded-full border px-3 py-1 text-xs transition-colors disabled:cursor-not-allowed disabled:opacity-40";
-const ACTIVE = "border-foreground bg-foreground text-background";
+const ACTIVE = "border-accent bg-accent text-foreground";
 const INACTIVE =
-  "border-black/[.15] hover:border-foreground dark:border-white/[.2] dark:hover:border-foreground";
+  "border-black/[.15] hover:border-accent hover:bg-accent/30 dark:border-white/[.2] dark:hover:border-accent";
 
-export default function AreaFilter({
+export default function TagFilter({
+  config,
   selected,
   onToggle,
   onClear,
   counts,
   total,
 }: {
-  /** Gewählte Gebiete – leer bedeutet: kein Filter */
-  selected: ApplicationArea[];
-  /** Ein Gebiet an- oder abwählen */
-  onToggle: (area: ApplicationArea) => void;
-  /** Alle Gebiete abwählen ("Alle Anwendungsgebiete") */
+  /** Welche Felder es gibt und wie sie beschriftet sind */
+  config: PlantListConfig;
+  /** Gewählte Felder – leer bedeutet: kein Filter */
+  selected: string[];
+  /** Ein Feld an- oder abwählen */
+  onToggle: (tag: string) => void;
+  /** Alle Felder abwählen ("Alle …") */
   onClear: () => void;
-  /** Wie viele Pflanzen man sähe, wenn dieses Gebiet (zusätzlich) gewählt wäre */
-  counts: Map<ApplicationArea, number>;
-  /** Wie viele Pflanzen man ohne Gebietsfilter sieht */
+  /** Wie viele Pflanzen man sähe, wenn dieses Feld (zusätzlich) gewählt wäre */
+  counts: Map<string, number>;
+  /** Wie viele Pflanzen man ohne Filter sieht */
   total: number;
 }) {
   return (
-    <div role="group" aria-label="Nach Anwendungsgebiet filtern" className="flex flex-wrap gap-2">
+    <div role="group" aria-label={config.filterAriaLabel} className="flex flex-wrap gap-2">
       <button
         type="button"
         onClick={onClear}
         aria-pressed={selected.length === 0}
         className={`${BASE} ${selected.length === 0 ? ACTIVE : INACTIVE}`}
       >
-        Alle Anwendungsgebiete ({total})
+        {config.allTagsLabel} ({total})
       </button>
 
-      {APPLICATION_AREAS.map(({ label }) => {
-        const isSelected = selected.includes(label);
-        const count = counts.get(label) ?? 0;
+      {config.tags.map((tag) => {
+        const isSelected = selected.includes(tag);
+        const count = counts.get(tag) ?? 0;
         return (
           <button
-            key={label}
+            key={tag}
             type="button"
-            onClick={() => onToggle(label)}
+            onClick={() => onToggle(tag)}
             aria-pressed={isSelected}
-            // Ein Gebiet, das zusammen mit der bisherigen Auswahl nichts mehr findet, ist ausgegraut
+            // Ein Feld, das zusammen mit der bisherigen Auswahl nichts mehr findet, ist ausgegraut
             disabled={!isSelected && count === 0}
             className={`${BASE} ${isSelected ? ACTIVE : INACTIVE}`}
           >
-            {label} ({count})
+            {config.tagLabels[tag] ?? tag} ({count})
           </button>
         );
       })}

@@ -101,7 +101,6 @@ export function getApplicationAreas(useCase: string): ApplicationArea[] {
   return MATCHERS.filter(({ pattern }) => pattern.test(useCase)).map(({ label }) => label);
 }
 
-/** Eine Pflanze plus ihre Anwendungsgebiete – so bekommt PlantList die Daten vom Server */
 /** Prüft, ob ein Text aus den Daten einer der Gebietsnamen oben ist */
 export function isApplicationArea(label: string): label is ApplicationArea {
   return APPLICATION_AREAS.some((area) => area.label === label);
@@ -112,4 +111,3 @@ export function areasOf(plant: Plant): ApplicationArea[] {
   return plant.evidence ? plant.areas.filter(isApplicationArea) : getApplicationAreas(plant.useCase);
 }
 
-export type PlantWithAreas = Omit<Plant, "areas"> & { areas: ApplicationArea[] };

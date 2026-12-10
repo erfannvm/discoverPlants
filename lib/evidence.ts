@@ -30,10 +30,4 @@ export const EVIDENCE_LEVELS = {
 
 export type Evidence = keyof typeof EVIDENCE_LEVELS;
 
-/** Reihenfolge von "am besten belegt" bis "keine Anwendung" – für die Sortierung */
-const EVIDENCE_ORDER = Object.keys(EVIDENCE_LEVELS) as Evidence[];
-
-/** 0 = am besten belegt; nicht geprüfte Pflanzen (null) kommen ganz ans Ende */
-export function evidenceRank(evidence: Evidence | null): number {
-  return evidence ? EVIDENCE_ORDER.indexOf(evidence) : EVIDENCE_ORDER.length;
-}
+// Die Reihenfolge oben (belegt → keine) ist zugleich die Sortierreihenfolge (lib/plant-list.ts).

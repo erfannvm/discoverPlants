@@ -1,22 +1,25 @@
 // scripts/download_images.mjs — lädt die Pflanzenbilder einmal herunter und speichert
-// sie verkleinert als WebP im Projekt (public/images/plants/<id>.webp).
+// sie verkleinert als WebP im Projekt:
+//   data/medicinal-plants.json → public/images/plants/<id>.webp
+//   data/poisonous-plants.json → public/images/poisonous/<id>.webp
+// (eigene Ordner, weil dieselbe Pflanze auf beiden Seiten ein anderes Foto haben kann)
 //
 // Warum? Die Website lädt die Bilder dann von deinem eigenen Server statt von
 // Wikimedia/iNaturalist: kleinere Dateien (WebP) und keine Abhängigkeit von fremden Servern.
 //
 // Ablauf:
-//   1. data/medicinal-plants.json lesen
+//   1. Die JSON-Datei lesen (nacheinander für beide Seiten, siehe DATASETS)
 //   2. Für jeden Eintrag mit externer Bildadresse: verkleinerte Fassung herunterladen
 //      (bei Wikimedia das 500-px-Thumbnail, sonst das Bild selbst)
 //   3. Mit sharp zwei Größen als WebP speichern: <id>.webp (500 px) und <id>-360.webp (360 px).
 //      Der Browser sucht sich per srcset die passende aus (siehe components/PlantEntry.tsx):
 //      normale Desktop-Bildschirme nehmen die kleine, Handys und Retina-Displays die große.
-//   4. In der JSON-Datei "picture" auf den lokalen Pfad (/images/plants/<id>.webp) setzen
+//   4. In der JSON-Datei "picture" auf den lokalen Pfad (z. B. /images/plants/<id>.webp) setzen
 //
 // "pictureSource" (Seite mit Urheber und Lizenz) bleibt unverändert – der Bildnachweis
 // unter jedem Bild verlinkt also weiter auf die Originalseite.
 //
-// Anwendung (nach dem Python-Skript, das die JSON-Datei erzeugt):
+// Anwendung (nach den Python-Skripten, die die JSON-Dateien erzeugen):
 //   node scripts/download_images.mjs           → nur fehlende Bilder laden
 //   node scripts/download_images.mjs --force   → alle Bilder neu laden
 //
@@ -27,9 +30,11 @@ import path from "node:path";
 import sharp from "sharp";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
-const DATA_FILE = path.join(ROOT, "data/medicinal-plants.json");
-const OUT_DIR = path.join(ROOT, "public/images/plants");
-const PUBLIC_PATH = "/images/plants";
+// Welche Datei ihre Bilder in welchen Ordner bekommt
+const DATASETS = [
+  { dataFile: "data/medicinal-plants.json", publicPath: "/images/plants" },
+  { dataFile: "data/poisonous-plants.json", publicPath: "/images/poisonous" },
+];
 
 const WIDTH = 500; // große Fassung: Handys und hochauflösende Bildschirme
 const SMALL_WIDTH = 360; // kleine Fassung: Desktop mit normaler Auflösung (Bild ist dort ~345 px breit)
@@ -76,7 +81,13 @@ async function download(url) {
   throw new Error("HTTP 429 (zu viele Anfragen)");
 }
 
-async function main() {
+async function processDataset({ dataFile, publicPath }) {
+  const DATA_FILE = path.join(ROOT, dataFile);
+  if (!(await exists(DATA_FILE))) return console.log(`– ${dataFile} fehlt, übersprungen`);
+  const OUT_DIR = path.join(ROOT, "public", publicPath);
+  const PUBLIC_PATH = publicPath;
+  console.log(`\n${dataFile}`);
+
   const plants = JSON.parse(await readFile(DATA_FILE, "utf8"));
   await mkdir(OUT_DIR, { recursive: true });
 
@@ -122,7 +133,7 @@ async function main() {
   }
 
   await writeFile(DATA_FILE, JSON.stringify(plants, null, 2) + "\n");
-  console.log(`\nFertig: ${loaded} Bilder geladen, ${small} kleine Fassungen erzeugt, ${failed} fehlgeschlagen.`);
+  console.log(`Fertig: ${loaded} Bilder geladen, ${small} kleine Fassungen erzeugt, ${failed} fehlgeschlagen.`);
 }
 
-await main();
+for (const dataset of DATASETS) await processDataset(dataset);

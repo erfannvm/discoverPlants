@@ -5,19 +5,32 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #bfe7d2;
+  --background: #faf8f3; /* Pastellweiß */
   --foreground: #171717;
+  /* Akzentfarbe der Seite (Viereck hinter den Bildern, Filterfelder, Trennlinien …).
+     Standard ist Mintgrün (Medicinal Plants); Poisonous Plants setzt sie auf --poisonous. */
+  --accent: #bfe7d2;
+  --poisonous: #d3d3ff; /* Lila für Poisonous Plants */
+  /* Höhe der festen Navigationsleiste oben (app/layout.tsx) */
+  --header-height: 61px;
+}
+
+/* Sprunglinks (#pflanze) sollen nicht unter der Navigationsleiste landen */
+html {
+  scroll-padding-top: var(--header-height);
 }
 
 /* Dark Mode: Text- und Hintergrundfarbe tauschen */
 .dark {
   --background: #171717;
-  --foreground: #bfe7d2;
+  --foreground: #faf8f3;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-accent: var(--accent); /* → bg-accent, text-accent, … */
+  --color-poisonous: var(--poisonous); /* → bg-poisonous (aktiver Reiter im Header) */
   --font-sans: var(--font-courier-prime);
   --font-mono: var(--font-courier-prime);
 }

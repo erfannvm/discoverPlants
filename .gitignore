@@ -44,3 +44,4 @@ next-env.d.ts
 __pycache__/
 scripts/.venv/
 scripts/.medicinal_plants_cache.json
+scripts/.poisonous_plants_cache.json

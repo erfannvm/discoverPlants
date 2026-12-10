@@ -1,0 +1,1131 @@
+{
+  "abies-balsamea": {
+    "title": "Balsam Fir",
+    "useCase": "The resin, bark and needles are used. Indigenous peoples of North America applied the resin externally to wounds and insect bites and used bark infusions for coughs and colds. There is no evidence from studies that it is effective. Today the resin (Canada balsam) is mainly used for technical purposes, for example as a mounting medium in microscopy."
+  },
+  "acacia-baileyana": {
+    "title": "Cootamundra Wattle",
+    "useCase": "No medicinal use is described in the sources reviewed. Cootamundra wattle is mainly grown as an ornamental plant."
+  },
+  "acanthosicyos-horridus": {
+    "title": "Nara Melon",
+    "useCase": "The fruit and seeds are edible. In Namibia the plant is used in folk medicine for stomach pain and to treat wounds. Its effectiveness has not been proven."
+  },
+  "achillea-millefolium": {
+    "title": "Common Yarrow",
+    "useCase": "The herb and flowers are used (Millefolii herba, Millefolii flos). The European Medicines Agency (EMA) recognises preparations as a traditional herbal medicinal product for temporary loss of appetite, mild digestive complaints with bloating, mild menstrual cramps and small superficial wounds. Other folk-medicine uses have not been proven.",
+    "otherSpeciesTitles": [
+      "Bitter Yarrow"
+    ]
+  },
+  "aconitum-napellus": {
+    "title": "Monkshood",
+    "useCase": "All parts of the plant are highly poisonous; even small amounts can be fatal. Commission E of the former German Federal Health Office assessed monkshood negatively: its use as a medicinal plant is not justifiable because of the risks. Today monkshood is only used in highly diluted homeopathic preparations."
+  },
+  "acorus-calamus": {
+    "title": "Sweet Flag",
+    "useCase": "The rhizome is used. Traditionally, sweet flag served in Europe and in Ayurvedic medicine as a bitter for loss of appetite and digestive complaints. Its use is now discouraged because many varieties contain β-asarone, which is classified as carcinogenic.",
+    "otherSpeciesTitles": [
+      "American Sweet Flag"
+    ]
+  },
+  "actaea-racemosa": {
+    "title": "Black Cohosh",
+    "useCase": "The rhizome is used (Cimicifugae rhizoma). According to the EMA, the efficacy of certain extracts for menopausal symptoms such as hot flushes and heavy sweating is sufficiently supported by studies. The products are intended only for adult women and should not be taken for more than six months without consulting a doctor."
+  },
+  "actaea-spicata": {
+    "title": "Baneberry",
+    "useCase": "The plant, especially the berries, is considered poisonous. There is no recognised medicinal use; earlier folk-medicine uses have not been proven. Today preparations are only used in homeopathy."
+  },
+  "adonis-vernalis": {
+    "title": "Pheasant's Eye",
+    "useCase": "The herb is used (Adonidis herba). It contains cardiac glycosides that strengthen the heartbeat. In 1988 Commission E provided for its use in mild heart failure. Because of its narrow therapeutic range the plant is poisonous and may only be used in standardised medicines under medical supervision."
+  },
+  "aegopodium-podagraria": {
+    "title": "Ground Elder",
+    "useCase": "The leaves are used and are also eaten as a wild vegetable. In folk medicine ground elder was considered a remedy for gout and rheumatic complaints, as its old German name “Zipperleinskraut” (gout herb) suggests. Its effectiveness has not been proven by studies."
+  },
+  "aesculus-hippocastanum": {
+    "title": "Horse Chestnut",
+    "useCase": "The seeds are used (Hippocastani semen). According to the EMA, the efficacy of seed extracts for chronic venous insufficiency with swollen, heavy legs and varicose veins is supported by studies. They are also used traditionally for mild venous complaints and bruises. The main active ingredient is the saponin mixture aescin.",
+    "otherSpeciesTitles": [
+      "Bottlebrush Buckeye"
+    ]
+  },
+  "agrimonia-eupatoria": {
+    "title": "Common Agrimony",
+    "useCase": "The flowering herb is used (Agrimoniae herba); it is rich in tannins. The EMA recognises it as a traditional herbal medicinal product: internally for mild diarrhoea, as a gargle for mild inflammation of the mouth and throat, and externally for mild skin inflammation and small superficial wounds."
+  },
+  "alchemilla": {
+    "title": "Lady's Mantle",
+    "useCase": "The herb is used (Alchemillae herba); it is rich in tannins. In 1986 Commission E assessed it positively for mild, non-specific diarrhoea. The folk-medicine use for women's complaints, which its name refers to, has not been proven."
+  },
+  "aleurites-moluccanus": {
+    "title": "Candlenut",
+    "useCase": "The seeds (candlenuts) are poisonous when raw and are only used as a spice after roasting. The oil pressed from them is traditionally used externally for skin diseases and internally as a mild laxative. Its effectiveness has not been proven."
+  },
+  "allium-ampeloprasum": {
+    "title": "Wild Leek",
+    "useCase": "The bulbs and leaves are eaten as a vegetable and seasoning. In folk medicine the species is used much like garlic and is said to aid digestion. Its effectiveness has not been proven."
+  },
+  "allium-sativum": {
+    "title": "Garlic",
+    "useCase": "The bulb is used (Allii sativi bulbus). The EMA recognises garlic preparations as a traditional herbal medicinal product to help prevent age-related changes in blood vessels (atherosclerosis) and to relieve cold symptoms. Studies have not shown a clear reduction in LDL cholesterol."
+  },
+  "allium-ursinum": {
+    "title": "Wild Garlic",
+    "useCase": "The leaves are eaten as a vegetable and seasoning. In folk medicine wild garlic is used for gastrointestinal complaints with bloating; like garlic, it is said to support circulation. Clinical studies on this are lacking."
+  },
+  "aloe-vera": {
+    "title": "Aloe Vera",
+    "useCase": "Two different products are used. The dried juice from the leaf skin is a strong laxative: according to the EMA its short-term use for occasional constipation is supported (for at most one week, from the age of 12). The gel from the inner leaf is used externally for skin care, for example for sunburn; its medicinal efficacy is not sufficiently supported by studies."
+  },
+  "alpinia-officinarum": {
+    "title": "Lesser Galangal",
+    "useCase": "The rhizome is used and also serves as a spice. It contains essential oil and pungent compounds and is used traditionally for loss of appetite, digestive complaints and bloating; Chinese pharmacopoeias list it for stomach pain and vomiting. Clinical evidence is lacking."
+  },
+  "althaea-officinalis": {
+    "title": "Marshmallow",
+    "useCase": "The root is used (Althaeae radix); it contains a lot of mucilage. The EMA recognises it as a traditional herbal medicinal product for irritation of the mouth and throat with a dry, irritating cough and for mild gastrointestinal complaints."
+  },
+  "ammi-visnaga": {
+    "title": "Toothpick Weed",
+    "useCase": "The fruits contain khellin and visnadin, which dilate blood vessels and relieve cramps. Khellin was formerly used to develop medicines for angina pectoris and served as the model for the asthma drug cromoglicic acid. In 1994 Commission E assessed the herbal drug negatively: its efficacy is not sufficiently proven, and there are risks such as increased sensitivity of the skin to light."
+  },
+  "anagallis-arvensis": {
+    "title": "Scarlet Pimpernel",
+    "useCase": "The whole plant is poisonous, especially the root. Since antiquity it was recommended externally for wounds and for many other ailments. Today it has no importance as a medicinal plant; its effectiveness has not been proven."
+  },
+  "angelica-archangelica": {
+    "title": "Garden Angelica",
+    "useCase": "The root is used (Angelicae radix); it contains bitter compounds and essential oil. Commission E assessed it positively for loss of appetite and digestive complaints such as mild gastrointestinal cramps, a feeling of fullness and bloating. The furanocoumarins it contains can make the skin sensitive to light."
+  },
+  "angelica-dahurica": {
+    "title": "Dahurian Angelica",
+    "useCase": "The root is used in traditional Chinese medicine. The Chinese pharmacopoeia lists it, among other things, for headaches caused by colds, a blocked nose and toothache. Its effectiveness has not been proven by studies."
+  },
+  "angelica-sinensis": {
+    "title": "Dong Quai",
+    "useCase": "The root (Dang Gui) is used in traditional Chinese medicine mainly for menstrual complaints and absent periods. The EMA was unable to produce a monograph because of insufficient data; its effectiveness has not been proven by studies. The root can increase the effect of anticoagulant medicines."
+  },
+  "aquilegia-vulgaris": {
+    "title": "European Columbine",
+    "useCase": "The plant, including the seeds, is suspected of being poisonous. Columbine is no longer used in modern herbal medicine; earlier folk-medicine uses have not been proven. Preparations now exist only in homeopathy.",
+    "otherSpeciesTitles": [
+      "Fan Columbine",
+      "Kitaibel's Columbine",
+      ""
+    ]
+  },
+  "arctostaphylos-uva-ursi": {
+    "title": "Bearberry",
+    "useCase": "The leaves are used (Uvae ursi folium); they contain arbutin. The EMA recognises them as a traditional herbal medicinal product for symptoms of mild, recurrent lower urinary tract infections, such as burning when passing urine. Use is intended only for adult women, for at most one week and only after a doctor has ruled out serious causes."
+  },
+  "argentina-anserina": {
+    "title": "Silverweed",
+    "useCase": "The herb is used (Anserinae herba); it contains tannins. Commission E assessed it positively for mild, non-specific diarrhoea, mild inflammation of the mouth and throat, and as a supportive treatment for menstrual complaints. The folk-medicine use for muscle cramps has not been proven."
+  },
+  "argyreia-nervosa": {
+    "title": "Hawaiian Baby Woodrose",
+    "useCase": "In Ayurvedic medicine the root and leaves are used as a tonic and aphrodisiac; their effectiveness has not been proven. The seeds contain the psychoactive lysergic acid amide (LSA) and are misused as a recreational drug, which can cause serious side effects."
+  },
+  "aristolochia-clematitis": {
+    "title": "Birthwort",
+    "useCase": "The plant contains aristolochic acids, which damage the kidneys and are carcinogenic. Medicines containing birthwort lost their authorisation in Germany in 1981. It was formerly used mainly to treat wounds and in obstetrics."
+  },
+  "arnica-montana": {
+    "title": "Arnica",
+    "useCase": "The flowers are used (Arnicae flos). The EMA recognises preparations as a traditional herbal medicinal product for external use on bruises, sprains and localised muscle pain. Arnica must not be taken internally because of its poisonous constituent helenalin."
+  },
+  "aronia-spec": {
+    "title": "Chokeberries",
+    "useCase": "The berries are used as fruit, juice and food supplements. Because of their high content of polyphenols (anthocyanins) they are considered health-promoting in Eastern Europe. An effect against specific diseases has not been proven by studies."
+  },
+  "artemisia-abrotanum": {
+    "title": "Southernwood",
+    "useCase": "The herb contains essential oil and bitter compounds. Since antiquity it was recommended for many complaints, above all as a bitter for loss of appetite and digestive complaints. Today southernwood has no medicinal importance; its effectiveness has not been proven."
+  },
+  "artemisia-absinthium": {
+    "title": "Wormwood",
+    "useCase": "The herb is used (Absinthii herba); it contains bitter compounds and essential oil containing thujone. The EMA recognises it as a traditional herbal medicinal product for temporary loss of appetite and mild digestive complaints, for adults only. Because thujone is poisonous, high doses and prolonged use should be avoided."
+  },
+  "artemisia-cina": {
+    "title": "Levant Wormseed",
+    "useCase": "The flower buds contain santonin, which was formerly used against roundworms. Santonin is highly poisonous; just a few grams of the herbal drug can be fatal. Because better-tolerated deworming medicines exist, wormseed is no longer used today."
+  },
+  "artemisia-dracunculus": {
+    "title": "Tarragon",
+    "useCase": "Tarragon is mainly used as a culinary herb. In folk medicine it was considered to stimulate appetite, aid digestion and promote urination; its effectiveness has not been proven. Because of its constituent estragole, which is suspected of being carcinogenic, authorities recommend eating it only in normal culinary amounts."
+  },
+  "artemisia-maritima": {
+    "title": "Sea Wormwood",
+    "useCase": "The flowering shoots were formerly used as a bitter to stimulate appetite. The plant contains the poisonous santonin, which used to serve as a deworming agent. Today sea wormwood has no medicinal importance."
+  },
+  "artemisia-scoparia": {
+    "title": "Redstem Wormwood",
+    "useCase": "In traditional Chinese medicine the young herb (Yin Chen, together with Artemisia capillaris) is used mainly for jaundice and liver diseases. Its effectiveness has not been proven by clinical studies."
+  },
+  "artemisia-vulgaris": {
+    "title": "Mugwort",
+    "useCase": "The herb is mainly used as a seasoning for fatty dishes; its bitter compounds stimulate the production of gastric juice and bile. In folk medicine mugwort is used for loss of appetite and digestive complaints, but its effectiveness has not been proven by studies. Mugwort pollen is a common cause of allergies."
+  },
+  "asarum-europaeum": {
+    "title": "Asarabacca",
+    "useCase": "The whole plant is poisonous, mainly because of the asarone in its essential oil. The root was formerly used as an emetic and was listed in official pharmacopoeias until the 19th century. Because of its toxicity, asarabacca is no longer used as a medicinal plant."
+  },
+  "asimina-triloba": {
+    "title": "Pawpaw",
+    "useCase": "The fruits are eaten. The leaves and twigs contain acetogenins, which act against insects and have been used in head-lice products. A possible effect against cancer cells has so far only been studied in the laboratory; there is no recognised medicinal use."
+  },
+  "astrantia-major": {
+    "title": "Great Masterwort",
+    "useCase": "The herb contains rosmarinic acid, flavonoids and saponins. In folk medicine it is used for respiratory diseases and as a wound remedy. Its effectiveness has not been proven."
+  },
+  "atropa-belladonna": {
+    "title": "Deadly Nightshade",
+    "useCase": "All parts of the plant are highly poisonous, especially the berries. Its alkaloids atropine and scopolamine are used as isolated active substances in medicine, for example to dilate the pupils during eye examinations and for cramping pain in the gastrointestinal tract. The plant itself must not be used for self-treatment."
+  },
+  "avena-sativa": {
+    "title": "Oat",
+    "useCase": "The green herb and the grains are used. The EMA recognises oat herb as a traditional herbal medicinal product for mild symptoms of stress and as a sleep aid. Preparations made from oat grains are used traditionally on the skin for mild skin inflammation such as sunburn and to help small wounds heal."
+  },
+  "balsamorhiza-sagittata": {
+    "title": "Arrowleaf Balsamroot",
+    "useCase": "Indigenous peoples of North America used the roots and seeds as food. They applied root poultices to wounds and insect bites and drank root infusions for fever and coughs. Its effectiveness has not been proven by studies."
+  },
+  "bellis-perennis": {
+    "title": "Common Daisy",
+    "useCase": "The flowers are used. In folk medicine they are taken as a tea for coughs and applied externally for skin complaints. Their effectiveness for these uses has not been proven."
+  },
+  "betonica-officinalis": {
+    "title": "Betony",
+    "useCase": "From antiquity to the Middle Ages, betony was one of the most widely used medicinal plants and was recommended for a great many ailments. It disappeared from medical practice in the 20th century; today the herb is only used in folk medicine, for example for respiratory and gastrointestinal complaints. Its effectiveness has not been proven.",
+    "otherSpeciesTitles": [
+      "",
+      "Big Betony",
+      "",
+      "Dense-flowered Betony",
+      "",
+      "",
+      "",
+      "",
+      "Late Betony"
+    ]
+  },
+  "betula-spec": {
+    "title": "Birches",
+    "useCase": "The leaves are used (Betulae folium). The EMA recognises them as a traditional herbal medicinal product to increase the amount of urine and flush the urinary tract in mild urinary complaints. Folk-medicine uses for rheumatism and gout have not been proven.",
+    "otherSpeciesTitles": [
+      "Silver Birch",
+      "Downy Birch"
+    ]
+  },
+  "borago-officinalis": {
+    "title": "Borage",
+    "useCase": "The leaves and flowers are used as a culinary herb. Borage should no longer be used as a medicine because it contains pyrrolizidine alkaloids, which damage the liver and may be carcinogenic. The seed oil contains gamma-linolenic acid and is sold as a food supplement; its effectiveness, for example for atopic eczema, is not sufficiently proven."
+  },
+  "boswellia-spec": {
+    "title": "Frankincense",
+    "useCase": "The resin is used, especially that of Indian frankincense (Boswellia serrata), which has a long tradition in Ayurvedic medicine. Extracts containing boswellic acids are being studied for inflammatory diseases such as osteoarthritis and chronic inflammatory bowel disease. The evidence is not yet sufficient for authorisation as a medicine; products are mostly sold as food supplements."
+  },
+  "brassica-nigra": {
+    "title": "Black Mustard",
+    "useCase": "Mustard is made from the seeds. In naturopathy mustard flour is applied externally as a poultice or plaster to increase blood flow to the skin, for example for bronchitis or rheumatic complaints. Its effectiveness has not been proven by studies; leaving it on too long can damage the skin."
+  },
+  "calendula-officinalis": {
+    "title": "Pot Marigold",
+    "useCase": "The flowers are used (Calendulae flos). The EMA recognises preparations as a traditional herbal medicinal product for mild skin inflammation such as sunburn, to support the healing of small wounds and for mild inflammation of the mouth and throat. Marigold should not be used by people allergic to plants of the daisy family."
+  },
+  "camellia-sinensis": {
+    "title": "Tea Plant",
+    "useCase": "The leaves are used as green or black tea. The EMA recognises green tea as a traditional herbal medicinal product to relieve tiredness and feelings of weakness, which is due to the caffeine it contains. In folk medicine black tea is drunk for mild diarrhoea because of its tannins."
+  },
+  "cannabis-indica": {
+    "title": "Indian Hemp",
+    "useCase": "In Germany cannabis flowers and active substances derived from them (THC, CBD) are prescribed by doctors, for example for chronic pain, spasticity in multiple sclerosis, and nausea and loss of appetite during chemotherapy. There is evidence from studies for some uses, but the effect is often only moderate. Medical cannabis is available on prescription only.",
+    "otherSpeciesTitles": [
+      "Ruderal Hemp",
+      "Hemp"
+    ]
+  },
+  "capsella-bursa-pastoris": {
+    "title": "Shepherd's Purse",
+    "useCase": "The flowering herb is used (Bursae pastoris herba). The EMA recognises it as a traditional herbal medicinal product to reduce heavy menstrual bleeding in women with regular cycles, after a doctor has ruled out serious causes."
+  },
+  "carlina-acaulis": {
+    "title": "Silver Thistle",
+    "useCase": "The rhizome was formerly sold in pharmacies as a diuretic and to promote sweating. Silver thistle is hardly used in modern herbal medicine; its effectiveness has not been proven. The species is protected in Germany."
+  },
+  "carum-carvi": {
+    "title": "Caraway",
+    "useCase": "The fruits and the essential oil obtained from them are used. The EMA recognises both as traditional herbal medicinal products for digestive complaints such as bloating and a feeling of fullness. Caraway oil taken by mouth is not intended for children and adolescents under 18."
+  },
+  "centaurea-benedicta": {
+    "title": "Blessed Thistle",
+    "useCase": "The flowering herb is used (Cnici benedicti herba); it contains the bitter compound cnicin. In 2024 the EMA published an EU monograph under which it can be used as a traditional herbal medicinal product for loss of appetite and mild digestive complaints. Caution is advised for people allergic to plants of the daisy family."
+  },
+  "centella-asiatica": {
+    "title": "Gotu Kola",
+    "useCase": "The herb is used (Centellae asiaticae herba); it contains triterpene saponins such as asiaticoside. The EMA recognises it as a traditional herbal medicinal product to support the healing of small wounds. In Ayurvedic and Chinese medicine it is also used to improve memory and concentration; there is no proof of effectiveness for this."
+  },
+  "cetraria-islandica": {
+    "title": "Iceland Moss",
+    "useCase": "The dried lichen is used; it contains mucilage and bitter compounds. The EMA recognises it as a traditional herbal medicinal product for irritation of the mouth and throat with a dry, irritating cough and for temporary loss of appetite (the latter in adults only)."
+  },
+  "chamaemelum-nobile": {
+    "title": "Roman Chamomile",
+    "useCase": "The flower heads are used (Chamomillae romanae flos), mainly in Western Europe. The EMA recognises them as a traditional herbal medicinal product for mild cramping gastrointestinal complaints with bloating. Other folk-medicine uses, for example for menstrual complaints, have not been proven."
+  },
+  "chelidonium-majus": {
+    "title": "Greater Celandine",
+    "useCase": "The herb was formerly taken internally for cramping complaints of the bile ducts and gastrointestinal tract. Because of cases of liver damage, the EMA rates the benefit-risk balance of oral use as negative, and in 2008 the German Federal Institute for Drugs and Medical Devices revoked the authorisation of higher-dose products. In folk medicine the yellow latex is applied to warts; there is only insufficient evidence for this."
+  },
+  "cinchona-pubescens": {
+    "title": "Red Cinchona",
+    "useCase": "The bark is used; it contains quinine and other alkaloids. For centuries quinine was the most important remedy for malaria and is still used for severe cases today. As a bitter, cinchona bark is included in products for loss of appetite and digestive complaints; however, quinine is not suitable for self-treatment because it can cause serious side effects."
+  },
+  "cinnamomum-verum": {
+    "title": "Ceylon Cinnamon",
+    "useCase": "The bark (Cinnamomi cortex) and its essential oil are used. The EMA recognises both as traditional herbal medicinal products for mild cramping gastrointestinal complaints with bloating. Ceylon cinnamon contains much less coumarin than the commonly sold cassia cinnamon."
+  },
+  "clathrotropis-brachypetala": {
+    "title": "Aromata",
+    "useCase": "Indigenous peoples in northern South America apply the bark externally against skin parasites and abscesses and for snakebites and scorpion stings. Taking the bark sap internally is considered dangerous. Its effectiveness has not been proven by studies."
+  },
+  "clinopodium-vulgare": {
+    "title": "Wild Basil",
+    "useCase": "In folk medicine the herb is used to promote sweating, to loosen mucus and to heal wounds. Antibacterial effects have so far only been studied in the laboratory; its effectiveness in humans has not been proven.",
+    "otherSpeciesTitles": [
+      "Lesser Calamint"
+    ]
+  },
+  "colchicum-autumnale": {
+    "title": "Autumn Crocus",
+    "useCase": "All parts of the plant are highly poisonous; the leaves are repeatedly mistaken for wild garlic, which can be fatal. Its constituent colchicine is used as an isolated prescription drug for acute gout attacks and familial Mediterranean fever. The plant itself must not be used for self-treatment.",
+    "otherSpeciesTitles": [
+      "Spring Meadow Saffron"
+    ]
+  },
+  "combretum-indicum": {
+    "title": "Rangoon Creeper",
+    "useCase": "In the traditional medicine of South and Southeast Asia the fruits are used as a deworming agent and leaf poultices against pain. Its effectiveness in humans has not been proven; effects of its constituents on tumour cells have only been studied in the laboratory."
+  },
+  "combretum-micranthum": {
+    "title": "Kinkeliba",
+    "useCase": "In West Africa a tea made from the leaves is traditionally drunk for digestive complaints such as abdominal pain and diarrhoea, and to prevent malaria. Its effectiveness has not been proven by clinical studies."
+  },
+  "commiphora-myrrha": {
+    "title": "Myrrh",
+    "useCase": "The resin, myrrh, is used. The EMA recognises myrrh tincture as a traditional herbal medicinal product for small ulcers and mild inflammation in the mouth and for small wounds and boils. It is usually dabbed on or used as a mouthwash."
+  },
+  "convallaria-majalis": {
+    "title": "Lily of the Valley",
+    "useCase": "All parts of the plant are highly poisonous. They contain cardiac glycosides such as convallatoxin, which is why standardised preparations were formerly prescribed for mild heart failure. Today better-controllable medicines are used instead; lily of the valley is not suitable for self-treatment."
+  },
+  "convolvulus-arvensis": {
+    "title": "Field Bindweed",
+    "useCase": "In Central Asian folk medicine a juice from the plant is used for diseases of the gallbladder, liver and airways and externally for wounds and skin conditions. Its effectiveness has not been proven; the plant also has a laxative effect."
+  },
+  "coriandrum-sativum": {
+    "title": "Coriander",
+    "useCase": "The dried fruits are used and also serve as a spice. Their essential oil has a mild antispasmodic and anti-flatulent effect, which is why coriander is included in some products for digestive complaints and loss of appetite. The effect is weaker than that of caraway or fennel; clinical studies are lacking."
+  },
+  "corylus-avellana": {
+    "title": "Common Hazel",
+    "useCase": "The nuts are an important food. Hazel leaves were used in tea blends as a substitute for witch hazel leaves; no medicinal effect of their own has been proven. Hazel pollen is a common cause of hay fever."
+  },
+  "cryptotaenia-japonica": {
+    "title": "Mitsuba",
+    "useCase": "Mitsuba (Japanese parsley) is used mainly as a herb and vegetable in Japan, Korea and China. A medicinal use is not sufficiently described in the sources reviewed."
+  },
+  "cucurbita-pepo": {
+    "title": "Pumpkin",
+    "useCase": "The seeds are used, especially those of the Styrian oil pumpkin. The EMA recognises them as a traditional herbal medicinal product for urinary complaints caused by benign prostate enlargement or an overactive bladder, after a doctor has ruled out serious causes. The seeds relieve the symptoms but do not shrink the prostate."
+  },
+  "curcuma-longa": {
+    "title": "Turmeric",
+    "useCase": "The rhizome is used and also serves as a spice. The EMA recognises preparations as a traditional herbal medicinal product for mild digestive complaints such as a feeling of fullness, sluggish digestion and bloating, for adults only. Many laboratory studies on other effects of its constituent curcumin are considered of little significance because the body hardly absorbs it."
+  },
+  "curcuma-zedoaria": {
+    "title": "Zedoary",
+    "useCase": "The rhizome was used as a bitter for stomach, gallbladder and liver complaints and was listed in the German Pharmacopoeia. In 1988 Commission E assessed it negatively because a healing effect is not sufficiently supported by science. It continues to be used in traditional medicine in China and Japan."
+  },
+  "cydonia-oblonga": {
+    "title": "Quince",
+    "useCase": "The fruits are made into jelly and juice. In water the seeds form a mucilage that is used in folk medicine to soothe an irritating cough and externally for cracked skin and minor burns. The seeds must not be crushed for this, otherwise hydrogen cyanide is released; their effectiveness has not been proven by studies."
+  },
+  "cymbalaria-muralis": {
+    "title": "Ivy-leaved Toadflax",
+    "useCase": "Ivy-leaved toadflax has practically no importance as a medicinal plant today. In folk medicine it is occasionally applied externally to wounds and inflammation; its effectiveness has not been proven."
+  },
+  "cynara-cardunculus": {
+    "title": "Artichoke",
+    "useCase": "The leaves are used (Cynarae folium); they contain bitter compounds such as cynarin and stimulate the flow of bile. The EMA recognises them as a traditional herbal medicinal product for digestive complaints with a feeling of fullness and bloating. A cholesterol-lowering effect is discussed but not sufficiently proven.",
+    "otherSpeciesTitles": [
+      "Cardoon"
+    ]
+  },
+  "cytisus-scoparius": {
+    "title": "Common Broom",
+    "useCase": "All parts of the plant are poisonous. Its constituent sparteine was formerly used against heart rhythm disorders and in obstetrics, and broom herb was included in products for circulatory complaints. Because of the risks, it is hardly used today."
+  },
+  "daucus-carota-subspec-sativus": {
+    "title": "Carrot",
+    "useCase": "The root is a vegetable and rich in beta-carotene, a precursor of vitamin A. In folk medicine carrot soup cooked for a long time (Moro's carrot soup) is given for diarrhoea; sugar compounds that make it harder for bacteria to attach to the intestinal wall are thought to explain this. There are hardly any controlled studies on it."
+  },
+  "delphinium-staphisagria": {
+    "title": "Stavesacre",
+    "useCase": "The seeds are highly poisonous; their main alkaloid delphinine acts similarly to the poison of monkshood. They were formerly used externally against lice. Today the plant is only used in homeopathy."
+  },
+  "dictamnus-albus": {
+    "title": "Burning Bush",
+    "useCase": "The plant contains furanocoumarins, which can cause severe burn-like skin damage after skin contact followed by exposure to sunlight. The root was formerly used in folk medicine; today burning bush has no medicinal importance."
+  },
+  "digitalis-purpurea": {
+    "title": "Foxglove",
+    "useCase": "All parts of the plant are highly poisonous. The leaves contain cardiac glycosides such as digitoxin, which have been used against heart failure since the 18th century. Today only isolated, precisely dosed active substances are prescribed; the plant itself must not be used because the margin between an effective and a toxic dose is very small."
+  },
+  "drimia-maritima": {
+    "title": "Sea Squill",
+    "useCase": "The bulb contains cardiac glycosides (bufadienolides) and was used for mild heart failure; today the isolated active substance proscillaridin is used instead of the herbal drug. The plant is poisonous and unsuitable for self-treatment."
+  },
+  "dysphania-ambrosioides": {
+    "title": "Epazote",
+    "useCase": "The leaves (epazote) are used in Mexico as a seasoning for bean dishes and are said to reduce flatulence. In folk medicine they are taken as a tea for digestive complaints; the essential oil was formerly used as a deworming agent. It contains the poisonous ascaridole; its effectiveness has not been proven by studies."
+  },
+  "echinacea-purpurea": {
+    "title": "Purple Coneflower",
+    "useCase": "The flowering herb and the roots are used. According to the EMA, the pressed juice of the herb is supported by studies for the short-term prevention and treatment of colds, although the study results are inconsistent. Preparations are also used traditionally on small wounds, and the roots for cold symptoms.",
+    "otherSpeciesTitles": [
+      "Narrow-leaved Coneflower",
+      "Pale Purple Coneflower"
+    ]
+  },
+  "eleutherococcus-senticosus": {
+    "title": "Siberian Ginseng",
+    "useCase": "The root is used (Eleutherococci radix). The EMA recognises it as a traditional herbal medicinal product for states of weakness such as tiredness and exhaustion. It should be taken for no more than two months."
+  },
+  "entada-rheedei": {
+    "title": "African Dream Herb",
+    "useCase": "In parts of Africa the seeds are eaten or smoked to induce vivid dreams. In folk medicine a tea made from the leaves and bark and ointments made from the seeds are used. Its effectiveness has not been proven."
+  },
+  "equisetum-arvense": {
+    "title": "Field Horsetail",
+    "useCase": "The herb is used (Equiseti herba); it is rich in silicic acid. The EMA recognises it as a traditional herbal medicinal product to increase the amount of urine and flush the urinary tract in mild urinary complaints, and externally for superficial wounds."
+  },
+  "eryngium-foetidum": {
+    "title": "Culantro",
+    "useCase": "The leaves are a culinary herb in the Caribbean and Southeast Asia. In folk medicine the plant is used mainly for digestive complaints and to promote sweating and urination. Its effectiveness has not been proven."
+  },
+  "erysimum-cheiranthoides": {
+    "title": "Treacle Mustard",
+    "useCase": "The plant is poisonous because it contains cardiac glycosides. In naturopathy it was credited with an effect against heart failure; today it is hardly used because of its toxicity."
+  },
+  "eschscholzia-californica": {
+    "title": "California Poppy",
+    "useCase": "The flowering herb is used (Eschscholziae herba). The EMA recognises it as a traditional herbal medicinal product for mild symptoms of stress and as a sleep aid, for adults only. Despite being related to the opium poppy, California poppy contains no opiates."
+  },
+  "eucalyptus-globulus": {
+    "title": "Tasmanian Blue Gum",
+    "useCase": "The essential oil and, less often, the leaves are used. The EMA recognises both as traditional herbal medicinal products for coughs associated with colds; the oil is also used externally for localised muscle pain. For inhalation and rubbing in, the oil is only intended from the age of four."
+  },
+  "euphrasia-officinalis": {
+    "title": "Eyebright",
+    "useCase": "In folk medicine and homeopathy eyebright is used mainly for conjunctivitis, and also for coughs and hoarseness. The EMA was unable to produce a monograph because its effectiveness has not been proven. Home-made eye baths are risky because of the danger of infection."
+  },
+  "fallopia-multiflora": {
+    "title": "Chinese Knotweed",
+    "useCase": "In traditional Chinese medicine the rhizome (He Shou Wu) is used, among other things, for constipation and, after processing, for sleep disorders, dizziness and weakness. Its effectiveness has not been proven. Products made from the root can damage the liver; authorities have warned against such food supplements."
+  },
+  "ficus-carica": {
+    "title": "Common Fig",
+    "useCase": "The fruits are eaten fresh or dried. Because of their high fibre content, dried figs have a mild laxative effect and are an old home remedy for constipation. The plant's latex can irritate the skin and make it sensitive to light."
+  },
+  "filipendula-ulmaria": {
+    "title": "Meadowsweet",
+    "useCase": "The herb and flowers are used; they contain salicylic acid compounds. The EMA recognises them as a traditional herbal medicinal product for the supportive treatment of colds and for mild joint pain. Meadowsweet should not be used by people who are hypersensitive to salicylates."
+  },
+  "foeniculum-vulgare": {
+    "title": "Fennel",
+    "useCase": "The fruits (bitter and sweet fennel) and the oil obtained from them are used. The EMA recognises the fruits as a traditional herbal medicinal product for mild cramping gastrointestinal complaints with bloating, for mild menstrual cramps and as an expectorant for coughs associated with colds. The EMA has not produced a monograph for the essential oil of bitter fennel."
+  },
+  "fragaria-vesca": {
+    "title": "Wild Strawberry",
+    "useCase": "The leaves are used (Fragariae folium); they contain tannins. The EMA recognises them as a traditional herbal medicinal product to increase the amount of urine in mild urinary complaints and for mild diarrhoea."
+  },
+  "frangula-alnus": {
+    "title": "Alder Buckthorn",
+    "useCase": "The bark is used after drying and storing it for at least a year (Frangulae cortex); fresh bark is poisonous. According to the EMA, it is supported for short-term use in occasional constipation, for people aged 12 and over and for no more than one week."
+  },
+  "fraxinus-excelsior": {
+    "title": "European Ash",
+    "useCase": "The leaves are used (Fraxini folium). The EMA recognises them as a traditional herbal medicinal product to increase the amount of urine in mild urinary complaints and for mild joint pain."
+  },
+  "galega-officinalis": {
+    "title": "Goat's Rue",
+    "useCase": "All parts of the plant are poisonous. In folk medicine goat's rue was used for diabetes; its constituent galegine served as the model for metformin, one of the most important diabetes medicines. Because of its toxicity, the plant itself is not recommended for use."
+  },
+  "galium-odoratum": {
+    "title": "Sweet Woodruff",
+    "useCase": "The herb contains coumarin glycosides, which release the typical aroma (coumarin) as it wilts; it is mainly used to flavour drinks. In folk medicine woodruff was considered to strengthen the heart and was used for liver complaints; its effectiveness has not been proven. In larger amounts coumarin can cause headaches and damage the liver."
+  },
+  "galium-verum": {
+    "title": "Lady's Bedstraw",
+    "useCase": "The herb is used mainly in folk medicine as a diuretic tea for urinary complaints and occasionally externally for poorly healing wounds. Its effectiveness has not been proven. The herb was formerly used to curdle milk in cheese-making."
+  },
+  "ginkgo-biloba": {
+    "title": "Ginkgo Leaves",
+    "useCase": "The leaves are used, usually as a standardised special extract. According to the EMA, this dry extract is supported by studies for improving age-related decline in mental abilities and quality of life in mild dementia. Traditionally, powdered leaf is used for heavy legs and cold hands and feet caused by mild circulatory disorders. Ginkgo can increase the tendency to bleed, especially together with anticoagulant medicines."
+  },
+  "gynostemma-pentaphyllum": {
+    "title": "Jiaogulan",
+    "useCase": "In China and Thailand the leaves are used as a vegetable and tea. Traditional Chinese medicine uses them, among other things, to lower blood sugar and blood lipids. The evidence so far is limited to animal experiments and very small studies."
+  },
+  "hamamelis-spec": {
+    "title": "Witch Hazel",
+    "useCase": "The leaves, bark and the witch hazel water distilled from them are used; they come from American witch hazel and are rich in tannins. The EMA recognises them as a traditional herbal medicinal product, mainly for external use on mild skin inflammation and minor skin injuries and to relieve itching and burning caused by haemorrhoids.",
+    "otherSpeciesTitles": [
+      "American Witch Hazel"
+    ]
+  },
+  "harpagophytum-procumbens": {
+    "title": "Devil's Claw",
+    "useCase": "The dried storage roots are used (Harpagophyti radix). The EMA recognises them as a traditional herbal medicinal product for mild joint pain, mild digestive complaints with bloating and temporary loss of appetite, for adults only."
+  },
+  "hedera-helix": {
+    "title": "Common Ivy",
+    "useCase": "The leaves are used (Hederae helicis folium), usually as an extract in cough syrups. According to the EMA, their expectorant effect in productive coughs is supported by studies; they can be used from the age of two. The plant's berries and fresh leaves are poisonous."
+  },
+  "helleborus-niger": {
+    "title": "Christmas Rose",
+    "useCase": "All parts of the plant are highly poisonous; they contain substances that act on the heart and saponins. The rhizome was formerly used as an emetic and laxative and as sneezing powder. Today the Christmas rose is only used in homeopathy."
+  },
+  "heracleum-persicum": {
+    "title": "Persian Hogweed",
+    "useCase": "The fruits (golpar) are used as a spice in Persian cuisine, especially with pulses. In Iranian folk medicine they are considered to aid digestion and relieve flatulence. Their effectiveness has not been proven."
+  },
+  "hericium-erinaceus": {
+    "title": "Lion's Mane",
+    "useCase": "Lion's mane is an edible mushroom used in traditional Chinese medicine, among other things, for gastrointestinal complaints. In the laboratory and in animal experiments, extracts promoted the growth of nerve cells. Whether this helps people, for example against memory problems, has not been proven by studies."
+  },
+  "hieracium-aurantiacum": {
+    "title": "Orange Hawkweed",
+    "useCase": "In old herbalism the herb was used internally for diarrhoea, colds and urinary complaints and externally to treat wounds. Today orange hawkweed has no medicinal importance; its effectiveness has not been proven."
+  },
+  "hippophae-rhamnoides": {
+    "title": "Sea Buckthorn",
+    "useCase": "The fruits are very rich in vitamin C and are eaten as juice, purée or oil. In folk medicine they are used to prevent colds, and sea buckthorn oil is applied externally for skin care and wound healing. Controlled studies with larger numbers of participants are mostly lacking."
+  },
+  "hordeum-vulgare": {
+    "title": "Barley",
+    "useCase": "Barley is mainly a cereal used for food, beer and malt. Its soluble dietary fibre (beta-glucans) is of medical interest: it has been shown to help maintain normal cholesterol levels and to reduce the rise in blood sugar after meals. For this purpose barley with a high beta-glucan content is sold as a food."
+  },
+  "humulus-lupulus": {
+    "title": "Hop",
+    "useCase": "The female flower clusters, the hop cones (Lupuli flos), are used. The EMA recognises them as a traditional herbal medicinal product for mild symptoms of stress and as a sleep aid. They are often combined with valerian."
+  },
+  "hyoscyamus-niger": {
+    "title": "Henbane",
+    "useCase": "All parts of the plant are highly poisonous; they contain the alkaloids hyoscyamine and scopolamine. The herb was formerly an ingredient of asthma cigarettes and painkillers and was misused as an intoxicant. Today only the isolated active substances are used medically; the plant must not be used for self-treatment."
+  },
+  "hypericum-perforatum": {
+    "title": "St John's Wort",
+    "useCase": "The flowering herb is used (Hyperici herba). According to the EMA, the efficacy of certain dry extracts for mild to moderate depressive episodes is supported by studies; it is also used traditionally for temporary mental exhaustion and, as red oil, externally on small wounds. St John's wort weakens the effect of many medicines, such as the contraceptive pill, and can make the skin sensitive to light.",
+    "otherSpeciesTitles": [
+      "Pale St John's Wort"
+    ]
+  },
+  "hyssopus-officinalis": {
+    "title": "Hyssop",
+    "useCase": "The flowering herb is used (Hyssopi herba). In folk medicine it is used much like sage as a gargle for hoarseness and sore throats and for coughs and digestive complaints. Its effectiveness has not been proven; in higher doses the essential oil can trigger seizures."
+  },
+  "ilex-aquifolium": {
+    "title": "European Holly",
+    "useCase": "The leaves and berries are considered mildly poisonous. Holly is mainly used as an ornamental plant and Christmas decoration. There is no recognised medicinal use."
+  },
+  "inula-helenium": {
+    "title": "Elecampane",
+    "useCase": "The root is used (Helenii rhizoma); it contains inulin and essential oil. Since antiquity and still today in folk medicine, it is used mainly for coughs and bronchitis and for digestive complaints. Its effectiveness has not been proven by studies; its constituent alantolactone can irritate the skin and mucous membranes."
+  },
+  "juniperus-communis": {
+    "title": "Common Juniper",
+    "useCase": "The berry-like cones (juniper berries) and the essential oil are used. The EMA recognises them as a traditional herbal medicinal product for digestive complaints with a feeling of fullness and bloating and to increase the amount of urine in mild urinary complaints; the oil is also used externally for mild muscle and joint pain. Juniper should not be used in kidney disease or during pregnancy."
+  },
+  "kaempferia-galanga": {
+    "title": "Aromatic Ginger",
+    "useCase": "The rhizome is used in South and Southeast Asia as a spice and as an ingredient of the Indonesian tonic jamu. Traditionally it is used for toothache and externally for dandruff. Its effectiveness has not been proven."
+  },
+  "knautia-arvensis": {
+    "title": "Field Scabious",
+    "useCase": "The leaves and root were formerly used internally and externally, mainly for skin diseases such as eczema and ulcers and for coughs. Today field scabious has no medicinal importance; its effectiveness has not been proven."
+  },
+  "lactuca-virosa": {
+    "title": "Wild Lettuce",
+    "useCase": "The dried latex (lactucarium) was used until the 19th century as a sedative, sleep aid and cough remedy. Its effectiveness has not been proven; larger amounts of the plant are poisonous."
+  },
+  "lagochilus-inebrians": {
+    "title": "Intoxicating Mint",
+    "useCase": "In Central Asia a tea made from the herb and flowers is traditionally drunk as a sedative; it has a mildly euphoric effect. In Russian folk medicine the plant is also used to stop bleeding. Its effectiveness has not been proven by clinical studies."
+  },
+  "lamium-purpureum": {
+    "title": "Red Dead-nettle",
+    "useCase": "The young leaves are edible. In English folk medicine the plant is used as an ointment for irritated, itchy or sore skin. Its effectiveness has not been proven."
+  },
+  "laurus-nobilis": {
+    "title": "Bay Laurel",
+    "useCase": "The leaves are a culinary spice. Laurel oil pressed from the fruits is used externally in folk medicine for rheumatic complaints; its effectiveness has not been proven. Laurel oil frequently causes contact allergies."
+  },
+  "lavandula-angustifolia": {
+    "title": "True Lavender",
+    "useCase": "The flowers (Lavandulae flos) and the essential oil are used. The EMA recognises both as traditional herbal medicinal products for mild symptoms of stress and exhaustion and as a sleep aid. In Germany a lavender oil product is also authorised, based on studies, for restlessness with anxious mood."
+  },
+  "leonurus-cardiaca": {
+    "title": "Motherwort",
+    "useCase": "The flowering herb is used (Leonuri cardiacae herba). The EMA recognises it as a traditional herbal medicinal product for nervous tension and nervous heart complaints such as palpitations, after a doctor has ruled out serious causes. Other folk-medicine uses have not been proven."
+  },
+  "leonurus-japonicus": {
+    "title": "Chinese Motherwort",
+    "useCase": "In traditional Chinese medicine the herb (Yi Mu Cao) is used mainly for menstrual complaints and after childbirth. In animal experiments its constituent leonurine acts on the heart and the muscles of the uterus, but it has not become established as a drug. Its effectiveness in humans has not been proven."
+  },
+  "leptospermum-scoparium": {
+    "title": "Manuka",
+    "useCase": "The Māori used the leaves and bark for gastrointestinal and bladder complaints, colds, skin diseases and wounds. Today manuka honey, which bees make from the nectar, is best known: medical-grade manuka honey is used as a wound dressing, but the evidence for this is inconsistent. Manuka essential oil has antibacterial effects in the laboratory."
+  },
+  "lessertia-frutescens": {
+    "title": "Cancer Bush",
+    "useCase": "In South Africa the plant (Sutherlandia) is traditionally used as a tonic and has also been offered for HIV infection and cancer. A clinical study in people with HIV showed no benefit. The plant's constituents may also affect how other medicines work."
+  },
+  "levisticum-officinale": {
+    "title": "Lovage",
+    "useCase": "The root and fruits are used; the leaves serve as a seasoning. The EMA recognises the root (Levistici radix) as a traditional herbal medicinal product to increase the amount of urine and flush the urinary tract in mild urinary complaints. In folk medicine the fruits are used for digestive complaints and bloating; this has not been proven."
+  },
+  "linaria-vulgaris": {
+    "title": "Common Toadflax",
+    "useCase": "In folk medicine toadflax was used as a diuretic, as its old German name “Harnkraut” (urine herb) suggests. Today it has no medicinal importance; its effectiveness has not been proven."
+  },
+  "linum-usitatissimum": {
+    "title": "Flax",
+    "useCase": "The seeds (linseed) are used. According to the EMA, their efficacy in habitual constipation and when a softer stool is desirable is supported by studies; they are also used traditionally for mild gastrointestinal complaints. Plenty of fluid must be drunk with them."
+  },
+  "lippia-dulcis": {
+    "title": "Aztec Sweet Herb",
+    "useCase": "The leaves contain the sweetener hernandulcin, which is hardly used as a sugar substitute because the leaves also contain camphor. In Mexico the plant is traditionally used for colds, coughs, bronchitis and colic. Its effectiveness has not been proven."
+  },
+  "lobelia-inflata": {
+    "title": "Indian Tobacco",
+    "useCase": "The herb contains the alkaloid lobeline, which acts similarly to nicotine. It was formerly used as an asthma remedy and in smoking-cessation products; studies showed no benefit for quitting smoking. The plant is poisonous."
+  },
+  "lythrum-salicaria": {
+    "title": "Purple Loosestrife",
+    "useCase": "The herb is rich in tannins and is used in folk medicine mainly for diarrhoea and to stop bleeding. Its effectiveness has not been proven by clinical studies."
+  },
+  "malus-domestica": {
+    "title": "Apple",
+    "useCase": "Apples are mainly a fruit. Grated apple with the peel is an old home remedy for mild diarrhoea, which is attributed to the pectins it contains. Any further healing effect has not been proven."
+  },
+  "malva-sylvestris": {
+    "title": "Common Mallow",
+    "useCase": "The leaves and flowers are used; they contain a lot of mucilage. The EMA recognises them as a traditional herbal medicinal product for irritation of the mouth and throat with a dry, irritating cough and for mild gastrointestinal complaints.",
+    "otherSpeciesTitles": [
+      "Musk Mallow",
+      "Whorled Mallow"
+    ]
+  },
+  "marrubium-vulgare": {
+    "title": "White Horehound",
+    "useCase": "The herb is used (Marrubii herba); it contains the bitter compound marrubiin. The EMA recognises it as a traditional herbal medicinal product: as an expectorant for coughs associated with colds, for mild digestive complaints with bloating and for temporary loss of appetite."
+  },
+  "matricaria-chamomilla": {
+    "title": "German Chamomile",
+    "useCase": "The flower heads (Matricariae flos) and the essential oil are used. The EMA recognises chamomile flowers as a traditional herbal medicinal product for several uses: for mild gastrointestinal complaints with bloating and cramps, for inhalation in colds, for small ulcers and inflammation in the mouth and throat, and externally for mild skin inflammation, superficial wounds and small boils.",
+    "otherSpeciesTitles": [
+      "Pineappleweed"
+    ]
+  },
+  "melissa-officinalis": {
+    "title": "Lemon Balm",
+    "useCase": "The leaves are used (Melissae folium). The EMA recognises them as a traditional herbal medicinal product for mild symptoms of stress, as a sleep aid and for mild digestive complaints with bloating."
+  },
+  "mentha-piperita": {
+    "title": "Peppermint",
+    "useCase": "The leaves and the essential oil are used. According to the EMA, peppermint oil is supported by studies for abdominal cramps, bloating and abdominal pain, especially in irritable bowel syndrome, and externally on the forehead and temples for mild tension headaches (adults only). The leaves are used traditionally for digestive complaints, and the oil also for cold symptoms."
+  },
+  "mentha-villosa": {
+    "title": "Apple Mint",
+    "useCase": "In the Philippines, where the plant is called “yerba buena”, it is one of the medicinal plants recommended by the government and is used mainly as a tea or poultice for pain such as headaches and aching limbs. Reliable clinical studies are lacking."
+  },
+  "mentha-aquatica": {
+    "title": "Water Mint",
+    "useCase": "In the Middle Ages and early modern period water mint was used, among other things, for stitches in the side. Today it has no significant medicinal importance."
+  },
+  "mentha-arvensis": {
+    "title": "Corn Mint",
+    "useCase": "An essential oil with a very high menthol content is obtained from the herb and is listed in the European Pharmacopoeia as “mint oil”. Like peppermint oil, it is used externally for headaches and inhaled for colds. Studies specifically on corn mint are largely lacking."
+  },
+  "mentha-spicata": {
+    "title": "Spearmint",
+    "useCase": "The leaves are mainly used as a culinary herb and for tea (for example Moroccan mint tea). In folk medicine they are taken as a tea for bloating and digestive complaints. Their effectiveness has not been proven by clinical studies."
+  },
+  "meum-athamanticum": {
+    "title": "Spignel",
+    "useCase": "The root was used in many ways as a remedy in the Middle Ages. Today it is mainly used to make herbal liqueurs and spignel schnapps, which are traditionally considered to aid digestion. Its effectiveness has not been proven."
+  },
+  "momordica-charantia": {
+    "title": "Bitter Melon",
+    "useCase": "The fruits are eaten as a vegetable in Asia. In folk medicine and as a food supplement they are offered to lower blood sugar in type 2 diabetes. The clinical evidence is poor and the products are mostly not standardised; they do not replace diabetes treatment."
+  },
+  "mucuna-pruriens": {
+    "title": "Velvet Bean",
+    "useCase": "The seeds naturally contain L-dopa, the active substance also used in Parkinson's disease; in Ayurveda the plant is used, among other things, in this context. The plant is poisonous, and the hairs on the pods cause severe itching. Self-treatment is not advisable because the content of active substances varies."
+  },
+  "mutellina-adonidifolia": {
+    "title": "Alpine Lovage",
+    "useCase": "The aromatic roots were formerly used in folk medicine for digestive complaints and other ailments, and the herb was considered good for the stomach. Today alpine lovage has no medicinal importance."
+  },
+  "myosotis-arvensis": {
+    "title": "Field Forget-me-not",
+    "useCase": "The plant is used only in homeopathy, mainly for swollen lymph nodes. This effect has not been confirmed scientifically."
+  },
+  "myrica-gale": {
+    "title": "Bog Myrtle",
+    "useCase": "The leaves were formerly used to flavour beer (gruit) and as a remedy against fleas and insects, as old German names such as “Flohkraut” (flea herb) suggest. There is no recognised medicinal use; larger amounts are considered unsafe."
+  },
+  "myristica-fragrans": {
+    "title": "Nutmeg",
+    "useCase": "Nutmeg and mace are spices. In Ayurveda nutmeg is used for diarrhoea and digestive complaints; reliable clinical studies are lacking. Just a few grams can cause poisoning because of its constituent myristicin."
+  },
+  "myrtus-communis": {
+    "title": "Myrtle",
+    "useCase": "The essential oil of the leaves helps to loosen mucus. In folk medicine myrtle and myrtle oil are used for respiratory diseases. In Germany capsules containing myrtol, a distillate that also contains myrtle oil, are authorised for bronchitis and sinusitis; there are no separate studies on myrtle alone."
+  },
+  "nardostachys-grandiflora": {
+    "title": "Spikenard",
+    "useCase": "Spikenard oil, which is already mentioned in the Bible as an anointing oil, is obtained from the rhizome. In Ayurveda the plant (jatamansi) is used much like valerian for restlessness and sleep disorders. Its effectiveness has not been proven by clinical studies."
+  },
+  "nasturtium-officinale": {
+    "title": "Watercress",
+    "useCase": "The leaves are eaten as a salad and are rich in vitamin C and mustard oils; they were formerly used to prevent scurvy. In naturopathy watercress is recommended for spring cures. Any further healing effects have not been proven."
+  },
+  "ocimum-basilicum": {
+    "title": "Basil",
+    "useCase": "Basil is mainly a culinary herb. In Mediterranean folk medicine the herb is used for loss of appetite, bloating and a feeling of fullness. Its effectiveness has not been proven; the estragole it contains is considered unsafe in larger amounts."
+  },
+  "ocimum-tenuiflorum": {
+    "title": "Holy Basil",
+    "useCase": "Tulsi is an important medicinal plant in Ayurveda and is drunk as a tea for general strengthening and against stress. It has antibacterial effects in the laboratory; some small clinical studies suggest a stress-reducing effect. Its effectiveness is not yet well supported."
+  },
+  "oenothera-biennis": {
+    "title": "Evening Primrose",
+    "useCase": "The evening primrose oil pressed from the seeds is used. The EMA recognises it as a traditional herbal medicinal product to relieve itching in short-term and long-term dry skin. Its effectiveness for atopic eczema and other uses named in naturopathy is not sufficiently proven."
+  },
+  "okoubaka-aubrevillei": {
+    "title": "Okoubaka",
+    "useCase": "In West Africa the powdered bark is used to prevent poisoning and as a decoction for skin diseases. In Europe it is only used in homeopathy. Its effectiveness has not been proven."
+  },
+  "oldenlandia-affinis": {
+    "title": "Kalata-kalata",
+    "useCase": "In Central Africa a tea made from the plant is traditionally drunk to promote contractions during childbirth. This is due to small ring-shaped proteins (cyclotides such as kalata B1), which are now being studied in drug research. Safe use of the plant itself has not been established."
+  },
+  "olea-europaea": {
+    "title": "Olive Tree",
+    "useCase": "The leaves are used (Oleae folium). The EMA recognises them as a traditional herbal medicinal product to promote excretion through the kidneys in mild fluid retention, after a doctor has ruled out serious causes. Olive oil is a food and, because of its unsaturated fatty acids, is considered beneficial for the heart and circulation."
+  },
+  "ononis-spinosa": {
+    "title": "Spiny Restharrow",
+    "useCase": "The root is used (Ononidis radix). The EMA recognises it as a traditional herbal medicinal product to increase the amount of urine and flush the urinary tract in mild urinary complaints. Plenty of fluid should be drunk with it."
+  },
+  "origanum-dictamnus": {
+    "title": "Dittany of Crete",
+    "useCase": "The herb is used as a tea. The EMA recognises it as a traditional herbal medicinal product for coughs associated with colds, for mild gastrointestinal complaints such as a feeling of fullness, and as a compress for mild skin inflammation and bruises."
+  },
+  "origanum-majorana": {
+    "title": "Marjoram",
+    "useCase": "The herb is used (Origani majoranae herba). The EMA recognises it as a traditional herbal medicinal product: internally for mild digestive complaints with bloating, and as an ointment for irritated skin around the nostrils, for example during a cold."
+  },
+  "origanum-vulgare": {
+    "title": "Oregano",
+    "useCase": "Oregano is mainly a spice. The herb is occasionally included in tea blends for cramping gastrointestinal complaints. The essential oil with thymol and carvacrol has antibacterial effects in the laboratory; its effectiveness in humans has not been proven.",
+    "otherSpeciesTitles": [
+      "Greek Oregano"
+    ]
+  },
+  "paeonia-officinalis": {
+    "title": "Common Peony",
+    "useCase": "The flowers, roots and seeds of the peony were formerly used medicinally, among other things against seizures. For the roots of related species used in Chinese medicine, the EMA was unable to produce a monograph because the data are insufficient. The plant is mildly poisonous.",
+    "otherSpeciesTitles": [
+      "Crimean Peony",
+      "Chinese Peony",
+      ""
+    ]
+  },
+  "paliurus-spina-christi": {
+    "title": "Christ's Thorn",
+    "useCase": "In Mediterranean countries the fruits are used in folk medicine for diabetes. Laboratory experiments showed that fruit extracts improve the uptake of sugar into cells; studies in humans are still lacking."
+  },
+  "panax-ginseng": {
+    "title": "Ginseng",
+    "useCase": "The root is used (Ginseng radix). The EMA recognises it as a traditional herbal medicinal product for states of weakness such as tiredness and exhaustion, for adults only. Other effects attributed to it, for example on the immune system or memory, are not sufficiently proven."
+  },
+  "papaver-somniferum": {
+    "title": "Opium Poppy",
+    "useCase": "Opium, which contains morphine, codeine and other alkaloids, is obtained from the latex of the unripe capsules. These isolated active substances are still among the most important painkillers and cough medicines and are available on prescription only. The plant itself is not suitable for self-treatment; growing it in Germany requires a licence. The seeds (poppy seeds) are a food."
+  },
+  "papaver-rhoeas": {
+    "title": "Common Poppy",
+    "useCase": "In folk medicine the petals are used as a tea for coughs and hoarseness and as a mild sedative; mainly they serve as a colouring in tea blends. Their effectiveness has not been proven. The plant contains the mildly poisonous alkaloid rhoeadine."
+  },
+  "passiflora-incarnata": {
+    "title": "Passionflower",
+    "useCase": "The herb is used (Passiflorae herba). The EMA recognises it as a traditional herbal medicinal product for mild symptoms of stress and as a sleep aid, from the age of 12. It is often combined with valerian, hops or lemon balm."
+  },
+  "pausinystalia-yohimbe": {
+    "title": "Yohimbe",
+    "useCase": "The bark contains the alkaloid yohimbine and is traditionally used in Central Africa as an aphrodisiac. Yohimbine was formerly authorised as a drug for erectile dysfunction, but its effect is poorly supported. It can cause a racing heart, raised blood pressure and anxiety; bark products are therefore not recommended."
+  },
+  "peganum-harmala": {
+    "title": "Syrian Rue",
+    "useCase": "In the Middle East and Western Asia the seeds are traditionally used for incense and as a dye. They contain psychoactive harmala alkaloids that can dangerously increase the effects of many medicines and food components. There is no recognised medicinal use; the seeds are poisonous."
+  },
+  "petroselinum-crispum": {
+    "title": "Parsley",
+    "useCase": "Parsley is mainly a culinary herb. In folk medicine the herb and root are used as a diuretic; their effectiveness is not sufficiently proven. The fruits contain a lot of apiole, which is poisonous and can cause miscarriage; parsley fruits and oil must not be used during pregnancy."
+  },
+  "peumus-boldus": {
+    "title": "Boldo",
+    "useCase": "The leaves are used (Boldi folium). The EMA recognises them as a traditional herbal medicinal product for digestive complaints and mild gastrointestinal cramps, for adults only. Boldo should not be used without medical advice in diseases of the bile ducts."
+  },
+  "phytolacca-americana": {
+    "title": "American Pokeweed",
+    "useCase": "Raw parts of the plant, especially the roots and seeds, are poisonous. The berries were formerly used to colour wine, and the root was used in North American folk medicine. Today the plant is only used in homeopathy; its effectiveness has not been proven."
+  },
+  "pimpinella-anisum": {
+    "title": "Anise",
+    "useCase": "The fruits (Anisi fructus) and the essential oil are used. The EMA recognises both as traditional herbal medicinal products for mild digestive complaints with bloating and as an expectorant for coughs associated with colds. They should not be taken for longer than two weeks."
+  },
+  "pimpinella-saxifraga": {
+    "title": "Burnet-saxifrage",
+    "useCase": "The root is used (Pimpinellae radix); it contains essential oil. In folk medicine it is used as an expectorant for coughs and as a gargle for inflammation in the mouth and throat. Its effectiveness has not been proven by studies."
+  },
+  "piper-auritum": {
+    "title": "Hoja Santa",
+    "useCase": "The leaves (hoja santa) are a seasoning in Mexico. In Mexican folk medicine they are used externally to treat wounds and internally against fever and diarrhoea. Their effectiveness has not been proven; the leaves contain safrole, which is considered carcinogenic."
+  },
+  "piper-cubeba": {
+    "title": "Cubeb Pepper",
+    "useCase": "The dried fruits are a spice. In folk medicine they are used as an expectorant for bronchitis and for inflammation of the urinary tract. Their effectiveness has not been proven by modern studies."
+  },
+  "plantago-lanceolata": {
+    "title": "Ribwort Plantain",
+    "useCase": "The leaves are used (Plantaginis lanceolatae folium); they contain mucilage. The EMA recognises them as a traditional herbal medicinal product to soothe irritation of the mouth and throat with a dry, irritating cough. In folk medicine crushed fresh leaves are also placed on insect bites; this has not been proven."
+  },
+  "plantago-major": {
+    "title": "Broadleaf Plantain",
+    "useCase": "In folk medicine fresh, crushed leaves are placed on small wounds and insect bites, and the juice is used for coughs. In the laboratory constituents such as aucubin show anti-inflammatory effects. Its effectiveness in humans has not been proven by studies."
+  },
+  "plantago-ovata": {
+    "title": "Psyllium (Ispaghula)",
+    "useCase": "The seeds and especially their husks (psyllium husks), which swell strongly, are used. According to the EMA, their efficacy is supported by studies for habitual constipation, when a soft stool is desirable (for example with haemorrhoids), for irritable bowel syndrome with constipation, and as a supplement to diet for raised cholesterol. They must be taken with plenty of fluid and at a different time from other medicines."
+  },
+  "potentilla-erecta": {
+    "title": "Tormentil",
+    "useCase": "The tannin-rich rhizome is used (Tormentillae rhizoma). The EMA recognises it as a traditional herbal medicinal product for mild diarrhoea and mild inflammation of the oral mucosa, for adults only."
+  },
+  "prunella-vulgaris": {
+    "title": "Self-heal",
+    "useCase": "In folk medicine the herb is used as a gargle for inflammation in the mouth and throat and externally on wounds; in Chinese medicine the fruiting spikes are used. Its effectiveness has not been proven by clinical studies."
+  },
+  "prunus-spinosa": {
+    "title": "Blackthorn",
+    "useCase": "After the first frost the fruits (sloes) are made into juice, purée or liqueur. In historical medicine the flowers and fruits were used mainly for diarrhoea, bladder complaints and as a tonic; the fruits contain tannins. Their effectiveness has not been proven."
+  },
+  "ptelea-trifoliata": {
+    "title": "Common Hoptree",
+    "useCase": "The bitter bark was used in the herbal medicine of Native North Americans; today the hoptree is only used in homeopathy. Its effectiveness has not been proven."
+  },
+  "pulicaria-dysenterica": {
+    "title": "Common Fleabane",
+    "useCase": "The herb was formerly used against dysentery, which gave the plant its name; the flowers were also used to adulterate arnica. It shows an antibacterial effect in the laboratory. Today it has no medicinal importance."
+  },
+  "pulmonaria-officinalis": {
+    "title": "Lungwort",
+    "useCase": "The herb contains mucilage, tannins and silicic acid. As its name suggests, it is used in folk medicine for coughs and respiratory diseases. Its effectiveness has not been proven by studies."
+  },
+  "pulsatilla-vulgaris": {
+    "title": "Pasque Flower",
+    "useCase": "The fresh plant is poisonous and strongly irritates the skin. For this reason it was hardly used in folk medicine; today it is only used in homeopathy. Its effectiveness has not been proven."
+  },
+  "quassia-amara": {
+    "title": "Quassia",
+    "useCase": "The wood and bark contain the intensely bitter substance quassin. They are used as a bitter for loss of appetite and digestive complaints and also as a natural insecticide. Their effectiveness for digestive complaints has not been proven by modern studies."
+  },
+  "rhamnus-prinoides": {
+    "title": "Gesho",
+    "useCase": "In southern Africa twigs are traditionally used as protective charms, and the fruits and leaves are taken as herbal medicine for various diseases. In Ethiopia the leaves (gesho) are used to flavour mead and beer. Its effectiveness has not been proven."
+  },
+  "rheum-rhaponticum": {
+    "title": "Rhapontic Rhubarb",
+    "useCase": "The root is used; it contains oestrogen-like plant compounds (hydroxystilbenes). A special extract is authorised in Germany for the treatment of menopausal symptoms; several controlled studies showed relief of hot flushes. Unlike other rhubarb species, the root has no laxative effect."
+  },
+  "rhodiola-rosea": {
+    "title": "Roseroot",
+    "useCase": "The root and rhizome are used. The EMA recognises them as a traditional herbal medicinal product for the temporary relief of symptoms of stress such as tiredness and feelings of weakness, for adults only. Other effects attributed to it, for example on memory and concentration, are not sufficiently proven."
+  },
+  "ricinus-communis": {
+    "title": "Castor Oil Plant",
+    "useCase": "Castor oil, pressed from the seeds, is used. According to the EMA, it is supported for short-term use in occasional constipation, for adults only and for no more than one week without medical supervision. The seeds themselves are highly poisonous because of the protein toxin ricin, which is not present in the oil."
+  },
+  "rosa-pendulina": {
+    "title": "Alpine Rose",
+    "useCase": "The rose hips are used in a similar way to those of the dog rose. They are rich in vitamin C and are taken in folk medicine as a tea or purée when the need is increased, for example during colds. Any further healing effect has not been proven."
+  },
+  "rosmarinus-officinalis": {
+    "title": "Rosemary",
+    "useCase": "The leaves (Rosmarini folium) and the essential oil are used. The EMA recognises them as a traditional herbal medicinal product: internally for digestive complaints and mild gastrointestinal cramps, and externally (for example as a bath additive) as a supportive treatment for mild muscle and joint pain and mild circulatory disorders. Excessive doses can trigger seizures; use during pregnancy is discouraged."
+  },
+  "rubus-chamaemorus": {
+    "title": "Cloudberry",
+    "useCase": "The berries are a food and rich in vitamin C; they were formerly used by sailors in the north to prevent scurvy. The tannin-containing leaves are used in folk medicine for diarrhoea. Their effectiveness has not been proven."
+  },
+  "rubus-odoratus": {
+    "title": "Purple-flowering Raspberry",
+    "useCase": "Some Native North Americans used the fruits, leaves and roots for coughs, diarrhoea and toothache, among other things. In Europe the plant is mainly grown as an ornamental. Its effectiveness has not been proven."
+  },
+  "rumex-alpinus": {
+    "title": "Monk's Rhubarb",
+    "useCase": "In the Middle Ages the root was used as a local substitute for laxative rhubarb root (“monk's rhubarb”), and the leaves served as cattle fodder and an emergency vegetable. Today monk's rhubarb has no medicinal importance."
+  },
+  "rheum-palmatum": {
+    "title": "Chinese Rhubarb",
+    "useCase": "The root and rhizome are used (Rhei radix); they contain laxative anthraquinones. According to the EMA, rhubarb root is supported for short-term use in occasional constipation, from the age of 12 and for no more than one week."
+  },
+  "rosa-damascena": {
+    "title": "Damask Rose",
+    "useCase": "The petals are used; rose oil and rose water are also obtained from them. The EMA recognises rose petals as a traditional herbal medicinal product for mild inflammation of the skin and of the mouth and throat. Other effects, for example in aromatherapy, have not been proven."
+  },
+  "salvadora-persica": {
+    "title": "Toothbrush Tree",
+    "useCase": "Twigs and roots are chewed as a natural toothbrush (miswak). Studies show that they can remove dental plaque about as well as a toothbrush; in addition, their constituents have antibacterial effects in the laboratory. Any further healing effect has not been proven."
+  },
+  "salvia-miltiorrhiza": {
+    "title": "Red Sage (Danshen)",
+    "useCase": "In traditional Chinese medicine the root (danshen) is used mainly for cardiovascular diseases. The EMA was unable to produce a monograph because the data are insufficient. Together with anticoagulant medicines such as warfarin it can increase the risk of bleeding."
+  },
+  "salvia-officinalis": {
+    "title": "Common Sage",
+    "useCase": "The leaves are used (Salviae officinalis folium). The EMA recognises them as a traditional herbal medicinal product for inflammation in the mouth and throat, mild digestive complaints and excessive sweating, and externally for mild skin inflammation. The essential oil contains poisonous thujone; the EMA has not produced a monograph for the oil alone, and sage tea should not be drunk long-term."
+  },
+  "salvia-sclarea": {
+    "title": "Clary Sage",
+    "useCase": "An essential oil obtained from the flower spikes is used mainly in perfumes and in aromatherapy, for example for relaxation and menstrual complaints. Research on this is at an early stage; its effectiveness has not been proven."
+  },
+  "sambucus-nigra": {
+    "title": "Black Elder",
+    "useCase": "Mainly the flowers are used (Sambuci flos). The EMA recognises them as a traditional herbal medicinal product to relieve early symptoms of a cold. The EMA was unable to produce a monograph for the berries; they are mildly poisonous when raw and must be heated before eating."
+  },
+  "sanguisorba-officinalis": {
+    "title": "Great Burnet",
+    "useCase": "The root and herb are rich in tannins. As the name (Latin for “absorbing blood”) suggests, they are used in folk medicine to stop bleeding and for diarrhoea. Their effectiveness has not been proven by clinical studies.",
+    "otherSpeciesTitles": [
+      "Salad Burnet"
+    ]
+  },
+  "satureja-hortensis": {
+    "title": "Summer Savory",
+    "useCase": "Savory is mainly a spice, especially for pulses. In folk medicine it is used for bloating and digestive complaints. The essential oil with carvacrol has antibacterial effects in the laboratory; its effectiveness in humans has not been proven."
+  },
+  "saussurea-costus": {
+    "title": "Costus Root",
+    "useCase": "The root is used in Ayurveda and Chinese medicine mainly for digestive complaints and respiratory diseases; its oil also serves as a fragrance. Its effectiveness has not been proven. The plant is endangered by over-collection and protected internationally."
+  },
+  "schisandra-chinensis": {
+    "title": "Schisandra",
+    "useCase": "In Chinese medicine the berries are used as a tonic and for a great many complaints, including insomnia and liver diseases. Small studies suggest a performance-enhancing and liver-protecting effect. For most of the uses mentioned there is no reliable evidence."
+  },
+  "scutellaria-baicalensis": {
+    "title": "Baikal Skullcap",
+    "useCase": "The root is one of the most frequently used medicinal plants in traditional Chinese medicine, mainly for inflammation and feverish infections. In the laboratory constituents such as baicalin have anti-inflammatory and antibacterial effects. Its effectiveness in humans has not been proven; there are reports of liver damage caused by products."
+  },
+  "sechium-edule": {
+    "title": "Chayote",
+    "useCase": "The fruit (chayote) is a vegetable. In traditional Latin American herbal medicine a tea for kidney stones is made from the leaves. Its effectiveness has not been proven."
+  },
+  "senegalia-catechu": {
+    "title": "Black Catechu",
+    "useCase": "Catechu, a tannin-rich extract, is obtained from the heartwood. In Ayurveda it is used for diarrhoea and as a gargle for inflammation in the mouth and throat. Its effectiveness has not been proven by modern studies."
+  },
+  "senegalia-senegal": {
+    "title": "Gum Arabic Tree",
+    "useCase": "The tree yields gum arabic, which is used as a thickener (E 414) in foods and medicines. In pharmacy it is used as an excipient and in lozenges intended to soothe the throat. No healing effect of its own has been proven."
+  },
+  "senna-alexandrina": {
+    "title": "Senna",
+    "useCase": "The leaves and fruits (senna leaves, senna pods) are used; they contain laxative anthranoids. According to the EMA, they are supported for short-term use in occasional constipation, from the age of 12 and for no more than one week. Long-term use can damage the bowel and lead to potassium deficiency."
+  },
+  "sigesbeckia-orientalis": {
+    "title": "St Paul's Wort",
+    "useCase": "In traditional Chinese medicine the herb (Xi Xian Cao) is used for rheumatic joint complaints; it is also used externally in folk medicine on wounds and for skin problems. Its effectiveness has not been proven by clinical studies."
+  },
+  "silybum-marianum": {
+    "title": "Milk Thistle",
+    "useCase": "The fruits are used (Silybi mariani fructus); they contain the active complex silymarin. The EMA recognises them as a traditional herbal medicinal product for digestive complaints with a feeling of fullness and to support liver function, after a doctor has ruled out serious diseases. Its effectiveness in liver diseases is not sufficiently proven. The isolated active substance silibinin is used in hospitals for death cap mushroom poisoning."
+  },
+  "siraitia-grosvenorii": {
+    "title": "Monk Fruit",
+    "useCase": "The fruit (monk fruit) is now used mainly as a calorie-free sweetener. In traditional Chinese medicine it is taken as a tea for coughs and sore throats. Its effectiveness has not been proven."
+  },
+  "sisymbrium-officinale": {
+    "title": "Hedge Mustard",
+    "useCase": "The herb is used (Sisymbrii officinalis herba). The EMA recognises it as a traditional herbal medicinal product for hoarseness and sore throats, for example as lozenges. This is where its old German name “Sängerkraut” (singer's herb) comes from."
+  },
+  "smallanthus-sonchifolius": {
+    "title": "Yacón",
+    "useCase": "The tubers (yacón) are a food from the Andes. They contain a lot of fructo-oligosaccharides, which are hardly digested and, as dietary fibre, support the gut flora; yacón syrup is therefore used as a sugar substitute. Its effectiveness for constipation or diabetes has only been studied in small trials and is not sufficiently proven."
+  },
+  "solidago-virgaurea": {
+    "title": "European Goldenrod",
+    "useCase": "The flowering herb is used (Solidaginis virgaureae herba). The EMA recognises it as a traditional herbal medicinal product to increase the amount of urine and flush the urinary tract in mild urinary complaints. Plenty of fluid should be drunk with it."
+  },
+  "sorbus-aucuparia": {
+    "title": "Rowan",
+    "useCase": "Raw, the berries are hard to digest because of parasorbic acid, but cooked they are edible and rich in vitamin C; they were formerly used to prevent scurvy. Today they are mainly made into jam and schnapps. Any further healing effect has not been proven."
+  },
+  "stellaria-media": {
+    "title": "Common Chickweed",
+    "useCase": "The young shoots are eaten as a wild vegetable and salad and are rich in vitamin C. In folk medicine the herb is applied externally as a poultice or ointment for itchy skin and small wounds. Its effectiveness has not been proven."
+  },
+  "stevia-rebaudiana": {
+    "title": "Stevia",
+    "useCase": "The leaves contain steviol glycosides, which are about 300 times sweeter than sugar and are authorised as a sweetener (E 960). They can replace sugar, for example in diabetes or to reduce calories. A healing effect of its own, for example on blood pressure or blood sugar, is not sufficiently proven."
+  },
+  "symphytum-officinale": {
+    "title": "Comfrey",
+    "useCase": "The root is used (Symphyti radix), only externally as an ointment or poultice. The EMA recognises it as a traditional herbal medicinal product for mild sprains and bruises, for adults only and for no more than ten days. Comfrey must not be taken internally because of its liver-damaging pyrrolizidine alkaloids.",
+    "otherSpeciesTitles": [
+      "Russian Comfrey",
+      "Comfrey"
+    ]
+  },
+  "tanacetum-balsamita": {
+    "title": "Costmary",
+    "useCase": "In naturopathy a tea made from the leaves is offered for cramping gastrointestinal complaints and bloating. Costmary is no longer used in medicine; its effectiveness has not been proven. Today it is mainly grown as a fragrant plant."
+  },
+  "tanacetum-parthenium": {
+    "title": "Feverfew",
+    "useCase": "The herb is used (Tanaceti parthenii herba). The EMA recognises it as a traditional herbal medicinal product to prevent migraine, after a doctor has ruled out serious causes; it usually has to be taken for more than two months. It must not be used during pregnancy."
+  },
+  "tanacetum-vulgare": {
+    "title": "Tansy",
+    "useCase": "Tansy was formerly used against worm infections. Just a few grams cause poisoning because of the thujone it contains; better-tolerated deworming medicines are available today. The plant is therefore no longer used medicinally."
+  },
+  "taraxacum-sect-ruderalia": {
+    "title": "Common Dandelion",
+    "useCase": "The root and herb (Taraxaci radix cum herba) and the leaves are used. The EMA recognises them as a traditional herbal medicinal product to increase the amount of urine in mild urinary complaints, and for mild digestive complaints with a feeling of fullness and temporary loss of appetite. The young leaves are also eaten as a salad."
+  },
+  "terminalia-catappa": {
+    "title": "Tropical Almond",
+    "useCase": "The seeds (tropical almonds) are edible. In folk medicine the bark is said to help against diarrhoea and stomach cramps; the tannin-rich leaves are used in aquariums. Its effectiveness in humans has not been proven."
+  },
+  "teucrium-chamaedrys": {
+    "title": "Wall Germander",
+    "useCase": "Germander was formerly used for fever and gout. After tea made from the plant for weight loss caused severe liver damage, any use is now discouraged."
+  },
+  "teucrium-scorodonia": {
+    "title": "Wood Sage",
+    "useCase": "In some regions wood sage was used like sage as a wound remedy. Today it is only used in homeopathy; its effectiveness has not been proven. Related germander species can damage the liver."
+  },
+  "thuja-occidentalis": {
+    "title": "Northern White Cedar",
+    "useCase": "All parts of the plant are poisonous, mainly because of the thujone in the essential oil. Preparations were formerly used in folk medicine and in products to strengthen the immune system; today the plant is used almost only in homeopathy, for example against warts. Its effectiveness has not been proven."
+  },
+  "thymus-vulgaris": {
+    "title": "Common Thyme",
+    "useCase": "The herb (Thymi herba) and the essential oil are used. The EMA recognises both as traditional herbal medicinal products for productive coughs associated with colds; the oil is also used externally or as a bath additive for cold symptoms. Thyme is often combined with ivy or primrose in cough syrups.",
+    "otherSpeciesTitles": [
+      "Lemon Thyme"
+    ]
+  },
+  "tilia-platyphyllos": {
+    "title": "Large-leaved Lime",
+    "useCase": "The flowers (Tiliae flos) of large-leaved and small-leaved lime are used. The EMA recognises them as a traditional herbal medicinal product to relieve cold symptoms and for mild symptoms of stress. The frequently mentioned sweat-inducing effect is hardly supported by studies."
+  },
+  "trachyspermum-ammi": {
+    "title": "Ajwain",
+    "useCase": "The fruits (ajwain) are a spice in Indian cuisine and contain a lot of thymol. In Indian folk medicine they are used for digestive complaints and bloating and for coughs. Their effectiveness has not been proven by clinical studies."
+  },
+  "trigonella-foenum-graecum": {
+    "title": "Fenugreek",
+    "useCase": "The seeds are used (Trigonellae foenugraeci semen). The EMA recognises them as a traditional herbal medicinal product: internally for temporary loss of appetite and externally as a poultice for mild skin inflammation. A blood-sugar-lowering effect is being studied but is not sufficiently proven."
+  },
+  "turnera-diffusa": {
+    "title": "Damiana",
+    "useCase": "In Mexico the leaves are drunk as a tea or liqueur, traditionally mainly as an aphrodisiac and for colds. Its effectiveness has not been proven by clinical studies."
+  },
+  "tussilago-farfara": {
+    "title": "Coltsfoot",
+    "useCase": "The leaves are among the oldest cough remedies and contain soothing mucilage. However, the plant contains pyrrolizidine alkaloids, which damage the liver and may be carcinogenic. Wild-collected coltsfoot should therefore not be used; pharmacies at most sell special alkaloid-free cultivars."
+  },
+  "uncaria-tomentosa": {
+    "title": "Cat's Claw",
+    "useCase": "In Peru the bark is used in folk medicine for inflammation and joint complaints and is offered as a remedy to strengthen the immune system. In the laboratory its constituents affect immune cells. The EMA was unable to produce a monograph because the data are insufficient."
+  },
+  "urtica-dioica": {
+    "title": "Stinging Nettle",
+    "useCase": "The leaves or herb and the root are used. The EMA recognises the herb and leaves as a traditional herbal medicinal product to increase the amount of urine in mild urinary complaints and for mild joint pain; the herb also for oily skin. The root is recognised traditionally for urinary complaints caused by benign prostate enlargement, after a doctor has ruled out serious causes.",
+    "otherSpeciesTitles": [
+      "Siberian Motherwort",
+      "Fen Nettle",
+      "Tailed Nettle",
+      "Mulberry-leaved Nettle",
+      "Roman Nettle",
+      "Small Nettle"
+    ]
+  },
+  "vaccinium-myrtillus": {
+    "title": "Bilberry",
+    "useCase": "The fruits are used. The EMA recognises dried bilberries as a traditional herbal medicinal product for mild diarrhoea and mild inflammation of the oral mucosa. Fresh bilberries are recognised traditionally for heavy legs caused by mild circulatory disorders. Fresh berries do not have a constipating effect in diarrhoea."
+  },
+  "valeriana-officinalis": {
+    "title": "Valerian",
+    "useCase": "The root is used (Valerianae radix). According to the EMA, a dry extract is supported by studies for mild nervous tension and difficulty falling asleep; other preparations and the essential oil are recognised traditionally for mild symptoms of stress and as a sleep aid. The effect often only sets in after two to four weeks of regular use."
+  },
+  "verbena-officinalis": {
+    "title": "Common Vervain",
+    "useCase": "The herb was traditionally credited with diuretic, bile-stimulating and anti-rheumatic effects. It is an ingredient of a combination product authorised in Germany for sinusitis. Its effectiveness on its own has not been proven."
+  },
+  "veronica-officinalis": {
+    "title": "Heath Speedwell",
+    "useCase": "The flowering herb is used (Veronicae herba). In folk medicine it is taken as a tea for coughs and respiratory diseases and applied externally for skin complaints. Its effectiveness has not been proven."
+  },
+  "viola-odorata": {
+    "title": "Sweet Violet",
+    "useCase": "Sweet violet has been used as a medicinal plant since antiquity, in folk medicine mainly as a cough syrup and externally for eczema. Constituents such as saponins and mucilage could explain a soothing effect. Its effectiveness has not been proven by clinical studies."
+  },
+  "vitex-agnus-castus": {
+    "title": "Chaste Tree",
+    "useCase": "The fruits are used (Agni casti fructus). According to the EMA, a specific dry extract is supported by studies for premenstrual syndrome (PMS) when taken for three months. Other preparations are recognised traditionally for mild complaints before menstruation."
+  },
+  "warburgia-salutaris": {
+    "title": "Pepper-bark Tree",
+    "useCase": "In southern Africa traditional healers use the peppery-tasting bark for many complaints, especially colds, coughs and infections. In the laboratory its constituents have antibacterial and antifungal effects. Its effectiveness has not been proven by clinical studies; the tree is severely endangered by overuse."
+  },
+  "crataegus-spec": {
+    "title": "Hawthorn",
+    "useCase": "The leaves with flowers are used (Crataegi folium cum flore). The EMA recognises them as a traditional herbal medicinal product for temporary nervous heart complaints such as palpitations, after a doctor has ruled out serious causes, and for mild symptoms of stress. Heart failure must not be self-treated with it."
+  },
+  "xanthium-sibiricum": {
+    "title": "Siberian Cocklebur",
+    "useCase": "In traditional Chinese medicine the fruits (Cang Er Zi) are used for sinusitis and headaches. The fruits and seedlings are poisonous and can cause severe liver damage. Its effectiveness has not been proven."
+  },
+  "xysmalobium-undulatum": {
+    "title": "Uzara",
+    "useCase": "The root is used; it contains cardiac glycosides that mainly inhibit bowel movement. A uzara extract is authorised in Germany as a medicine for non-specific acute diarrhoea. It should not be taken together with heart medicines (digitalis)."
+  },
+  "zingiber-officinale": {
+    "title": "Ginger",
+    "useCase": "The rhizome is used (Zingiberis rhizoma). According to the EMA, ginger powder is supported for preventing nausea and vomiting in motion sickness; it is also used traditionally for mild cramping gastrointestinal complaints with bloating. Other effects attributed to it, for example in rheumatism, are not sufficiently proven."
+  },
+  "ziziphus-jujuba": {
+    "title": "Jujube",
+    "useCase": "The fruits (jujube, Chinese date) are a food. In traditional Chinese medicine they are considered to strengthen digestion and to be calming, and the seeds are used for sleep disorders. Their effectiveness has not been proven by clinical studies."
+  }
+}
