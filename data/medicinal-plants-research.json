@@ -1,0 +1,247 @@
+{
+  "abies-balsamea": {
+    "useCase": "Nordamerikanische Ureinwohner nutzten die Balsam-Tanne als vielseitige Heilpflanze: Das Harz diente als antiseptische Salbe und als Umschlag bei offenen Wunden, Insektenstichen und Furunkeln und wurde gegen Erkältungen gekaut. Aus der Rinde bereitete man einen Aufguss gegen Husten, aus den Nadeln einen abführenden Tee. Auch der aus dem Harz gewonnene Kanadabalsam galt traditionell als Erkältungsmittel.",
+    "source": {
+      "label": "Wikipedia (en): Abies balsamea",
+      "url": "https://en.wikipedia.org/wiki/Abies_balsamea"
+    }
+  },
+  "acacia-baileyana": {
+    "useCase": "Für die Cootamundra-Akazie ist in den geprüften Quellen keine medizinische Verwendung beschrieben. Sie wird vor allem wegen ihrer duftenden, goldgelben Blüten als Zierpflanze angebaut und dient Bienen als Nahrungsquelle für die Honigproduktion.",
+    "source": {
+      "label": "Wikipedia (en): Acacia baileyana",
+      "url": "https://en.wikipedia.org/wiki/Acacia_baileyana"
+    }
+  },
+  "acorus-americanus": {
+    "useCase": "Der Amerikanische Kalmus wurde von nordamerikanischen Ureinwohnern und frühen europäischen Siedlern vielfältig genutzt. Der Gattungsname Acorus geht auf eine antike Verwendung von Kalmus in der Kräutermedizin gegen Augenentzündungen zurück. Anders als der verwandte Kalmus (Acorus calamus), den die US-Behörde FDA 1968 wegen des Inhaltsstoffs β-Asaron als Arznei verbot, enthält diese Art kein β-Asaron.",
+    "source": {
+      "label": "Wikipedia (en): Acorus americanus",
+      "url": "https://en.wikipedia.org/wiki/Acorus_americanus"
+    }
+  },
+  "aesculus-parviflora": {
+    "useCase": "Für die Strauch-Rosskastanie selbst ist keine medizinische Verwendung belegt; sie wird in Gärten und Parks als Zierpflanze gepflanzt. Medizinisch genutzt wird dagegen die verwandte Gewöhnliche Rosskastanie: Ihr Wirkstoffgemisch Aescin wirkt gefäßstärkend und entzündungshemmend und wird etwa bei Krampfadern und Hämorrhoiden eingesetzt.",
+    "source": {
+      "label": "Wikipedia: Gewöhnliche Rosskastanie",
+      "url": "https://de.wikipedia.org/wiki/Gewöhnliche_Rosskastanie"
+    }
+  },
+  "aquilegia-grata": {
+    "useCase": "Für die Angenehme Akelei, eine seltene und geschützte Art aus dem Orjen-Gebirge in Montenegro, ist keine eigene medizinische Verwendung bekannt. Die verwandte Gemeine Akelei wurde früher in der Volksmedizin bei Menstruationsbeschwerden, Nervosität und Hautkrankheiten eingesetzt und wird noch in der Homöopathie verwendet; in der modernen Pflanzenheilkunde spielt sie keine Rolle mehr.",
+    "source": {
+      "label": "Wikipedia: Gemeine Akelei",
+      "url": "https://de.wikipedia.org/wiki/Gemeine_Akelei"
+    }
+  },
+  "aquilegia-kitaibelii": {
+    "useCase": "Für die Kitaibel-Akelei, eine geschützte, nur in Kroatien und Bosnien-Herzegowina vorkommende Art, ist keine eigene medizinische Verwendung bekannt. Die verwandte Gemeine Akelei wurde früher in der Volksmedizin bei Menstruationsbeschwerden, Nervosität und Hautkrankheiten eingesetzt und wird noch in der Homöopathie verwendet; in der modernen Pflanzenheilkunde spielt sie keine Rolle mehr.",
+    "source": {
+      "label": "Wikipedia: Gemeine Akelei",
+      "url": "https://de.wikipedia.org/wiki/Gemeine_Akelei"
+    }
+  },
+  "aquilegia-nikolicii": {
+    "useCase": "Für Aquilegia nikolicii, eine seltene und gefährdete Akelei-Art aus Serbien, Bosnien und Montenegro, ist keine eigene medizinische Verwendung bekannt. Die verwandte Gemeine Akelei wurde früher in der Volksmedizin bei Menstruationsbeschwerden, Nervosität und Hautkrankheiten eingesetzt und wird noch in der Homöopathie verwendet; in der modernen Pflanzenheilkunde spielt sie keine Rolle mehr.",
+    "source": {
+      "label": "Wikipedia: Gemeine Akelei",
+      "url": "https://de.wikipedia.org/wiki/Gemeine_Akelei"
+    }
+  },
+  "artemisia-maritima": {
+    "useCase": "Der Strand-Beifuß wurde früher als Bittermittel geschätzt: Der englische Botaniker John Hill beschrieb ihn 1771 als appetitanregend. Verwendet wurden die blühenden Triebspitzen und jungen Sprosse, die Apotheker mit Zucker zu einer Konserve verarbeiteten. Die Pflanze enthält außerdem den Wirkstoff Santonin.",
+    "source": {
+      "label": "Wikipedia (en): Artemisia maritima",
+      "url": "https://en.wikipedia.org/wiki/Artemisia_maritima"
+    }
+  },
+  "betonica-betoniciflora": {
+    "useCase": "Für Betonica betoniciflora ist keine eigene medizinische Verwendung belegt. Die verwandte Echte Betonie (Heilziest) wurde früher bei Erkrankungen der Atemwege, des Magen-Darm-Trakts und der Harnwege sowie gegen Schmerzen eingesetzt. Aus der heutigen Arzneipraxis ist sie verschwunden, in der Volksmedizin wird sie aber weiterhin genutzt.",
+    "source": {
+      "label": "Wikipedia: Echte Betonie",
+      "url": "https://de.wikipedia.org/wiki/Echte_Betonie"
+    }
+  },
+  "betonica-grandiflora": {
+    "useCase": "Für die Großblütige Betonie ist keine eigene medizinische Verwendung belegt. Die verwandte Echte Betonie (Heilziest) wurde früher bei Erkrankungen der Atemwege, des Magen-Darm-Trakts und der Harnwege sowie gegen Schmerzen eingesetzt. Aus der heutigen Arzneipraxis ist sie verschwunden, in der Volksmedizin wird sie aber weiterhin genutzt.",
+    "source": {
+      "label": "Wikipedia: Echte Betonie",
+      "url": "https://de.wikipedia.org/wiki/Echte_Betonie"
+    }
+  },
+  "betonica-haussknechtii": {
+    "useCase": "Für Betonica haussknechtii ist keine eigene medizinische Verwendung belegt. Die verwandte Echte Betonie (Heilziest) wurde früher bei Erkrankungen der Atemwege, des Magen-Darm-Trakts und der Harnwege sowie gegen Schmerzen eingesetzt. Aus der heutigen Arzneipraxis ist sie verschwunden, in der Volksmedizin wird sie aber weiterhin genutzt.",
+    "source": {
+      "label": "Wikipedia: Echte Betonie",
+      "url": "https://de.wikipedia.org/wiki/Echte_Betonie"
+    }
+  },
+  "betonica-hirsuta": {
+    "useCase": "Für die Dichtblüten-Betonie ist keine eigene medizinische Verwendung belegt. Die verwandte Echte Betonie (Heilziest) wurde früher bei Erkrankungen der Atemwege, des Magen-Darm-Trakts und der Harnwege sowie gegen Schmerzen eingesetzt. Aus der heutigen Arzneipraxis ist sie verschwunden, in der Volksmedizin wird sie aber weiterhin genutzt.",
+    "source": {
+      "label": "Wikipedia: Echte Betonie",
+      "url": "https://de.wikipedia.org/wiki/Echte_Betonie"
+    }
+  },
+  "betonica-nivea": {
+    "useCase": "Für Betonica nivea ist keine eigene medizinische Verwendung belegt. Die verwandte Echte Betonie (Heilziest) wurde früher bei Erkrankungen der Atemwege, des Magen-Darm-Trakts und der Harnwege sowie gegen Schmerzen eingesetzt. Aus der heutigen Arzneipraxis ist sie verschwunden, in der Volksmedizin wird sie aber weiterhin genutzt.",
+    "source": {
+      "label": "Wikipedia: Echte Betonie",
+      "url": "https://de.wikipedia.org/wiki/Echte_Betonie"
+    }
+  },
+  "betonica-orientalis": {
+    "useCase": "Für Betonica orientalis ist keine eigene medizinische Verwendung belegt. Die verwandte Echte Betonie (Heilziest) wurde früher bei Erkrankungen der Atemwege, des Magen-Darm-Trakts und der Harnwege sowie gegen Schmerzen eingesetzt. Aus der heutigen Arzneipraxis ist sie verschwunden, in der Volksmedizin wird sie aber weiterhin genutzt.",
+    "source": {
+      "label": "Wikipedia: Echte Betonie",
+      "url": "https://de.wikipedia.org/wiki/Echte_Betonie"
+    }
+  },
+  "betonica-ossetica": {
+    "useCase": "Für Betonica ossetica ist keine eigene medizinische Verwendung belegt. Die verwandte Echte Betonie (Heilziest) wurde früher bei Erkrankungen der Atemwege, des Magen-Darm-Trakts und der Harnwege sowie gegen Schmerzen eingesetzt. Aus der heutigen Arzneipraxis ist sie verschwunden, in der Volksmedizin wird sie aber weiterhin genutzt.",
+    "source": {
+      "label": "Wikipedia: Echte Betonie",
+      "url": "https://de.wikipedia.org/wiki/Echte_Betonie"
+    }
+  },
+  "betonica-scardica": {
+    "useCase": "Für Betonica scardica ist keine eigene medizinische Verwendung belegt. Die verwandte Echte Betonie (Heilziest) wurde früher bei Erkrankungen der Atemwege, des Magen-Darm-Trakts und der Harnwege sowie gegen Schmerzen eingesetzt. Aus der heutigen Arzneipraxis ist sie verschwunden, in der Volksmedizin wird sie aber weiterhin genutzt.",
+    "source": {
+      "label": "Wikipedia: Echte Betonie",
+      "url": "https://de.wikipedia.org/wiki/Echte_Betonie"
+    }
+  },
+  "betonica-serotina": {
+    "useCase": "Für die Späte Betonie ist keine eigene medizinische Verwendung belegt. Die verwandte Echte Betonie (Heilziest) wurde früher bei Erkrankungen der Atemwege, des Magen-Darm-Trakts und der Harnwege sowie gegen Schmerzen eingesetzt. Aus der heutigen Arzneipraxis ist sie verschwunden, in der Volksmedizin wird sie aber weiterhin genutzt.",
+    "source": {
+      "label": "Wikipedia: Echte Betonie",
+      "url": "https://de.wikipedia.org/wiki/Echte_Betonie"
+    }
+  },
+  "cannabis-ruderalis": {
+    "useCase": "Ruderal-Hanf wird traditionell in der russischen und mongolischen Volksmedizin genutzt, vor allem gegen Depressionen. Weil er sehr wenig THC, aber meist vergleichsweise viel CBD enthält, wurde er mit anderen Sorten zur medizinischen Cannabis-Sorte Bediol gekreuzt, die Patientinnen und Patienten auf Rezept erhalten.",
+    "source": {
+      "label": "Wikipedia (en): Cannabis ruderalis",
+      "url": "https://en.wikipedia.org/wiki/Cannabis_ruderalis"
+    }
+  },
+  "clinopodium-thymifolium": {
+    "useCase": "Zur Quendelblättrigen Bergminze gibt es kaum Angaben: In der ethnobotanischen Datenbank von James Duke (US-Landwirtschaftsministerium) wird sie lediglich allgemein als Heilpflanze geführt, ohne konkrete Anwendungen zu nennen.",
+    "source": {
+      "label": "Dr. Duke's Phytochemical and Ethnobotanical Databases (USDA)",
+      "url": "https://phytochem.nal.usda.gov/node/5977"
+    }
+  },
+  "colchicum-bulbocodium": {
+    "useCase": "Die Frühlingslichtblume ist stark giftig: Sie enthält wie die Herbstzeitlose das Alkaloid Colchicin, und ihr Verzehr kann tödlich sein. Für die Pflanze selbst gibt es keine belegte Heilanwendung. Der isolierte Wirkstoff Colchicin wird dagegen als Arzneimittel gegen Gicht eingesetzt – ausschließlich unter ärztlicher Aufsicht.",
+    "source": {
+      "label": "NC State Extension: Colchicum bulbocodium",
+      "url": "https://plants.ces.ncsu.edu/plants/colchicum-bulbocodium/"
+    }
+  },
+  "commiphora-myrrha": {
+    "useCase": "Das Harz des Myrrhenbaums, die Myrrhe, setzten schon antike Ärzte gegen Wunden sowie zur Unterstützung von Verdauung und Menstruation ein. Es wirkt antibakteriell und pilzhemmend und wird traditionell als zusammenziehendes, antiseptisches und krampflösendes Mittel verwendet, etwa bei Zahnfleischentzündungen, Mundgeschwüren und Halsschmerzen.",
+    "source": {
+      "label": "Wikipedia (en): Commiphora myrrha",
+      "url": "https://en.wikipedia.org/wiki/Commiphora_myrrha"
+    }
+  },
+  "hypericum-montanum": {
+    "useCase": "Für das Berg-Johanniskraut ist keine eigene medizinische Verwendung belegt. Das verwandte Echte Johanniskraut ist dagegen seit der Antike als Heilpflanze bekannt und gehört in Europa zu den am häufigsten eingesetzten pflanzlichen Arzneimitteln bei leichten bis mittelschweren Depressionen; seine Wirksamkeit ist allerdings umstritten.",
+    "source": {
+      "label": "Wikipedia: Echtes Johanniskraut",
+      "url": "https://de.wikipedia.org/wiki/Echtes_Johanniskraut"
+    }
+  },
+  "lamium-purpureum": {
+    "useCase": "Die Purpurrote Taubnessel hat eine lange Tradition in der englischen Volksmedizin: Schon ein angelsächsischer Heilsegen aus dem 9. Jahrhundert verwendet sie für eine Salbe gegen plötzliche, stechende Schmerzen. Kräuterkundige nutzen sie bis heute, etwa als Salbe, die gereizte, juckende oder wunde Haut beruhigen soll.",
+    "source": {
+      "label": "Wikipedia (en): Lamium purpureum",
+      "url": "https://en.wikipedia.org/wiki/Lamium_purpureum"
+    }
+  },
+  "malva-moschata": {
+    "useCase": "Die Moschus-Malve ist eine alte Heilpflanze. Ältere Kräuterbücher beschreiben alle Pflanzenteile als entzündungshemmend, reizlindernd, harntreibend und abführend. Blätter und Blüten werden als Umschlag bei Prellungen, Entzündungen und Insektenstichen sowie innerlich bei Erkrankungen der Atemwege verwendet.",
+    "source": {
+      "label": "Useful Temperate Plants: Malva moschata",
+      "url": "https://temperate.theferns.info/plant/Malva+moschata"
+    }
+  },
+  "malva-verticillata": {
+    "useCase": "Die Früchte der Quirl-Malve (Fructus Malvae) sind im Arzneibuch der Volksrepublik China verzeichnet. In der Traditionellen Chinesischen Medizin gelten sie als harntreibend und abschwellend und werden bei Harnverhalt, Ödemen und Harnwegsinfekten eingesetzt. Ältere chinesische Arzneibücher schreiben ihnen außerdem eine milchfördernde, aber auch eine fehlgeburtsauslösende Wirkung zu.",
+    "source": {
+      "label": "Molecules 2022: Fructus Malvae (Übersichtsarbeit)",
+      "url": "https://www.mdpi.com/1420-3049/27/17/5678"
+    }
+  },
+  "matricaria-discoidea": {
+    "useCase": "Blüten und Kraut der Strahlenlosen Kamille lassen sich als Tee aufbrühen. Extrakte aus den Blüten und oberirdischen Pflanzenteilen zeigten in Untersuchungen eine schmerzlindernde und leicht beruhigende Wirkung und gelten als ungiftig.",
+    "source": {
+      "label": "Wikipedia (en): Matricaria discoidea",
+      "url": "https://en.wikipedia.org/wiki/Matricaria_discoidea"
+    }
+  },
+  "mentha-villosa": {
+    "useCase": "Die Hain-Minze, auf den Philippinen und in Kuba „Yerba buena“ genannt, hat auf den Philippinen eine lange Tradition als Heilpflanze: Sie gehört dort zu den zehn Heilpflanzen, deren Wirksamkeit die Regierung offiziell anerkennt. In Europa wurde sie früher in Arznei- und Gewürzgärten angebaut.",
+    "source": {
+      "label": "Wikipedia (en): Mentha × villosa",
+      "url": "https://en.wikipedia.org/wiki/Mentha_×_villosa"
+    }
+  },
+  "origanum-majorana": {
+    "useCase": "Majoran ist ein altes Heilkraut, das schon Hippokrates als antiseptisches Mittel nutzte. Traditionell wurden Majoran oder Majoranöl unter anderem bei Erkältungen, Husten, Krämpfen, Magen-Darm-Beschwerden, Kopf- und Muskelschmerzen sowie als harntreibendes Mittel verwendet, etwa als Tee, Tinktur oder Umschlag. Nicht alles davon ist belegt; nachgewiesen ist z. B. die antibakterielle Wirkung des enthaltenen Carvacrols.",
+    "source": {
+      "label": "Wikipedia (en): Marjoram",
+      "url": "https://en.wikipedia.org/wiki/Marjoram"
+    }
+  },
+  "paeonia-peregrina": {
+    "useCase": "Paeonia peregrina wird traditionell wegen ihrer schmerzlindernden, beruhigenden und entzündungshemmenden Eigenschaften geschätzt und bei Erkrankungen der weiblichen Geschlechtsorgane sowie bei Blutstauungen empfohlen. Auch in der rumänischen Volksmedizin gilt diese Pfingstrose als Pflanze mit Heilkräften.",
+    "source": {
+      "label": "Plants 2025: Pfingstrosen in Bulgarien (Übersichtsarbeit)",
+      "url": "https://www.mdpi.com/2223-7747/14/6/969"
+    }
+  },
+  "paliurus-spina-christi": {
+    "useCase": "Die Früchte des Christusdorns werden in Mittelmeerländern häufig volksmedizinisch zur Behandlung von Diabetes eingesetzt. Laborversuche an Leberzellen zeigten, dass Fruchtextrakte die Aufnahme von Glukose verbessern; Studien am Menschen fehlen bisher.",
+    "source": {
+      "label": "BMC Complementary Medicine and Therapies 2023",
+      "url": "https://doi.org/10.1186/s12906-023-03977-y"
+    }
+  },
+  "sanguisorba-minor": {
+    "useCase": "Der Kleine Wiesenknopf wurde in der europäischen Volksmedizin genutzt, um äußere und innere Blutungen zu stillen und offene Wunden zu behandeln. Als Tinktur oder Aufguss half er traditionell auch bei Bindehautentzündung, Fieber und Durchfall. Wissenschaftlich belegt sind diese Anwendungen bisher nicht.",
+    "source": {
+      "label": "Plants 2023: Sanguisorba minor (Übersichtsarbeit)",
+      "url": "https://www.mdpi.com/2223-7747/12/11/2128"
+    }
+  },
+  "thymus-citriodorus": {
+    "useCase": "Der Zitronen-Thymian wird nicht nur als Küchenkraut, sondern auch als Heilpflanze angebaut. Genutzt werden seine Blätter für Kräutertees sowie sein ätherisches Öl, unter anderem in Hausmitteln, als antiseptisches Mittel und zur Unterstützung der Atemwege.",
+    "source": {
+      "label": "Wikipedia (en): Thymus citriodorus",
+      "url": "https://en.wikipedia.org/wiki/Thymus_citriodorus"
+    }
+  },
+  "urtica-cannabina": {
+    "useCase": "Die Sibirische Hanfnessel gilt in China als traditionelle Heil- und Nahrungspflanze. In Laborstudien zeigten ihre Extrakte entzündungshemmende Eigenschaften, und im Tierversuch senkte ein Extrakt den Blutzuckeranstieg nach dem Essen. Studien am Menschen fehlen bisher.",
+    "source": {
+      "label": "Journal of Food Science 2026: Urtica cannabina",
+      "url": "https://doi.org/10.1111/1750-3841.71417"
+    }
+  },
+  "urtica-kioviensis": {
+    "useCase": "Eine Übersichtsarbeit zu Brennnessel-Arten nennt für die Röhricht-Brennnessel traditionelle Anwendungen bei Gelenkentzündungen (Arthritis) sowie eine leberschützende und antivirale Wirkung. Die bekannteste Heilpflanze der Gattung ist die verwandte Große Brennnessel.",
+    "source": {
+      "label": "Evid. Based Complement. Alternat. Med. 2022: Urtica-Arten (Übersichtsarbeit)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8894011/"
+    }
+  },
+  "urtica-pilulifera": {
+    "useCase": "Die Pillen-Brennnessel wird in der Volksmedizin verschiedener Länder vielfältig eingesetzt, unter anderem bei Haut- und Prostatabeschwerden, rheumatoider Arthritis, Diabetes, Entzündungen, inneren Blutungen und Blutarmut sowie als harntreibendes und milchförderndes Mittel. Wissenschaftlich untersucht wurde vor allem ihre blutzuckersenkende Wirkung.",
+    "source": {
+      "label": "Evid. Based Complement. Alternat. Med. 2022: Urtica-Arten (Übersichtsarbeit)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8894011/"
+    }
+  }
+}

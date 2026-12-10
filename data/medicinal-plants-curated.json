@@ -1,0 +1,4016 @@
+{
+  "abies-balsamea": {
+    "useCase": "Verwendet werden Harz, Rinde und Nadeln. Indigene Völker Nordamerikas nutzten das Harz äußerlich bei Wunden und Insektenstichen und Aufgüsse aus der Rinde bei Husten und Erkältungen. Eine Wirksamkeit ist durch Studien nicht belegt. Das Harz (Kanadabalsam) wird heute vor allem technisch genutzt, etwa als Einbettungsmittel in der Mikroskopie.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Haut & Wunden",
+      "Atemwege & Erkältung"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia (en): Abies balsamea",
+        "url": "https://en.wikipedia.org/wiki/Abies_balsamea"
+      }
+    ]
+  },
+  "acacia-baileyana": {
+    "useCase": "Eine medizinische Verwendung ist in den geprüften Quellen nicht beschrieben. Die Cootamundra-Akazie wird vor allem als Zierpflanze angebaut.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia (en): Acacia baileyana",
+        "url": "https://en.wikipedia.org/wiki/Acacia_baileyana"
+      }
+    ]
+  },
+  "acanthosicyos-horridus": {
+    "useCase": "Frucht und Samen sind essbar. In Namibia wird die Pflanze volksmedizinisch bei Magenschmerzen und zur Behandlung von Wunden verwendet. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Nara (Pflanze)",
+        "url": "https://de.wikipedia.org/wiki/Nara_(Pflanze)"
+      }
+    ]
+  },
+  "achillea-millefolium": {
+    "useCase": "Verwendet werden Kraut und Blüten (Millefolii herba, Millefolii flos). Die Europäische Arzneimittel-Agentur (EMA) erkennt Zubereitungen als traditionelles pflanzliches Arzneimittel an bei vorübergehender Appetitlosigkeit, leichten Verdauungsbeschwerden mit Blähungen, leichten Krämpfen während der Menstruation und kleinen oberflächlichen Wunden. Weitere volksmedizinische Anwendungen sind nicht belegt.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen",
+      "Krämpfe",
+      "Frauenheilkunde",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Millefolii herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/millefolii-herba"
+      },
+      {
+        "label": "EMA/HMPC: Millefolii flos",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/millefolii-flos"
+      },
+      {
+        "label": "Wikipedia: Gemeine Schafgarbe",
+        "url": "https://de.wikipedia.org/wiki/Gemeine_Schafgarbe"
+      }
+    ]
+  },
+  "aconitum-napellus": {
+    "useCase": "Alle Pflanzenteile sind stark giftig, schon geringe Mengen können tödlich sein. Die Kommission E des früheren Bundesgesundheitsamtes bewertete Eisenhut negativ: Eine Anwendung als Heilpflanze ist wegen der Risiken nicht vertretbar. Eisenhut wird heute nur noch in stark verdünnten homöopathischen Zubereitungen verwendet.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Blauer Eisenhut",
+        "url": "https://de.wikipedia.org/wiki/Blauer_Eisenhut"
+      }
+    ]
+  },
+  "acorus-calamus": {
+    "useCase": "Verwendet wird der Wurzelstock (Rhizom). Traditionell diente Kalmus in Europa und in der ayurvedischen Medizin als Bittermittel bei Appetitlosigkeit und Verdauungsbeschwerden. Von der Anwendung wird heute abgeraten, weil viele Sorten den als krebserregend eingestuften Inhaltsstoff β-Asaron enthalten.",
+    "evidence": "keine",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Kalmus (Art)",
+        "url": "https://de.wikipedia.org/wiki/Kalmus_(Art)"
+      }
+    ]
+  },
+  "actaea-racemosa": {
+    "useCase": "Verwendet wird der Wurzelstock (Cimicifugae rhizoma). Nach Bewertung der EMA ist die Wirksamkeit bestimmter Extrakte bei Wechseljahresbeschwerden wie Hitzewallungen und starkem Schwitzen durch Studien ausreichend belegt. Die Präparate sind nur für erwachsene Frauen vorgesehen und sollen ohne ärztliche Rücksprache nicht länger als sechs Monate eingenommen werden.",
+    "evidence": "belegt",
+    "areas": [
+      "Frauenheilkunde"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Cimicifugae rhizoma",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/cimicifugae-rhizoma"
+      },
+      {
+        "label": "Wikipedia: Traubensilberkerze",
+        "url": "https://de.wikipedia.org/wiki/Traubensilberkerze"
+      }
+    ]
+  },
+  "actaea-spicata": {
+    "useCase": "Die Pflanze, besonders die Beeren, gilt als giftig. Eine anerkannte medizinische Anwendung gibt es nicht; frühere volksmedizinische Verwendungen sind nicht belegt. Zubereitungen werden heute nur in der Homöopathie verwendet.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Ähriges Christophskraut",
+        "url": "https://de.wikipedia.org/wiki/Ähriges_Christophskraut"
+      }
+    ]
+  },
+  "adonis-vernalis": {
+    "useCase": "Verwendet wird das Kraut (Adonidis herba). Es enthält herzwirksame Glykoside, die die Herzkraft steigern. Die Kommission E sah 1988 eine Anwendung bei leichter Herzschwäche vor. Wegen der geringen therapeutischen Breite ist die Pflanze giftig und darf nur in standardisierten Arzneimitteln unter ärztlicher Aufsicht angewendet werden.",
+    "evidence": "keine",
+    "areas": [
+      "Herz & Kreislauf"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Frühlings-Adonisröschen",
+        "url": "https://de.wikipedia.org/wiki/Frühlings-Adonisröschen"
+      }
+    ]
+  },
+  "aegopodium-podagraria": {
+    "useCase": "Verwendet werden die Blätter, die auch als Wildgemüse gegessen werden. Volksmedizinisch galt Giersch als Mittel gegen Gicht und rheumatische Beschwerden, worauf der alte Name „Zipperleinskraut“ hinweist. Eine Wirksamkeit ist durch Studien nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Rheuma, Gelenke & Schmerzen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Giersch",
+        "url": "https://de.wikipedia.org/wiki/Giersch"
+      }
+    ]
+  },
+  "aesculus-hippocastanum": {
+    "useCase": "Verwendet werden die Samen (Hippocastani semen). Nach Bewertung der EMA ist die Wirksamkeit von Samenextrakten bei chronischer Venenschwäche mit geschwollenen, schweren Beinen und Krampfadern durch Studien belegt. Traditionell werden sie außerdem bei leichten Venenbeschwerden und Blutergüssen angewendet. Der Hauptwirkstoff ist das Saponingemisch Aescin.",
+    "evidence": "belegt",
+    "areas": [
+      "Herz & Kreislauf"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Hippocastani semen",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/hippocastani-semen"
+      },
+      {
+        "label": "EMA/HMPC: Hippocastani cortex",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/hippocastani-cortex"
+      },
+      {
+        "label": "Wikipedia: Gewöhnliche Rosskastanie",
+        "url": "https://de.wikipedia.org/wiki/Gewöhnliche_Rosskastanie"
+      }
+    ]
+  },
+  "agrimonia-eupatoria": {
+    "useCase": "Verwendet wird das blühende Kraut (Agrimoniae herba), das reich an Gerbstoffen ist. Die EMA erkennt es als traditionelles pflanzliches Arzneimittel an: innerlich bei leichtem Durchfall, zum Gurgeln bei leichten Entzündungen im Mund- und Rachenraum und äußerlich bei leichten Hautentzündungen und kleinen oberflächlichen Wunden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen",
+      "Mund & Rachen",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Agrimoniae herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/agrimoniae-herba"
+      },
+      {
+        "label": "Wikipedia: Gemeiner Odermennig",
+        "url": "https://de.wikipedia.org/wiki/Gemeiner_Odermennig"
+      }
+    ]
+  },
+  "alchemilla": {
+    "useCase": "Verwendet wird das Kraut (Alchemillae herba), das reich an Gerbstoffen ist. Die Kommission E bewertete es 1986 positiv bei leichten, unspezifischen Durchfallerkrankungen. Die volksmedizinische Verwendung bei Frauenleiden, auf die der Name hinweist, ist nicht belegt.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Frauenmantel",
+        "url": "https://de.wikipedia.org/wiki/Frauenmantel"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Alchemilla_xanthochlora_001.JPG",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Alchemilla_xanthochlora_001.JPG"
+  },
+  "aleurites-moluccanus": {
+    "useCase": "Die Samen (Lichtnüsse) sind roh giftig und werden nur geröstet als Gewürz verwendet. Das aus ihnen gepresste Öl wird traditionell äußerlich bei Hautkrankheiten und innerlich als mildes Abführmittel genutzt. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Haut & Wunden",
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Lichtnussbaum",
+        "url": "https://de.wikipedia.org/wiki/Lichtnussbaum"
+      }
+    ]
+  },
+  "allium-ampeloprasum": {
+    "useCase": "Zwiebeln und Blätter werden als Gemüse und Gewürz gegessen. Volksmedizinisch wird die Art ähnlich wie Knoblauch verwendet; ihr wird eine verdauungsfördernde Wirkung zugeschrieben. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Ackerlauch",
+        "url": "https://de.wikipedia.org/wiki/Ackerlauch"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/8/81/A.ampeloprasum_1.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:A.ampeloprasum_1.jpg"
+  },
+  "allium-sativum": {
+    "useCase": "Verwendet wird die Zwiebel (Allii sativi bulbus). Die EMA erkennt Knoblauchzubereitungen als traditionelles pflanzliches Arzneimittel zur Vorbeugung altersbedingter Gefäßveränderungen (Arteriosklerose) und zur Linderung von Erkältungssymptomen an. Eine deutliche Senkung des LDL-Cholesterins konnte in Studien nicht nachgewiesen werden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Herz & Kreislauf",
+      "Atemwege & Erkältung"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Allii sativi bulbus",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/allii-sativi-bulbus"
+      },
+      {
+        "label": "Wikipedia: Knoblauch",
+        "url": "https://de.wikipedia.org/wiki/Knoblauch"
+      }
+    ]
+  },
+  "allium-ursinum": {
+    "useCase": "Die Blätter werden als Gemüse und Gewürz gegessen. Volksmedizinisch wird Bärlauch bei Magen-Darm-Beschwerden mit Blähungen verwendet; ähnlich wie Knoblauch werden ihm kreislauffördernde Eigenschaften zugeschrieben. Klinische Studien dazu fehlen.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Bärlauch",
+        "url": "https://de.wikipedia.org/wiki/Bärlauch"
+      }
+    ]
+  },
+  "aloe-vera": {
+    "useCase": "Verwendet werden zwei verschiedene Produkte. Der eingedickte Saft aus der Blattrinde wirkt stark abführend: Nach Bewertung der EMA ist er zur kurzfristigen Anwendung bei gelegentlicher Verstopfung belegt (höchstens eine Woche, ab 12 Jahren). Das Gel aus dem Blattinneren wird äußerlich zur Hautpflege verwendet, etwa bei Sonnenbrand; seine medizinische Wirksamkeit ist durch Studien nicht ausreichend belegt.",
+    "evidence": "belegt",
+    "areas": [
+      "Verdauung & Magen",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Aloes folii succus siccatus",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/aloes-folii-succus-siccatus"
+      },
+      {
+        "label": "Wikipedia: Echte Aloe",
+        "url": "https://de.wikipedia.org/wiki/Echte_Aloe"
+      }
+    ]
+  },
+  "alpinia-officinarum": {
+    "useCase": "Verwendet wird der Wurzelstock, der auch als Gewürz dient. Er enthält ätherisches Öl und Scharfstoffe und wird traditionell bei Appetitlosigkeit, Verdauungsbeschwerden und Blähungen eingesetzt; die chinesischen Arzneibücher führen ihn bei Magenschmerzen und Erbrechen. Klinische Belege fehlen.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Echter Galgant",
+        "url": "https://de.wikipedia.org/wiki/Echter_Galgant"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/0/08/Galangae1.JPG",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Galangae1.JPG"
+  },
+  "althaea-officinalis": {
+    "useCase": "Verwendet wird die Wurzel (Althaeae radix), die viele Schleimstoffe enthält. Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel an bei Reizungen der Mund- und Rachenschleimhaut mit trockenem Reizhusten sowie bei leichten Magen-Darm-Beschwerden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Mund & Rachen",
+      "Atemwege & Erkältung",
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Althaeae radix",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/althaeae-radix"
+      },
+      {
+        "label": "Wikipedia: Echter Eibisch",
+        "url": "https://de.wikipedia.org/wiki/Echter_Eibisch"
+      }
+    ]
+  },
+  "ammi-visnaga": {
+    "useCase": "Die Früchte enthalten Khellin und Visnadin, die gefäßerweiternd und krampflösend wirken. Aus Khellin wurden früher Mittel gegen Angina pectoris abgeleitet, und es diente als Vorbild für den Asthma-Wirkstoff Cromoglicinsäure. Die Kommission E bewertete die Droge 1994 negativ: Die Wirksamkeit ist nicht ausreichend belegt, zudem bestehen Risiken wie eine erhöhte Lichtempfindlichkeit der Haut.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Bischofskraut",
+        "url": "https://de.wikipedia.org/wiki/Bischofskraut"
+      }
+    ]
+  },
+  "anagallis-arvensis": {
+    "useCase": "Die ganze Pflanze ist giftig, besonders die Wurzel. Seit der Antike wurde sie äußerlich bei Wunden und für zahlreiche weitere Leiden empfohlen. Heute hat sie keine Bedeutung als Heilpflanze; eine Wirksamkeit ist nicht belegt.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Acker-Gauchheil",
+        "url": "https://de.wikipedia.org/wiki/Acker-Gauchheil"
+      }
+    ]
+  },
+  "angelica-archangelica": {
+    "useCase": "Verwendet wird die Wurzel (Angelicae radix), die Bitterstoffe und ätherisches Öl enthält. Die Kommission E bewertete sie positiv bei Appetitlosigkeit und Verdauungsbeschwerden wie leichten Magen-Darm-Krämpfen, Völlegefühl und Blähungen. Enthaltene Furanocumarine können die Haut lichtempfindlich machen.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen",
+      "Krämpfe"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Arznei-Engelwurz",
+        "url": "https://de.wikipedia.org/wiki/Arznei-Engelwurz"
+      }
+    ]
+  },
+  "angelica-dahurica": {
+    "useCase": "Verwendet wird die Wurzel in der traditionellen chinesischen Medizin. Das chinesische Arzneibuch führt sie unter anderem bei Kopfschmerzen infolge von Erkältungen, verstopfter Nase und Zahnschmerzen. Eine Wirksamkeit ist durch Studien nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Kopfschmerzen & Migräne",
+      "Atemwege & Erkältung"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Sibirische Engelwurz",
+        "url": "https://de.wikipedia.org/wiki/Sibirische_Engelwurz"
+      }
+    ]
+  },
+  "angelica-sinensis": {
+    "useCase": "Die Wurzel (Dang Gui) wird in der traditionellen chinesischen Medizin vor allem bei Menstruationsbeschwerden und ausbleibender Regelblutung verwendet. Die EMA konnte mangels ausreichender Daten keine Monographie erstellen; eine Wirksamkeit ist durch Studien nicht belegt. Die Wurzel kann die Wirkung gerinnungshemmender Medikamente verstärken.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Frauenheilkunde"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Angelicae sinensis radix",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/angelicae-sinensis-radix"
+      },
+      {
+        "label": "Wikipedia: Chinesische Engelwurz",
+        "url": "https://de.wikipedia.org/wiki/Chinesische_Engelwurz"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/2/24/Danggui_Angelica_sinensis.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Danggui_Angelica_sinensis.jpg"
+  },
+  "aquilegia-vulgaris": {
+    "useCase": "Die Pflanze, auch die Samen, gilt als giftverdächtig. In der modernen Pflanzenheilkunde wird die Akelei nicht mehr verwendet; frühere volksmedizinische Anwendungen sind nicht belegt. Zubereitungen gibt es nur noch in der Homöopathie.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Gemeine Akelei",
+        "url": "https://de.wikipedia.org/wiki/Gemeine_Akelei"
+      }
+    ]
+  },
+  "arctostaphylos-uva-ursi": {
+    "useCase": "Verwendet werden die Blätter (Uvae ursi folium), die Arbutin enthalten. Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel an bei Beschwerden leichter, wiederkehrender Infektionen der unteren Harnwege, etwa Brennen beim Wasserlassen. Die Anwendung ist nur für erwachsene Frauen, höchstens eine Woche und erst nach ärztlichem Ausschluss ernster Ursachen vorgesehen.",
+    "evidence": "traditionell",
+    "areas": [
+      "Harnwege & Nieren",
+      "Entzündungen & Infektionen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Uvae ursi folium",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/uvae-ursi-folium"
+      },
+      {
+        "label": "Wikipedia: Echte Bärentraube",
+        "url": "https://de.wikipedia.org/wiki/Echte_Bärentraube"
+      }
+    ]
+  },
+  "argentina-anserina": {
+    "useCase": "Verwendet wird das Kraut (Anserinae herba), das Gerbstoffe enthält. Die Kommission E bewertete es positiv bei leichten, unspezifischen Durchfällen, leichten Entzündungen der Mund- und Rachenschleimhaut und unterstützend bei Menstruationsbeschwerden. Die volksmedizinische Verwendung bei Muskelkrämpfen ist nicht belegt.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen",
+      "Mund & Rachen",
+      "Frauenheilkunde"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Gänsefingerkraut",
+        "url": "https://de.wikipedia.org/wiki/Gänsefingerkraut"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/5/51/Argentina_anserina_14541485.jpeg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Argentina_anserina_14541485.jpeg"
+  },
+  "argyreia-nervosa": {
+    "useCase": "In der ayurvedischen Medizin werden Wurzel und Blätter als Stärkungsmittel und Aphrodisiakum verwendet; eine Wirksamkeit ist nicht belegt. Die Samen enthalten das psychoaktive Lysergsäureamid (LSA) und werden als Rauschmittel missbraucht, was zu schweren Nebenwirkungen führen kann.",
+    "evidence": "volksmedizin",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Hawaiianische Holzrose",
+        "url": "https://de.wikipedia.org/wiki/Hawaiianische_Holzrose"
+      }
+    ]
+  },
+  "aristolochia-clematitis": {
+    "useCase": "Die Pflanze enthält Aristolochiasäuren, die die Nieren schädigen und krebserregend sind. Arzneimittel mit Osterluzei verloren in Deutschland 1981 ihre Zulassung. Früher wurde sie vor allem zur Wundbehandlung und in der Geburtshilfe verwendet.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Gewöhnliche Osterluzei",
+        "url": "https://de.wikipedia.org/wiki/Gewöhnliche_Osterluzei"
+      }
+    ]
+  },
+  "arnica-montana": {
+    "useCase": "Verwendet werden die Blüten (Arnicae flos). Die EMA erkennt Zubereitungen als traditionelles pflanzliches Arzneimittel zur äußerlichen Anwendung bei Blutergüssen, Verstauchungen und örtlich begrenzten Muskelschmerzen an. Innerlich darf Arnika wegen des giftigen Inhaltsstoffs Helenalin nicht angewendet werden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Rheuma, Gelenke & Schmerzen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Arnicae flos",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/arnicae-flos"
+      },
+      {
+        "label": "Wikipedia: Arnika",
+        "url": "https://de.wikipedia.org/wiki/Arnika"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/2/28/Arnica_montana_%28mountain_arnica%29%2C_flowers_%28SaatPilot%29.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Arnica_montana_(mountain_arnica),_flowers_(SaatPilot).jpg"
+  },
+  "aronia-spec": {
+    "useCase": "Die Beeren werden als Obst, Saft und Nahrungsergänzungsmittel verwendet. Wegen ihres hohen Gehalts an Polyphenolen (Anthocyanen) gelten sie in Osteuropa als gesundheitsfördernd. Eine Wirkung gegen bestimmte Krankheiten ist durch Studien nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Apfelbeeren",
+        "url": "https://de.wikipedia.org/wiki/Apfelbeeren"
+      }
+    ]
+  },
+  "artemisia-abrotanum": {
+    "useCase": "Das Kraut enthält ätherisches Öl und Bitterstoffe. Seit der Antike wurde es für viele Beschwerden empfohlen, vor allem als Bittermittel bei Appetitlosigkeit und Verdauungsbeschwerden. Heute hat die Eberraute keine medizinische Bedeutung; eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Eberraute",
+        "url": "https://de.wikipedia.org/wiki/Eberraute"
+      }
+    ]
+  },
+  "artemisia-absinthium": {
+    "useCase": "Verwendet wird das Kraut (Absinthii herba), das Bitterstoffe und thujonhaltiges ätherisches Öl enthält. Die EMA erkennt es als traditionelles pflanzliches Arzneimittel bei vorübergehender Appetitlosigkeit und leichten Verdauungsbeschwerden an, nur für Erwachsene. Wegen des giftigen Thujons sind hohe Dosen und eine längere Anwendung zu vermeiden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Absinthii herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/absinthii-herba"
+      },
+      {
+        "label": "Wikipedia: Wermutkraut",
+        "url": "https://de.wikipedia.org/wiki/Wermutkraut"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Artemisia_absinthium_P1210748.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Artemisia_absinthium_P1210748.jpg"
+  },
+  "artemisia-cina": {
+    "useCase": "Die Blütenknospen enthalten Santonin, das früher als Mittel gegen Spulwürmer eingesetzt wurde. Santonin ist stark giftig, schon wenige Gramm der Droge können tödlich sein. Da es besser verträgliche Wurmmittel gibt, wird Wurmsamen heute nicht mehr verwendet.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Wurmsamen",
+        "url": "https://de.wikipedia.org/wiki/Wurmsamen"
+      }
+    ]
+  },
+  "artemisia-dracunculus": {
+    "useCase": "Estragon wird vor allem als Küchengewürz verwendet. Volksmedizinisch galt er als appetitanregend, verdauungsfördernd und harntreibend; eine Wirksamkeit ist nicht belegt. Wegen des Inhaltsstoffs Estragol, der im Verdacht steht krebserregend zu sein, empfehlen Behörden, ihn nur in küchenüblichen Mengen zu verzehren.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Estragon",
+        "url": "https://de.wikipedia.org/wiki/Estragon"
+      }
+    ]
+  },
+  "artemisia-maritima": {
+    "useCase": "Die blühenden Triebe wurden früher als Bittermittel zur Anregung des Appetits verwendet. Die Pflanze enthält das giftige Santonin, das früher als Wurmmittel diente. Heute hat der Strand-Beifuß keine medizinische Bedeutung.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia (en): Artemisia maritima",
+        "url": "https://en.wikipedia.org/wiki/Artemisia_maritima"
+      }
+    ]
+  },
+  "artemisia-scoparia": {
+    "useCase": "In der traditionellen chinesischen Medizin wird das junge Kraut (Yin Chen, zusammen mit Artemisia capillaris) vor allem bei Gelbsucht und Lebererkrankungen eingesetzt. Eine Wirksamkeit ist durch klinische Studien nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Leber & Galle"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Liste von Heilpflanzen",
+        "url": "https://de.wikipedia.org/wiki/Liste_von_Heilpflanzen"
+      },
+      {
+        "label": "Wikipedia (en): Artemisia scoparia",
+        "url": "https://en.wikipedia.org/wiki/Artemisia_scoparia"
+      }
+    ]
+  },
+  "artemisia-vulgaris": {
+    "useCase": "Das Kraut wird vor allem als Gewürz zu fetten Speisen verwendet; seine Bitterstoffe regen die Bildung von Magensaft und Galle an. Volksmedizinisch wird Beifuß bei Appetitlosigkeit und Verdauungsbeschwerden eingesetzt, eine Wirksamkeit ist jedoch nicht durch Studien belegt. Beifußpollen sind ein häufiger Auslöser von Allergien.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Beifuß",
+        "url": "https://de.wikipedia.org/wiki/Beifuß"
+      }
+    ]
+  },
+  "asarum-europaeum": {
+    "useCase": "Die ganze Pflanze ist giftig; verantwortlich ist vor allem das Asaron im ätherischen Öl. Früher wurde die Wurzel als Brechmittel verwendet und stand bis ins 19. Jahrhundert in amtlichen Arzneibüchern. Wegen ihrer Giftigkeit wird die Haselwurz heute nicht mehr als Heilpflanze angewendet.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Gewöhnliche Haselwurz",
+        "url": "https://de.wikipedia.org/wiki/Gewöhnliche_Haselwurz"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Asarum_europaeum_170406.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Asarum_europaeum_170406.jpg"
+  },
+  "asimina-triloba": {
+    "useCase": "Die Früchte werden als Obst gegessen. Blätter und Zweige enthalten Acetogenine, die gegen Insekten wirken und in Mitteln gegen Kopfläuse eingesetzt wurden. Eine mögliche Wirkung gegen Krebszellen wurde bisher nur im Labor untersucht; eine anerkannte medizinische Anwendung gibt es nicht.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Dreilappige Papau",
+        "url": "https://de.wikipedia.org/wiki/Dreilappige_Papau"
+      }
+    ]
+  },
+  "astrantia-major": {
+    "useCase": "Das Kraut enthält Rosmarinsäure, Flavonoide und Saponine. Volksheilkundlich wird es bei Erkrankungen der Atemwege und als Wundheilmittel eingesetzt. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Große Sterndolde",
+        "url": "https://de.wikipedia.org/wiki/Große_Sterndolde"
+      }
+    ]
+  },
+  "atropa-belladonna": {
+    "useCase": "Alle Pflanzenteile sind stark giftig, besonders die Beeren. Die enthaltenen Alkaloide Atropin und Scopolamin werden als isolierte Wirkstoffe in der Medizin eingesetzt, etwa zur Pupillenerweiterung bei Augenuntersuchungen und bei krampfartigen Schmerzen im Magen-Darm-Trakt. Die Pflanze selbst darf nicht zur Selbstbehandlung verwendet werden.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Schwarze Tollkirsche",
+        "url": "https://de.wikipedia.org/wiki/Schwarze_Tollkirsche"
+      }
+    ]
+  },
+  "avena-sativa": {
+    "useCase": "Verwendet werden das grüne Kraut und die Früchte. Die EMA erkennt Haferkraut als traditionelles pflanzliches Arzneimittel bei leichten Stresssymptomen und als Einschlafhilfe an. Zubereitungen aus Haferfrüchten werden traditionell äußerlich bei leichten Hautentzündungen wie Sonnenbrand und zur Heilung kleiner Wunden angewendet.",
+    "evidence": "traditionell",
+    "areas": [
+      "Nerven, Schlaf & Psyche",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Avenae herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/avenae-herba"
+      },
+      {
+        "label": "EMA/HMPC: Avenae fructus",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/avenae-fructus"
+      },
+      {
+        "label": "Wikipedia: Saat-Hafer",
+        "url": "https://de.wikipedia.org/wiki/Saat-Hafer"
+      }
+    ]
+  },
+  "balsamorhiza-sagittata": {
+    "useCase": "Wurzeln und Samen wurden von indigenen Völkern Nordamerikas als Nahrung genutzt. Sie verwendeten Wurzelumschläge bei Wunden und Insektenstichen sowie Wurzelaufgüsse bei Fieber und Husten. Eine Wirksamkeit ist durch Studien nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Haut & Wunden",
+      "Fieber",
+      "Atemwege & Erkältung"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Pfeilblättrige Balsamwurzel",
+        "url": "https://de.wikipedia.org/wiki/Pfeilblättrige_Balsamwurzel"
+      }
+    ]
+  },
+  "bellis-perennis": {
+    "useCase": "Verwendet werden die Blüten. Volksheilkundlich dienen sie als Tee bei Husten und äußerlich bei Hautbeschwerden. Eine Wirksamkeit in diesen Anwendungsgebieten ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Gänseblümchen",
+        "url": "https://de.wikipedia.org/wiki/Gänseblümchen"
+      }
+    ]
+  },
+  "betonica-officinalis": {
+    "useCase": "Die Echte Betonie war von der Antike bis ins Mittelalter eine der meistgenutzten Heilpflanzen und wurde gegen sehr viele Leiden empfohlen. Im 20. Jahrhundert verschwand sie aus der Arzneipraxis; heute wird das Kraut nur noch volksmedizinisch verwendet, etwa bei Atemwegs- und Magen-Darm-Beschwerden. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Echte Betonie",
+        "url": "https://de.wikipedia.org/wiki/Echte_Betonie"
+      }
+    ]
+  },
+  "betula-spec": {
+    "useCase": "Verwendet werden die Blätter (Betulae folium). Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel an, um bei leichten Beschwerden der Harnwege die Harnmenge zu erhöhen und die Harnwege durchzuspülen. Volksmedizinische Anwendungen bei Rheuma und Gicht sind nicht belegt.",
+    "evidence": "traditionell",
+    "areas": [
+      "Harnwege & Nieren"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Betulae folium",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/betulae-folium"
+      },
+      {
+        "label": "Wikipedia: Birken",
+        "url": "https://de.wikipedia.org/wiki/Birken"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Betula_pendula_Finland.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Betula_pendula_Finland.jpg"
+  },
+  "borago-officinalis": {
+    "useCase": "Blätter und Blüten werden als Küchenkraut verwendet. Als Arzneimittel sollte Borretsch nicht mehr eingesetzt werden, weil er Pyrrolizidinalkaloide enthält, die die Leber schädigen und krebserregend sein können. Das Samenöl enthält Gamma-Linolensäure und wird als Nahrungsergänzungsmittel angeboten; eine Wirksamkeit, etwa bei Neurodermitis, ist nicht ausreichend belegt.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Borretsch",
+        "url": "https://de.wikipedia.org/wiki/Borretsch"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/2/26/Borago_officinalis_%282025%29.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Borago_officinalis_(2025).jpg"
+  },
+  "boswellia-spec": {
+    "useCase": "Verwendet wird das Harz, vor allem vom Indischen Weihrauch (Boswellia serrata), das in der ayurvedischen Medizin eine lange Tradition hat. Extrakte mit Boswelliasäuren werden bei entzündlichen Erkrankungen wie Arthrose und chronisch-entzündlichen Darmerkrankungen untersucht. Die Studienlage reicht für eine Zulassung als Arzneimittel bisher nicht aus; Präparate werden meist als Nahrungsergänzungsmittel verkauft.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Rheuma, Gelenke & Schmerzen",
+      "Entzündungen & Infektionen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Boswellia",
+        "url": "https://de.wikipedia.org/wiki/Boswellia"
+      },
+      {
+        "label": "Wikipedia (en): Boswellia serrata",
+        "url": "https://en.wikipedia.org/wiki/Boswellia_serrata"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/6/61/Boswellia_sacra_in_Dhofar.JPG",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Boswellia_sacra_in_Dhofar.JPG"
+  },
+  "brassica-nigra": {
+    "useCase": "Aus den Samen wird Senf hergestellt. In der Naturheilkunde wird Senfmehl äußerlich als Umschlag oder Pflaster genutzt, um die Durchblutung der Haut zu fördern, etwa bei Bronchitis oder rheumatischen Beschwerden. Eine Wirksamkeit ist nicht durch Studien belegt; bei zu langer Einwirkung können Hautschäden entstehen.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Rheuma, Gelenke & Schmerzen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Schwarzer Senf",
+        "url": "https://de.wikipedia.org/wiki/Schwarzer_Senf"
+      }
+    ]
+  },
+  "calendula-officinalis": {
+    "useCase": "Verwendet werden die Blüten (Calendulae flos). Die EMA erkennt Zubereitungen als traditionelles pflanzliches Arzneimittel an bei leichten Hautentzündungen wie Sonnenbrand, zur Unterstützung der Heilung kleiner Wunden und bei leichten Entzündungen im Mund- und Rachenraum. Bei einer Allergie gegen Korbblütler soll Ringelblume nicht angewendet werden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Haut & Wunden",
+      "Mund & Rachen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Calendulae flos",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/calendulae-flos"
+      },
+      {
+        "label": "Wikipedia: Ringelblume",
+        "url": "https://de.wikipedia.org/wiki/Ringelblume"
+      }
+    ]
+  },
+  "camellia-sinensis": {
+    "useCase": "Verwendet werden die Blätter als Grüner oder Schwarzer Tee. Die EMA erkennt Grünen Tee als traditionelles pflanzliches Arzneimittel zur Linderung von Müdigkeit und Schwächegefühl an, was auf das enthaltene Coffein zurückgeht. Volksmedizinisch wird Schwarzer Tee wegen seiner Gerbstoffe bei leichtem Durchfall getrunken.",
+    "evidence": "traditionell",
+    "areas": [
+      "Nerven, Schlaf & Psyche",
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Camelliae sinensis non fermentatum folium",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/camelliae-sinensis-non-fermentatum-folium"
+      },
+      {
+        "label": "Wikipedia: Tee (Pflanze)",
+        "url": "https://de.wikipedia.org/wiki/Tee_(Pflanze)"
+      }
+    ]
+  },
+  "cannabis-indica": {
+    "useCase": "Cannabisblüten und daraus gewonnene Wirkstoffe (THC, CBD) werden in Deutschland auf ärztliche Verschreibung eingesetzt, etwa bei chronischen Schmerzen, Spastik bei Multipler Sklerose sowie Übelkeit und Appetitlosigkeit bei Chemotherapie. Für einzelne Anwendungen gibt es Belege aus Studien, die Wirkung ist aber oft nur mäßig. Medizinisches Cannabis ist nur auf Rezept erhältlich.",
+    "evidence": "belegt",
+    "areas": [
+      "Rheuma, Gelenke & Schmerzen",
+      "Krämpfe",
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Cannabis flos",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/cannabis-flos"
+      },
+      {
+        "label": "Wikipedia: Indischer Hanf",
+        "url": "https://de.wikipedia.org/wiki/Indischer_Hanf"
+      }
+    ]
+  },
+  "capsella-bursa-pastoris": {
+    "useCase": "Verwendet wird das blühende Kraut (Bursae pastoris herba). Die EMA erkennt es als traditionelles pflanzliches Arzneimittel an, um starke Menstruationsblutungen bei Frauen mit regelmäßigem Zyklus zu verringern, nachdem ernste Ursachen ärztlich ausgeschlossen wurden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Frauenheilkunde"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Bursae pastoris herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/bursae-pastoris-herba"
+      },
+      {
+        "label": "Wikipedia: Gewöhnliches Hirtentäschel",
+        "url": "https://de.wikipedia.org/wiki/Gewöhnliches_Hirtentäschel"
+      }
+    ]
+  },
+  "carlina-acaulis": {
+    "useCase": "Der Wurzelstock wurde früher in Apotheken als harn- und schweißtreibendes Mittel geführt. In der modernen Pflanzenheilkunde wird die Silberdistel kaum noch verwendet; eine Wirksamkeit ist nicht belegt. Die Art steht in Deutschland unter Naturschutz.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Harnwege & Nieren"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Silberdistel",
+        "url": "https://de.wikipedia.org/wiki/Silberdistel"
+      }
+    ]
+  },
+  "carum-carvi": {
+    "useCase": "Verwendet werden die Früchte und das daraus gewonnene ätherische Öl. Die EMA erkennt beide als traditionelles pflanzliches Arzneimittel bei Verdauungsbeschwerden wie Blähungen und Völlegefühl an. Kümmelöl zum Einnehmen ist nicht für Kinder und Jugendliche unter 18 Jahren vorgesehen.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Carvi fructus",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/carvi-fructus"
+      },
+      {
+        "label": "EMA/HMPC: Carvi aetheroleum",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/carvi-aetheroleum"
+      },
+      {
+        "label": "Wikipedia: Echter Kümmel",
+        "url": "https://de.wikipedia.org/wiki/Echter_Kümmel"
+      }
+    ]
+  },
+  "centaurea-benedicta": {
+    "useCase": "Verwendet wird das blühende Kraut (Cnici benedicti herba), das den Bitterstoff Cnicin enthält. Die EMA hat 2024 eine EU-Monographie veröffentlicht, nach der es als traditionelles pflanzliches Arzneimittel bei Appetitlosigkeit und leichten Verdauungsbeschwerden angewendet werden kann. Bei einer Allergie gegen Korbblütler ist Vorsicht geboten.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Cnici benedicti herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/cnici-benedicti-herba"
+      },
+      {
+        "label": "Wikipedia: Benediktenkraut",
+        "url": "https://de.wikipedia.org/wiki/Benediktenkraut"
+      }
+    ]
+  },
+  "centella-asiatica": {
+    "useCase": "Verwendet wird das Kraut (Centellae asiaticae herba), das Triterpensaponine wie Asiaticosid enthält. Die EMA erkennt es als traditionelles pflanzliches Arzneimittel zur Unterstützung der Heilung kleiner Wunden an. In der ayurvedischen und chinesischen Medizin wird es außerdem zur Förderung von Gedächtnis und Konzentration verwendet; dafür ist eine Wirksamkeit nicht belegt.",
+    "evidence": "traditionell",
+    "areas": [
+      "Haut & Wunden",
+      "Nerven, Schlaf & Psyche"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Centellae asiaticae herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/centellae-asiaticae-herba"
+      },
+      {
+        "label": "Wikipedia: Indischer Wassernabel",
+        "url": "https://de.wikipedia.org/wiki/Indischer_Wassernabel"
+      }
+    ]
+  },
+  "cetraria-islandica": {
+    "useCase": "Verwendet wird die getrocknete Flechte, die Schleim- und Bitterstoffe enthält. Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel an bei Reizungen der Mund- und Rachenschleimhaut mit trockenem Reizhusten sowie bei vorübergehender Appetitlosigkeit (diese nur bei Erwachsenen).",
+    "evidence": "traditionell",
+    "areas": [
+      "Mund & Rachen",
+      "Atemwege & Erkältung",
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Lichen islandicus",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/lichen-islandicus"
+      },
+      {
+        "label": "Wikipedia: Islandmoos",
+        "url": "https://de.wikipedia.org/wiki/Islandmoos"
+      }
+    ]
+  },
+  "chamaemelum-nobile": {
+    "useCase": "Verwendet werden die Blütenköpfchen (Chamomillae romanae flos), vor allem in Westeuropa. Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel bei leichten krampfartigen Magen-Darm-Beschwerden mit Blähungen an. Weitere volksmedizinische Anwendungen, etwa bei Menstruationsbeschwerden, sind nicht belegt.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen",
+      "Krämpfe"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Chamomillae romanae flos",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/chamomillae-romanae-flos"
+      },
+      {
+        "label": "Wikipedia: Römische Kamille",
+        "url": "https://de.wikipedia.org/wiki/Römische_Kamille"
+      }
+    ]
+  },
+  "chelidonium-majus": {
+    "useCase": "Früher wurde das Kraut innerlich bei krampfartigen Beschwerden der Gallenwege und des Magen-Darm-Trakts eingesetzt. Wegen Fällen von Leberschädigung bewertet die EMA das Nutzen-Risiko-Verhältnis der Einnahme als negativ, und das Bundesinstitut für Arzneimittel und Medizinprodukte widerrief 2008 die Zulassung höher dosierter Präparate. Volksmedizinisch wird der gelbe Milchsaft äußerlich gegen Warzen verwendet; das ist durch Studien nur unzureichend belegt.",
+    "evidence": "keine",
+    "areas": [
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Chelidonii herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/chelidonii-herba"
+      },
+      {
+        "label": "Wikipedia: Schöllkraut",
+        "url": "https://de.wikipedia.org/wiki/Schöllkraut"
+      }
+    ]
+  },
+  "cinchona-pubescens": {
+    "useCase": "Verwendet wird die Rinde, die Chinin und weitere Alkaloide enthält. Chinin war jahrhundertelang das wichtigste Mittel gegen Malaria und wird heute noch bei schweren Verläufen eingesetzt. Als Bittermittel ist Chinarinde in Präparaten gegen Appetitlosigkeit und Verdauungsbeschwerden enthalten; Chinin ist jedoch nicht für die Selbstbehandlung geeignet, weil es schwere Nebenwirkungen haben kann.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Fieber",
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Roter Chinarindenbaum",
+        "url": "https://de.wikipedia.org/wiki/Roter_Chinarindenbaum"
+      }
+    ]
+  },
+  "cinnamomum-verum": {
+    "useCase": "Verwendet werden die Rinde (Cinnamomi cortex) und ihr ätherisches Öl. Die EMA erkennt beide als traditionelles pflanzliches Arzneimittel bei leichten krampfartigen Magen-Darm-Beschwerden mit Blähungen an. Ceylon-Zimt enthält deutlich weniger Cumarin als der häufig verkaufte Cassia-Zimt.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Cinnamomi cortex",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/cinnamomi-cortex"
+      },
+      {
+        "label": "EMA/HMPC: Cinnamomi corticis aetheroleum",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/cinnamomi-corticis-aetheroleum"
+      },
+      {
+        "label": "Wikipedia: Ceylon-Zimtbaum",
+        "url": "https://de.wikipedia.org/wiki/Ceylon-Zimtbaum"
+      }
+    ]
+  },
+  "clathrotropis-brachypetala": {
+    "useCase": "Indigene Völker im Norden Südamerikas verwenden die Rinde äußerlich gegen Hautparasiten und Abszesse sowie bei Schlangenbissen und Skorpionstichen. Die innere Anwendung des Rindensaftes gilt als gefährlich. Eine Wirksamkeit ist durch Studien nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Aromata",
+        "url": "https://de.wikipedia.org/wiki/Aromata"
+      }
+    ]
+  },
+  "clinopodium-vulgare": {
+    "useCase": "Volksmedizinisch wird das Kraut als schweiß- und schleimlösendes Mittel sowie zur Wundheilung eingesetzt. Antibakterielle Wirkungen wurden bisher nur im Labor untersucht; eine Wirksamkeit beim Menschen ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Gemeiner Wirbeldost",
+        "url": "https://de.wikipedia.org/wiki/Gemeiner_Wirbeldost"
+      }
+    ]
+  },
+  "colchicum-autumnale": {
+    "useCase": "Alle Pflanzenteile sind stark giftig; die Blätter werden immer wieder mit Bärlauch verwechselt, was tödlich enden kann. Der Inhaltsstoff Colchicin wird als isolierter, verschreibungspflichtiger Wirkstoff bei akuten Gichtanfällen und beim familiären Mittelmeerfieber eingesetzt. Die Pflanze selbst darf nicht zur Selbstbehandlung verwendet werden.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Herbstzeitlose",
+        "url": "https://de.wikipedia.org/wiki/Herbstzeitlose"
+      }
+    ]
+  },
+  "combretum-indicum": {
+    "useCase": "In der traditionellen Medizin Süd- und Südostasiens werden die Früchte als Wurmmittel und Auflagen aus den Blättern gegen Schmerzen verwendet. Eine Wirksamkeit beim Menschen ist nicht belegt; Wirkungen von Inhaltsstoffen auf Tumorzellen wurden nur im Labor untersucht.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Rheuma, Gelenke & Schmerzen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Rangunschlinger",
+        "url": "https://de.wikipedia.org/wiki/Rangunschlinger"
+      }
+    ]
+  },
+  "combretum-micranthum": {
+    "useCase": "In Westafrika wird ein Tee aus den Blättern traditionell bei Verdauungsbeschwerden wie Bauchschmerzen und Durchfall sowie vorbeugend gegen Malaria getrunken. Eine Wirksamkeit ist durch klinische Studien nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Kinkéliba",
+        "url": "https://de.wikipedia.org/wiki/Kinkéliba"
+      }
+    ]
+  },
+  "commiphora-myrrha": {
+    "useCase": "Verwendet wird das Harz, die Myrrhe. Die EMA erkennt Myrrhentinktur als traditionelles pflanzliches Arzneimittel an bei kleinen Geschwüren und leichten Entzündungen im Mund sowie bei kleinen Wunden und Furunkeln. Sie wird meist zum Betupfen oder als Mundspülung angewendet.",
+    "evidence": "traditionell",
+    "areas": [
+      "Mund & Rachen",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Myrrha",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/myrrha"
+      },
+      {
+        "label": "Wikipedia (en): Commiphora myrrha",
+        "url": "https://en.wikipedia.org/wiki/Commiphora_myrrha"
+      },
+      {
+        "label": "Wikipedia: Myrrhe",
+        "url": "https://de.wikipedia.org/wiki/Myrrhe"
+      }
+    ],
+    "picture": "https://inaturalist-open-data.s3.amazonaws.com/photos/686117690/large.jpg",
+    "pictureSource": "https://www.inaturalist.org/observations/375323889",
+    "pictureCredit": "© Faisal Jama, CC BY-NC, via iNaturalist"
+  },
+  "convallaria-majalis": {
+    "useCase": "Alle Pflanzenteile sind stark giftig. Sie enthalten herzwirksame Glykoside wie Convallatoxin, weshalb standardisierte Zubereitungen früher bei leichter Herzschwäche verordnet wurden. Heute werden dafür besser steuerbare Medikamente eingesetzt; zur Selbstbehandlung ist das Maiglöckchen nicht geeignet.",
+    "evidence": "keine",
+    "areas": [
+      "Herz & Kreislauf"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Maiglöckchen",
+        "url": "https://de.wikipedia.org/wiki/Maiglöckchen"
+      }
+    ]
+  },
+  "convolvulus-arvensis": {
+    "useCase": "In der Volksmedizin Zentralasiens wird ein Saft aus der Pflanze bei Erkrankungen von Galle, Leber und Atemwegen sowie äußerlich bei Wunden und Hautleiden verwendet. Eine Wirksamkeit ist nicht belegt; die Pflanze wirkt zudem abführend.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Leber & Galle",
+      "Atemwege & Erkältung",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Ackerwinde",
+        "url": "https://de.wikipedia.org/wiki/Ackerwinde"
+      }
+    ]
+  },
+  "coriandrum-sativum": {
+    "useCase": "Verwendet werden die getrockneten Früchte, die auch als Gewürz dienen. Ihr ätherisches Öl wirkt schwach krampflösend und blähungswidrig, weshalb Koriander in manchen Mitteln gegen Verdauungsbeschwerden und Appetitlosigkeit enthalten ist. Die Wirkung ist schwächer als die von Kümmel oder Fenchel; klinische Studien fehlen.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Echter Koriander",
+        "url": "https://de.wikipedia.org/wiki/Echter_Koriander"
+      }
+    ]
+  },
+  "corylus-avellana": {
+    "useCase": "Die Nüsse sind ein wichtiges Nahrungsmittel. Haselblätter wurden in Teemischungen als Ersatz für Hamamelisblätter verwendet; eine eigene medizinische Wirkung ist nicht belegt. Haselpollen sind ein häufiger Auslöser von Heuschnupfen.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Gemeine Hasel",
+        "url": "https://de.wikipedia.org/wiki/Gemeine_Hasel"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/6/60/Corylus_avellana.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Corylus_avellana.jpg"
+  },
+  "cryptotaenia-japonica": {
+    "useCase": "Mitsuba (Japanische Petersilie) wird in Japan, Korea und China vor allem als Gewürz- und Gemüsepflanze verwendet. Eine medizinische Verwendung ist in den geprüften Quellen nicht ausreichend beschrieben.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Mitsuba",
+        "url": "https://de.wikipedia.org/wiki/Mitsuba"
+      }
+    ]
+  },
+  "cucurbita-pepo": {
+    "useCase": "Verwendet werden die Samen, vor allem des Steirischen Ölkürbisses. Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel an bei Beschwerden beim Wasserlassen infolge einer gutartigen Prostatavergrößerung oder einer Reizblase, nachdem ernste Ursachen ärztlich ausgeschlossen wurden. Die Samen lindern die Beschwerden, verkleinern die Prostata aber nicht.",
+    "evidence": "traditionell",
+    "areas": [
+      "Harnwege & Nieren"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Cucurbitae semen",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/cucurbitae-semen"
+      },
+      {
+        "label": "Wikipedia: Gartenkürbis",
+        "url": "https://de.wikipedia.org/wiki/Gartenkürbis"
+      }
+    ]
+  },
+  "curcuma-longa": {
+    "useCase": "Verwendet wird der Wurzelstock, der auch als Gewürz dient. Die EMA erkennt Zubereitungen als traditionelles pflanzliches Arzneimittel bei leichten Verdauungsbeschwerden wie Völlegefühl, träger Verdauung und Blähungen an, nur für Erwachsene. Viele Laborstudien zu weiteren Wirkungen des Inhaltsstoffs Curcumin gelten als wenig aussagekräftig, da er vom Körper kaum aufgenommen wird.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Curcumae longae rhizoma",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/curcumae-longae-rhizoma"
+      },
+      {
+        "label": "Wikipedia: Kurkuma",
+        "url": "https://de.wikipedia.org/wiki/Kurkuma"
+      }
+    ]
+  },
+  "curcuma-zedoaria": {
+    "useCase": "Der Wurzelstock wurde als Bittermittel bei Magen-, Galle- und Leberbeschwerden verwendet und stand im Deutschen Arzneibuch. Die Kommission E bewertete ihn 1988 negativ, da eine Heilwirkung wissenschaftlich nicht ausreichend begründet ist. In China und Japan wird er weiterhin in der traditionellen Medizin genutzt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen",
+      "Leber & Galle"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Zitwerwurzel",
+        "url": "https://de.wikipedia.org/wiki/Zitwerwurzel"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Curcuma_zedoaria_0zz.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Curcuma_zedoaria_0zz.jpg"
+  },
+  "cydonia-oblonga": {
+    "useCase": "Die Früchte werden zu Gelee und Saft verarbeitet. Die Samen bilden in Wasser einen Schleim, der volksmedizinisch zur Linderung von Hustenreiz und äußerlich bei rissiger Haut und kleinen Verbrennungen genutzt wird. Die Samen dürfen dafür nicht zerkleinert werden, da sonst Blausäure frei wird; eine Wirksamkeit ist nicht durch Studien belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Quitte",
+        "url": "https://de.wikipedia.org/wiki/Quitte"
+      }
+    ]
+  },
+  "cymbalaria-muralis": {
+    "useCase": "Als Heilpflanze hat das Zimbelkraut heute praktisch keine Bedeutung. In der Volksheilkunde wird es vereinzelt äußerlich bei Wunden und Entzündungen verwendet; eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Zimbelkraut",
+        "url": "https://de.wikipedia.org/wiki/Zimbelkraut"
+      }
+    ]
+  },
+  "cynara-cardunculus": {
+    "useCase": "Verwendet werden die Blätter (Cynarae folium), die Bitterstoffe wie Cynarin enthalten und den Gallenfluss anregen. Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel bei Verdauungsbeschwerden mit Völlegefühl und Blähungen an. Eine cholesterinsenkende Wirkung wird diskutiert, ist aber nicht ausreichend belegt.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Cynarae folium",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/cynarae-folium"
+      },
+      {
+        "label": "Wikipedia: Artischocke",
+        "url": "https://de.wikipedia.org/wiki/Artischocke"
+      }
+    ]
+  },
+  "cytisus-scoparius": {
+    "useCase": "Alle Pflanzenteile sind giftig. Der Inhaltsstoff Spartein wurde früher gegen Herzrhythmusstörungen und in der Geburtshilfe eingesetzt, und Besenginsterkraut war in Präparaten gegen Kreislaufbeschwerden enthalten. Wegen der Risiken wird es heute kaum noch verwendet.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Besenginster",
+        "url": "https://de.wikipedia.org/wiki/Besenginster"
+      }
+    ]
+  },
+  "daucus-carota-subspec-sativus": {
+    "useCase": "Die Rübe ist ein Gemüse und reich an Beta-Carotin, einer Vorstufe von Vitamin A. Volksmedizinisch wird lange gekochte Karottensuppe (Morosche Karottensuppe) bei Durchfall gegeben; als Erklärung gelten Zuckerverbindungen, die das Anhaften von Bakterien an der Darmwand erschweren. Kontrollierte Studien dazu gibt es kaum.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Karotte",
+        "url": "https://de.wikipedia.org/wiki/Karotte"
+      },
+      {
+        "label": "Wikipedia: Morosche Karottensuppe",
+        "url": "https://de.wikipedia.org/wiki/Morosche_Karottensuppe"
+      }
+    ]
+  },
+  "delphinium-staphisagria": {
+    "useCase": "Die Samen sind stark giftig; ihr Hauptalkaloid Delphinin wirkt ähnlich wie das Gift des Eisenhuts. Früher wurden sie äußerlich als Mittel gegen Läuse verwendet. Heute wird die Pflanze nur noch in der Homöopathie genutzt.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Stephanskraut",
+        "url": "https://de.wikipedia.org/wiki/Stephanskraut"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Delphinium_staphisagria_001.JPG",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Delphinium_staphisagria_001.JPG"
+  },
+  "dictamnus-albus": {
+    "useCase": "Die Pflanze enthält Furanocumarine, die bei Hautkontakt und anschließender Sonneneinstrahlung schwere, verbrennungsartige Hautschäden verursachen können. Früher wurde die Wurzel in der Volksmedizin verwendet; heute hat Diptam keine medizinische Bedeutung.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Diptam",
+        "url": "https://de.wikipedia.org/wiki/Diptam"
+      }
+    ]
+  },
+  "digitalis-purpurea": {
+    "useCase": "Alle Pflanzenteile sind stark giftig. Die Blätter enthalten herzwirksame Glykoside wie Digitoxin, die seit dem 18. Jahrhundert gegen Herzschwäche eingesetzt werden. Heute werden nur noch isolierte, genau dosierte Wirkstoffe verschrieben; die Pflanze selbst darf wegen der geringen Spanne zwischen wirksamer und giftiger Dosis nicht angewendet werden.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Roter Fingerhut",
+        "url": "https://de.wikipedia.org/wiki/Roter_Fingerhut"
+      }
+    ]
+  },
+  "drimia-maritima": {
+    "useCase": "Die Zwiebel enthält herzwirksame Glykoside (Bufadienolide) und wurde gegen leichte Herzschwäche eingesetzt; heute wird statt der Droge der isolierte Wirkstoff Proscillaridin verwendet. Die Pflanze ist giftig und für die Selbstbehandlung ungeeignet.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Weiße Meerzwiebel",
+        "url": "https://de.wikipedia.org/wiki/Weiße_Meerzwiebel"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Drimia_maritima_kz04.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Drimia_maritima_kz04.jpg"
+  },
+  "dysphania-ambrosioides": {
+    "useCase": "Die Blätter (Epazote) werden in Mexiko als Gewürz zu Bohnengerichten verwendet und sollen Blähungen vermindern. Volksmedizinisch dienen sie als Tee bei Verdauungsbeschwerden; das ätherische Öl wurde früher als Wurmmittel eingesetzt. Es enthält das giftige Ascaridol; eine Wirksamkeit ist nicht durch Studien belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Mexikanischer Drüsengänsefuß",
+        "url": "https://de.wikipedia.org/wiki/Mexikanischer_Drüsengänsefuß"
+      }
+    ]
+  },
+  "echinacea-purpurea": {
+    "useCase": "Verwendet werden das blühende Kraut und die Wurzeln. Nach Bewertung der EMA ist der Presssaft des Krauts zur kurzfristigen Vorbeugung und Behandlung von Erkältungen durch Studien belegt; die Ergebnisse der Studien sind allerdings uneinheitlich. Traditionell werden Zubereitungen außerdem äußerlich bei kleinen Wunden und die Wurzeln bei Erkältungssymptomen angewendet.",
+    "evidence": "belegt",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Echinaceae purpureae herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/echinaceae-purpureae-herba"
+      },
+      {
+        "label": "EMA/HMPC: Echinaceae purpureae radix",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/echinaceae-purpureae-radix"
+      },
+      {
+        "label": "EMA/HMPC: Echinaceae pallidae radix",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/echinaceae-pallidae-radix"
+      },
+      {
+        "label": "Wikipedia: Purpur-Sonnenhut",
+        "url": "https://de.wikipedia.org/wiki/Purpur-Sonnenhut"
+      }
+    ]
+  },
+  "eleutherococcus-senticosus": {
+    "useCase": "Verwendet wird die Wurzel (Eleutherococci radix). Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel bei Schwächezuständen wie Müdigkeit und Erschöpfung an. Sie soll höchstens zwei Monate eingenommen werden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Nerven, Schlaf & Psyche"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Eleutherococci radix",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/eleutherococci-radix"
+      },
+      {
+        "label": "Wikipedia: Taigawurzel",
+        "url": "https://de.wikipedia.org/wiki/Taigawurzel"
+      }
+    ]
+  },
+  "entada-rheedei": {
+    "useCase": "Die Samen werden in Teilen Afrikas gegessen oder geraucht, um lebhafte Träume hervorzurufen. Volksmedizinisch werden ein Tee aus Blättern und Rinde sowie Salben aus den Samen verwendet. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Afrikanisches Traumkraut",
+        "url": "https://de.wikipedia.org/wiki/Afrikanisches_Traumkraut"
+      }
+    ]
+  },
+  "equisetum-arvense": {
+    "useCase": "Verwendet wird das Kraut (Equiseti herba), das reich an Kieselsäure ist. Die EMA erkennt es als traditionelles pflanzliches Arzneimittel an, um bei leichten Beschwerden der Harnwege die Harnmenge zu erhöhen und die Harnwege durchzuspülen, sowie äußerlich bei oberflächlichen Wunden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Harnwege & Nieren",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Equiseti herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/equiseti-herba"
+      },
+      {
+        "label": "Wikipedia: Acker-Schachtelhalm",
+        "url": "https://de.wikipedia.org/wiki/Acker-Schachtelhalm"
+      }
+    ]
+  },
+  "eryngium-foetidum": {
+    "useCase": "Die Blätter sind ein Küchenkraut in der Karibik und in Südostasien. Volksmedizinisch wird die Pflanze vor allem bei Verdauungsbeschwerden sowie als schweiß- und harntreibendes Mittel verwendet. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Langer Koriander",
+        "url": "https://de.wikipedia.org/wiki/Langer_Koriander"
+      }
+    ]
+  },
+  "erysimum-cheiranthoides": {
+    "useCase": "Die Pflanze ist giftig, da sie herzwirksame Glykoside enthält. In der Naturheilkunde wurde ihr eine Wirkung gegen Herzschwäche zugeschrieben; heute wird sie wegen ihrer Giftigkeit kaum noch verwendet.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Acker-Schöterich",
+        "url": "https://de.wikipedia.org/wiki/Acker-Schöterich"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Gewone_steenraket_bloemen.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Gewone_steenraket_bloemen.jpg"
+  },
+  "eschscholzia-californica": {
+    "useCase": "Verwendet wird das blühende Kraut (Eschscholziae herba). Die EMA erkennt es als traditionelles pflanzliches Arzneimittel bei leichten Stresssymptomen und als Einschlafhilfe an, nur für Erwachsene. Trotz der Verwandtschaft zum Schlafmohn enthält Goldmohn keine Opiate.",
+    "evidence": "traditionell",
+    "areas": [
+      "Nerven, Schlaf & Psyche"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Eschscholziae herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/eschscholziae-herba"
+      },
+      {
+        "label": "Wikipedia: Kalifornischer Mohn",
+        "url": "https://de.wikipedia.org/wiki/Kalifornischer_Mohn"
+      }
+    ]
+  },
+  "eucalyptus-globulus": {
+    "useCase": "Verwendet werden das ätherische Öl und seltener die Blätter. Die EMA erkennt beide als traditionelles pflanzliches Arzneimittel bei Husten im Rahmen einer Erkältung an; das Öl außerdem äußerlich bei örtlich begrenzten Muskelschmerzen. Zum Inhalieren und Einreiben ist das Öl erst ab vier Jahren vorgesehen.",
+    "evidence": "traditionell",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Rheuma, Gelenke & Schmerzen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Eucalypti aetheroleum",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/eucalypti-aetheroleum"
+      },
+      {
+        "label": "EMA/HMPC: Eucalypti folium",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/eucalypti-folium"
+      },
+      {
+        "label": "Wikipedia: Blauer Eukalyptus",
+        "url": "https://de.wikipedia.org/wiki/Blauer_Eukalyptus"
+      }
+    ]
+  },
+  "euphrasia-officinalis": {
+    "useCase": "Volksmedizinisch und in der Homöopathie wird Augentrost vor allem bei Bindehautentzündungen eingesetzt, außerdem bei Husten und Heiserkeit. Die EMA konnte keine Monographie erstellen, weil eine Wirksamkeit nicht belegt ist. Selbst hergestellte Augenbäder sind wegen der Infektionsgefahr bedenklich.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Entzündungen & Infektionen",
+      "Atemwege & Erkältung"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Euphrasiae herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/euphrasiae-herba"
+      },
+      {
+        "label": "Wikipedia: Gemeiner Augentrost",
+        "url": "https://de.wikipedia.org/wiki/Gemeiner_Augentrost"
+      }
+    ]
+  },
+  "fallopia-multiflora": {
+    "useCase": "In der traditionellen chinesischen Medizin wird der Wurzelstock (He Shou Wu) unter anderem bei Verstopfung und, weiterverarbeitet, bei Schlafstörungen, Schwindel und Schwäche eingesetzt. Eine Wirksamkeit ist nicht belegt. Präparate aus der Wurzel können die Leber schädigen; Behörden haben vor entsprechenden Nahrungsergänzungsmitteln gewarnt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen",
+      "Nerven, Schlaf & Psyche"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Vielblütiger Knöterich",
+        "url": "https://de.wikipedia.org/wiki/Vielblütiger_Knöterich"
+      }
+    ]
+  },
+  "ficus-carica": {
+    "useCase": "Die Früchte werden frisch oder getrocknet gegessen. Getrocknete Feigen wirken wegen ihres hohen Ballaststoffgehalts mild abführend und sind ein altes Hausmittel bei Verstopfung. Der Milchsaft der Pflanze kann die Haut reizen und lichtempfindlich machen.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Echte Feige",
+        "url": "https://de.wikipedia.org/wiki/Echte_Feige"
+      }
+    ]
+  },
+  "filipendula-ulmaria": {
+    "useCase": "Verwendet werden das Kraut und die Blüten, die Salicylsäureverbindungen enthalten. Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel zur unterstützenden Behandlung von Erkältungen und bei leichten Gelenkschmerzen an. Bei einer Überempfindlichkeit gegen Salicylate soll Mädesüß nicht angewendet werden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Rheuma, Gelenke & Schmerzen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Filipendulae ulmariae herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/filipendulae-ulmariae-herba"
+      },
+      {
+        "label": "EMA/HMPC: Filipendulae ulmariae flos",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/filipendulae-ulmariae-flos"
+      },
+      {
+        "label": "Wikipedia: Echtes Mädesüß",
+        "url": "https://de.wikipedia.org/wiki/Echtes_Mädesüß"
+      }
+    ]
+  },
+  "foeniculum-vulgare": {
+    "useCase": "Verwendet werden die Früchte (Bitterer und Süßer Fenchel) und das daraus gewonnene Öl. Die EMA erkennt die Früchte als traditionelles pflanzliches Arzneimittel an bei leichten krampfartigen Magen-Darm-Beschwerden mit Blähungen, bei leichten Krämpfen während der Menstruation und als schleimlösendes Mittel bei Husten im Rahmen einer Erkältung. Für das ätherische Öl des Bitteren Fenchels hat die EMA keine Monographie erstellt.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen",
+      "Krämpfe",
+      "Frauenheilkunde",
+      "Atemwege & Erkältung"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Foeniculi amari fructus",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/foeniculi-amari-fructus"
+      },
+      {
+        "label": "EMA/HMPC: Foeniculi dulcis fructus",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/foeniculi-dulcis-fructus"
+      },
+      {
+        "label": "EMA/HMPC: Foeniculi amari fructus aetheroleum",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/foeniculi-amari-fructus-aetheroleum"
+      },
+      {
+        "label": "Wikipedia: Fenchel",
+        "url": "https://de.wikipedia.org/wiki/Fenchel"
+      }
+    ]
+  },
+  "fragaria-vesca": {
+    "useCase": "Verwendet werden die Blätter (Fragariae folium), die Gerbstoffe enthalten. Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel an, um bei leichten Beschwerden der Harnwege die Harnmenge zu erhöhen, und bei leichtem Durchfall.",
+    "evidence": "traditionell",
+    "areas": [
+      "Harnwege & Nieren",
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Fragariae folium",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/fragariae-folium"
+      },
+      {
+        "label": "Wikipedia: Wald-Erdbeere",
+        "url": "https://de.wikipedia.org/wiki/Wald-Erdbeere"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/6/64/Fragaria_vesca_LC0389.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Fragaria_vesca_LC0389.jpg"
+  },
+  "frangula-alnus": {
+    "useCase": "Verwendet wird die getrocknete und mindestens ein Jahr gelagerte Rinde (Frangulae cortex); frische Rinde ist giftig. Nach Bewertung der EMA ist sie zur kurzfristigen Anwendung bei gelegentlicher Verstopfung belegt, für Personen ab 12 Jahren und höchstens eine Woche lang.",
+    "evidence": "belegt",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Frangulae cortex",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/frangulae-cortex"
+      },
+      {
+        "label": "Wikipedia: Faulbaum",
+        "url": "https://de.wikipedia.org/wiki/Faulbaum"
+      }
+    ]
+  },
+  "fraxinus-excelsior": {
+    "useCase": "Verwendet werden die Blätter (Fraxini folium). Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel an, um bei leichten Beschwerden der Harnwege die Harnmenge zu erhöhen, sowie bei leichten Gelenkschmerzen.",
+    "evidence": "traditionell",
+    "areas": [
+      "Harnwege & Nieren",
+      "Rheuma, Gelenke & Schmerzen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Fraxini folium",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/fraxini-folium"
+      },
+      {
+        "label": "Wikipedia: Gemeine Esche",
+        "url": "https://de.wikipedia.org/wiki/Gemeine_Esche"
+      }
+    ]
+  },
+  "galega-officinalis": {
+    "useCase": "Alle Pflanzenteile sind giftig. Volksmedizinisch wurde die Geißraute bei Diabetes eingesetzt; ihr Inhaltsstoff Galegin diente als Vorbild für Metformin, eines der wichtigsten Diabetesmedikamente. Die Pflanze selbst wird wegen ihrer Giftigkeit nicht zur Anwendung empfohlen.",
+    "evidence": "keine",
+    "areas": [
+      "Diabetes"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Geißraute",
+        "url": "https://de.wikipedia.org/wiki/Geißraute"
+      }
+    ]
+  },
+  "galium-odoratum": {
+    "useCase": "Das Kraut enthält Cumaringlykoside, aus denen beim Welken das typische Aroma (Cumarin) entsteht; es wird vor allem zum Aromatisieren von Getränken verwendet. Volksmedizinisch galt Waldmeister als herzstärkend und wurde bei Leberleiden eingesetzt; eine Wirksamkeit ist nicht belegt. In größeren Mengen kann Cumarin Kopfschmerzen auslösen und die Leber schädigen.",
+    "evidence": "volksmedizin",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Waldmeister",
+        "url": "https://de.wikipedia.org/wiki/Waldmeister"
+      }
+    ]
+  },
+  "galium-verum": {
+    "useCase": "Das Kraut wird vor allem in der Volksmedizin als harntreibender Tee bei Beschwerden der Harnwege und äußerlich gelegentlich bei schlecht heilenden Wunden verwendet. Eine Wirksamkeit ist nicht belegt. Früher nutzte man das Kraut zum Gerinnen von Milch bei der Käseherstellung.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Harnwege & Nieren",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Echtes Labkraut",
+        "url": "https://de.wikipedia.org/wiki/Echtes_Labkraut"
+      }
+    ]
+  },
+  "ginkgo-biloba": {
+    "useCase": "Verwendet werden die Blätter, meist als standardisierter Spezialextrakt. Nach Bewertung der EMA ist dieser Trockenextrakt zur Verbesserung der altersbedingten Abnahme geistiger Fähigkeiten und der Lebensqualität bei leichter Demenz durch Studien belegt. Traditionell wird Blattpulver bei schweren Beinen und kalten Händen und Füßen infolge leichter Durchblutungsstörungen angewendet. Ginkgo kann die Blutungsneigung erhöhen, besonders zusammen mit gerinnungshemmenden Medikamenten.",
+    "evidence": "belegt",
+    "areas": [
+      "Nerven, Schlaf & Psyche",
+      "Herz & Kreislauf"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Ginkgo folium",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/ginkgo-folium"
+      },
+      {
+        "label": "Wikipedia: Ginkgo",
+        "url": "https://de.wikipedia.org/wiki/Ginkgo"
+      }
+    ]
+  },
+  "gynostemma-pentaphyllum": {
+    "useCase": "In China und Thailand werden die Blätter als Gemüse und Tee verwendet. Die traditionelle chinesische Medizin setzt sie unter anderem zur Senkung von Blutzucker und Blutfetten ein. Die Belege beschränken sich bisher auf Tierversuche und sehr kleine Studien.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Diabetes"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Gynostemma pentaphyllum",
+        "url": "https://de.wikipedia.org/wiki/Gynostemma_pentaphyllum"
+      }
+    ]
+  },
+  "hamamelis-spec": {
+    "useCase": "Verwendet werden Blätter, Rinde und das daraus destillierte Hamameliswasser der Virginischen Zaubernuss, die reich an Gerbstoffen sind. Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel an, vor allem äußerlich bei leichten Hautentzündungen und kleinen Hautverletzungen sowie zur Linderung von Juckreiz und Brennen bei Hämorrhoiden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Haut & Wunden",
+      "Herz & Kreislauf"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Hamamelidis folium",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/hamamelidis-folium"
+      },
+      {
+        "label": "EMA/HMPC: Hamamelidis cortex",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/hamamelidis-cortex"
+      },
+      {
+        "label": "EMA/HMPC: Hamamelidis folium et cortex aut ramunculus destillatum",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/hamamelidis-folium-et-cortex-aut-ramunculus-destillatum"
+      },
+      {
+        "label": "Wikipedia: Zaubernuss",
+        "url": "https://de.wikipedia.org/wiki/Zaubernuss"
+      }
+    ]
+  },
+  "harpagophytum-procumbens": {
+    "useCase": "Verwendet werden die getrockneten Speicherwurzeln (Harpagophyti radix). Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel bei leichten Gelenkschmerzen, bei leichten Verdauungsbeschwerden mit Blähungen und bei vorübergehender Appetitlosigkeit an, nur für Erwachsene.",
+    "evidence": "traditionell",
+    "areas": [
+      "Rheuma, Gelenke & Schmerzen",
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Harpagophyti radix",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/harpagophyti-radix"
+      },
+      {
+        "label": "Wikipedia: Afrikanische Teufelskralle",
+        "url": "https://de.wikipedia.org/wiki/Afrikanische_Teufelskralle"
+      }
+    ]
+  },
+  "hedera-helix": {
+    "useCase": "Verwendet werden die Blätter (Hederae helicis folium), meist als Extrakt in Hustensäften. Nach Bewertung der EMA ist ihre schleimlösende Wirkung bei Husten mit Auswurf durch Studien belegt; sie können ab zwei Jahren angewendet werden. Die Beeren und frischen Blätter der Pflanze sind giftig.",
+    "evidence": "belegt",
+    "areas": [
+      "Atemwege & Erkältung"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Hederae helicis folium",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/hederae-helicis-folium"
+      },
+      {
+        "label": "Wikipedia: Gemeiner Efeu",
+        "url": "https://de.wikipedia.org/wiki/Gemeiner_Efeu"
+      }
+    ]
+  },
+  "helleborus-niger": {
+    "useCase": "Alle Pflanzenteile sind stark giftig; sie enthalten herzwirksame Stoffe und Saponine. Früher wurde der Wurzelstock als Brech- und Abführmittel sowie als Niespulver verwendet. Heute wird die Schneerose nur noch in der Homöopathie genutzt.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Schneerose",
+        "url": "https://de.wikipedia.org/wiki/Schneerose"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Helleborus_niger_Kaiser.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Helleborus_niger_Kaiser.jpg"
+  },
+  "heracleum-persicum": {
+    "useCase": "Die Früchte (Golpar) werden in der persischen Küche als Gewürz verwendet, besonders zu Hülsenfrüchten. In der iranischen Volksmedizin gelten sie als verdauungsfördernd und blähungswidrig. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Golpar",
+        "url": "https://de.wikipedia.org/wiki/Golpar"
+      }
+    ]
+  },
+  "hericium-erinaceus": {
+    "useCase": "Der Igel-Stachelbart ist ein essbarer Pilz, der in der traditionellen chinesischen Medizin unter anderem bei Magen-Darm-Beschwerden verwendet wird. Im Labor und in Tierversuchen förderten Extrakte das Wachstum von Nervenzellen. Ob das beim Menschen etwa gegen Gedächtnisstörungen hilft, ist durch Studien nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen",
+      "Nerven, Schlaf & Psyche"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Igel-Stachelbart",
+        "url": "https://de.wikipedia.org/wiki/Igel-Stachelbart"
+      }
+    ]
+  },
+  "hieracium-aurantiacum": {
+    "useCase": "In der alten Kräuterkunde wurde das Kraut innerlich bei Durchfall, Erkältungen und Harnwegsbeschwerden sowie äußerlich zur Wundbehandlung eingesetzt. Heute hat das Orangerote Habichtskraut keine medizinische Bedeutung; eine Wirksamkeit ist nicht belegt.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Orangerotes Habichtskraut",
+        "url": "https://de.wikipedia.org/wiki/Orangerotes_Habichtskraut"
+      }
+    ]
+  },
+  "hippophae-rhamnoides": {
+    "useCase": "Die Früchte sind sehr reich an Vitamin C und werden als Saft, Mus oder Öl verzehrt. Volksheilkundlich dienen sie zur Vorbeugung von Erkältungen, und Sanddornöl wird äußerlich zur Hautpflege und Wundheilung eingesetzt. Kontrollierte Studien mit größeren Fallzahlen fehlen meist.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Sanddorn",
+        "url": "https://de.wikipedia.org/wiki/Sanddorn"
+      }
+    ]
+  },
+  "hordeum-vulgare": {
+    "useCase": "Gerste ist vor allem ein Getreide für Nahrung, Bier und Malz. Medizinisch interessant sind ihre löslichen Ballaststoffe (Beta-Glucane): Sie tragen nachweislich dazu bei, einen normalen Cholesterinspiegel zu erhalten, und verringern den Anstieg des Blutzuckers nach Mahlzeiten. Dafür wird Gerste mit hohem Beta-Glucan-Gehalt als Lebensmittel angeboten.",
+    "evidence": "belegt",
+    "areas": [
+      "Herz & Kreislauf"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Gerste",
+        "url": "https://de.wikipedia.org/wiki/Gerste"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/2/20/Barley_%28Hordeum_vulgare%29_-_United_States_National_Arboretum_-_24_May_2009.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Barley_(Hordeum_vulgare)_-_United_States_National_Arboretum_-_24_May_2009.jpg"
+  },
+  "humulus-lupulus": {
+    "useCase": "Verwendet werden die weiblichen Blütenstände, die Hopfenzapfen (Lupuli flos). Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel bei leichten Stresssymptomen und als Einschlafhilfe an. Häufig werden sie mit Baldrian kombiniert.",
+    "evidence": "traditionell",
+    "areas": [
+      "Nerven, Schlaf & Psyche"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Lupuli flos",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/lupuli-flos"
+      },
+      {
+        "label": "Wikipedia: Echter Hopfen",
+        "url": "https://de.wikipedia.org/wiki/Echter_Hopfen"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Inflorescences_femelles_de_houblon_%28Humulus_lupulus%29_01.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Inflorescences_femelles_de_houblon_(Humulus_lupulus)_01.jpg"
+  },
+  "hyoscyamus-niger": {
+    "useCase": "Alle Pflanzenteile sind stark giftig; sie enthalten die Alkaloide Hyoscyamin und Scopolamin. Früher war das Kraut Bestandteil von Asthmazigaretten und Schmerzmitteln und wurde als Rauschmittel missbraucht. Heute werden nur die isolierten Wirkstoffe medizinisch eingesetzt; die Pflanze darf nicht zur Selbstbehandlung verwendet werden.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Schwarzes Bilsenkraut",
+        "url": "https://de.wikipedia.org/wiki/Schwarzes_Bilsenkraut"
+      }
+    ]
+  },
+  "hypericum-perforatum": {
+    "useCase": "Verwendet wird das blühende Kraut (Hyperici herba). Nach Bewertung der EMA ist die Wirksamkeit bestimmter Trockenextrakte bei leichten bis mittelschweren depressiven Episoden durch Studien belegt; traditionell wird es außerdem bei vorübergehender geistiger Erschöpfung und als Rotöl äußerlich bei kleinen Wunden angewendet. Johanniskraut schwächt die Wirkung vieler Medikamente ab, etwa der Antibabypille, und kann die Haut lichtempfindlich machen.",
+    "evidence": "belegt",
+    "areas": [
+      "Nerven, Schlaf & Psyche",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Hyperici herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/hyperici-herba-0"
+      },
+      {
+        "label": "Wikipedia: Echtes Johanniskraut",
+        "url": "https://de.wikipedia.org/wiki/Echtes_Johanniskraut"
+      }
+    ]
+  },
+  "hyssopus-officinalis": {
+    "useCase": "Verwendet wird das blühende Kraut (Hyssopi herba). Volksheilkundlich wird es ähnlich wie Salbei zum Gurgeln bei Heiserkeit und Halsentzündungen sowie bei Husten und Verdauungsbeschwerden eingesetzt. Eine Wirksamkeit ist nicht belegt; das ätherische Öl kann in höheren Dosen Krampfanfälle auslösen.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Mund & Rachen",
+      "Atemwege & Erkältung",
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Ysop",
+        "url": "https://de.wikipedia.org/wiki/Ysop"
+      }
+    ]
+  },
+  "ilex-aquifolium": {
+    "useCase": "Blätter und Beeren gelten als gering giftig. Die Stechpalme wird vor allem als Zierpflanze und Weihnachtsschmuck verwendet. Eine anerkannte medizinische Anwendung gibt es nicht.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Europäische Stechpalme",
+        "url": "https://de.wikipedia.org/wiki/Europäische_Stechpalme"
+      }
+    ]
+  },
+  "inula-helenium": {
+    "useCase": "Verwendet wird die Wurzel (Helenii rhizoma), die Inulin und ätherisches Öl enthält. Seit der Antike und bis heute in der Volksmedizin wird sie vor allem bei Husten und Bronchitis sowie bei Verdauungsbeschwerden eingesetzt. Eine Wirksamkeit ist nicht durch Studien belegt; der Inhaltsstoff Alantolacton kann Haut und Schleimhäute reizen.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Echter Alant",
+        "url": "https://de.wikipedia.org/wiki/Echter_Alant"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Inula_helenium_Prague_2011_1.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Inula_helenium_Prague_2011_1.jpg"
+  },
+  "juniperus-communis": {
+    "useCase": "Verwendet werden die Beerenzapfen (Wacholderbeeren) und das ätherische Öl. Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel bei Verdauungsbeschwerden mit Völlegefühl und Blähungen sowie zur Erhöhung der Harnmenge bei leichten Beschwerden der Harnwege an; das Öl außerdem äußerlich bei leichten Muskel- und Gelenkschmerzen. Bei Nierenerkrankungen und in der Schwangerschaft soll Wacholder nicht angewendet werden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen",
+      "Harnwege & Nieren",
+      "Rheuma, Gelenke & Schmerzen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Juniperi galbulus (pseudo-fructus)",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/juniperi-galbulus-pseudo-fructus"
+      },
+      {
+        "label": "EMA/HMPC: Juniperi aetheroleum",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/juniperi-aetheroleum"
+      },
+      {
+        "label": "Wikipedia: Gemeiner Wacholder",
+        "url": "https://de.wikipedia.org/wiki/Gemeiner_Wacholder"
+      }
+    ]
+  },
+  "kaempferia-galanga": {
+    "useCase": "Der Wurzelstock wird in Süd- und Südostasien als Gewürz und als Bestandteil des indonesischen Tonikums Jamu verwendet. Traditionell wird er gegen Zahnschmerzen und äußerlich gegen Kopfschuppen eingesetzt. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Mund & Rachen",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Gewürzlilie",
+        "url": "https://de.wikipedia.org/wiki/Gewürzlilie"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/0/02/Cekur_%28Kaempferia_galanga%29.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Cekur_(Kaempferia_galanga).jpg"
+  },
+  "knautia-arvensis": {
+    "useCase": "Früher wurden Blätter und Wurzel innerlich und äußerlich vor allem bei Hauterkrankungen wie Ekzemen und Geschwüren sowie bei Husten angewendet. Heute hat die Acker-Witwenblume keine medizinische Bedeutung; eine Wirksamkeit ist nicht belegt.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Acker-Witwenblume",
+        "url": "https://de.wikipedia.org/wiki/Acker-Witwenblume"
+      }
+    ]
+  },
+  "lactuca-virosa": {
+    "useCase": "Der getrocknete Milchsaft (Lactucarium) wurde bis ins 19. Jahrhundert als Beruhigungs-, Schlaf- und Hustenmittel verwendet. Eine Wirksamkeit ist nicht belegt; größere Mengen der Pflanze sind giftig.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Gift-Lattich",
+        "url": "https://de.wikipedia.org/wiki/Gift-Lattich"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/2/26/20160622Lactuca_virosa1.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:20160622Lactuca_virosa1.jpg"
+  },
+  "lagochilus-inebrians": {
+    "useCase": "In Zentralasien wird ein Tee aus Kraut und Blüten traditionell als Beruhigungsmittel getrunken; er wirkt leicht euphorisierend. In der russischen Volksmedizin wird die Pflanze außerdem zur Blutstillung eingesetzt. Eine Wirksamkeit ist durch klinische Studien nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Nerven, Schlaf & Psyche"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Rauschminze",
+        "url": "https://de.wikipedia.org/wiki/Rauschminze"
+      }
+    ]
+  },
+  "lamium-purpureum": {
+    "useCase": "Die jungen Blätter sind essbar. In der englischen Volksmedizin wird die Pflanze als Salbe für gereizte, juckende oder wunde Haut verwendet. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia (en): Lamium purpureum",
+        "url": "https://en.wikipedia.org/wiki/Lamium_purpureum"
+      }
+    ]
+  },
+  "laurus-nobilis": {
+    "useCase": "Die Blätter sind ein Küchengewürz. Das aus den Früchten gepresste Lorbeeröl wird volksmedizinisch äußerlich bei rheumatischen Beschwerden verwendet; eine Wirksamkeit ist nicht belegt. Lorbeeröl löst häufig Kontaktallergien aus.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Rheuma, Gelenke & Schmerzen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Echter Lorbeer",
+        "url": "https://de.wikipedia.org/wiki/Echter_Lorbeer"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Starr-071024-0195-Laurus_nobilis-leaves-Enchanting_Floral_Gardens_of_Kula-Maui_%2824867859296%29.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Starr-071024-0195-Laurus_nobilis-leaves-Enchanting_Floral_Gardens_of_Kula-Maui_(24867859296).jpg"
+  },
+  "lavandula-angustifolia": {
+    "useCase": "Verwendet werden die Blüten (Lavandulae flos) und das ätherische Öl. Die EMA erkennt beide als traditionelles pflanzliches Arzneimittel bei leichten Stress- und Erschöpfungssymptomen und als Einschlafhilfe an. In Deutschland ist zudem ein Lavendelöl-Präparat auf Grundlage von Studien bei Unruhe mit ängstlicher Verstimmung zugelassen.",
+    "evidence": "traditionell",
+    "areas": [
+      "Nerven, Schlaf & Psyche"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Lavandulae flos",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/lavandulae-flos"
+      },
+      {
+        "label": "EMA/HMPC: Lavandulae aetheroleum",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/lavandulae-aetheroleum"
+      },
+      {
+        "label": "Wikipedia: Echter Lavendel",
+        "url": "https://de.wikipedia.org/wiki/Echter_Lavendel"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/b/be/%28MHNT%29_Bombus_pascuorum_on_Lavandula_angustifolia.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:(MHNT)_Bombus_pascuorum_on_Lavandula_angustifolia.jpg"
+  },
+  "leonurus-cardiaca": {
+    "useCase": "Verwendet wird das blühende Kraut (Leonuri cardiacae herba). Die EMA erkennt es als traditionelles pflanzliches Arzneimittel bei nervöser Anspannung und nervösen Herzbeschwerden wie Herzklopfen an, nachdem ernste Ursachen ärztlich ausgeschlossen wurden. Weitere volksmedizinische Anwendungen sind nicht belegt.",
+    "evidence": "traditionell",
+    "areas": [
+      "Nerven, Schlaf & Psyche",
+      "Herz & Kreislauf"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Leonuri cardiacae herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/leonuri-cardiacae-herba"
+      },
+      {
+        "label": "Wikipedia: Echtes Herzgespann",
+        "url": "https://de.wikipedia.org/wiki/Echtes_Herzgespann"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Motherwort.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Motherwort.jpg"
+  },
+  "leonurus-japonicus": {
+    "useCase": "In der traditionellen chinesischen Medizin wird das Kraut (Yi Mu Cao) vor allem bei Menstruationsbeschwerden und nach der Geburt eingesetzt. Der Inhaltsstoff Leonurin wirkt im Tierversuch auf Herz und Gebärmuttermuskulatur, hat sich aber als Arzneistoff nicht durchgesetzt. Eine Wirksamkeit beim Menschen ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Frauenheilkunde"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia (recherchiert): Leonurin",
+        "url": "https://de.wikipedia.org/wiki/Leonurin"
+      },
+      {
+        "label": "Wikipedia (en): Leonurus japonicus",
+        "url": "https://en.wikipedia.org/wiki/Leonurus_japonicus"
+      }
+    ]
+  },
+  "leptospermum-scoparium": {
+    "useCase": "Die Maori nutzten Blätter und Rinde bei Magen-Darm- und Blasenbeschwerden, Erkältungen, Hautkrankheiten und Wunden. Heute ist vor allem Manukahonig bekannt, den Bienen aus dem Nektar herstellen: Medizinischer Manukahonig wird als Wundauflage eingesetzt, die Studienlage dazu ist aber uneinheitlich. Das ätherische Manukaöl wirkt im Labor antibakteriell.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Haut & Wunden",
+      "Entzündungen & Infektionen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Südseemyrte",
+        "url": "https://de.wikipedia.org/wiki/Südseemyrte"
+      }
+    ]
+  },
+  "lessertia-frutescens": {
+    "useCase": "In Südafrika wird die Pflanze (Sutherlandia) traditionell als Stärkungsmittel verwendet und wurde auch bei HIV-Infektion und Krebs angeboten. Eine klinische Studie bei HIV-Infizierten zeigte keinen Nutzen. Inhaltsstoffe der Pflanze könnten zudem die Wirkung anderer Medikamente beeinflussen.",
+    "evidence": "volksmedizin",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Ballonerbse",
+        "url": "https://de.wikipedia.org/wiki/Ballonerbse"
+      }
+    ]
+  },
+  "levisticum-officinale": {
+    "useCase": "Verwendet werden Wurzel und Früchte; die Blätter dienen als Gewürz („Maggikraut“). Die EMA erkennt die Wurzel (Levistici radix) als traditionelles pflanzliches Arzneimittel an, um bei leichten Beschwerden der Harnwege die Harnmenge zu erhöhen und die Harnwege durchzuspülen. Volkstümlich werden die Früchte bei Verdauungsbeschwerden und Blähungen verwendet; das ist nicht belegt.",
+    "evidence": "traditionell",
+    "areas": [
+      "Harnwege & Nieren",
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Levistici radix",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/levistici-radix"
+      },
+      {
+        "label": "Wikipedia: Liebstöckel",
+        "url": "https://de.wikipedia.org/wiki/Liebstöckel"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/7/78/Liebst%C3%B6ckel.JPG",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Liebst%C3%B6ckel.JPG"
+  },
+  "linaria-vulgaris": {
+    "useCase": "Volkstümlich wurde das Leinkraut als harntreibendes Mittel verwendet, worauf der alte Name „Harnkraut“ hinweist. Heute hat es keine medizinische Bedeutung; eine Wirksamkeit ist nicht belegt.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Echtes Leinkraut",
+        "url": "https://de.wikipedia.org/wiki/Echtes_Leinkraut"
+      }
+    ]
+  },
+  "linum-usitatissimum": {
+    "useCase": "Verwendet werden die Samen (Leinsamen). Nach Bewertung der EMA ist ihre Wirksamkeit bei gewohnheitsmäßiger Verstopfung und wenn ein weicherer Stuhl erwünscht ist durch Studien belegt; traditionell werden sie außerdem bei leichten Magen-Darm-Beschwerden angewendet. Dabei muss reichlich getrunken werden.",
+    "evidence": "belegt",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Lini semen",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/lini-semen"
+      },
+      {
+        "label": "Wikipedia: Gemeiner Lein",
+        "url": "https://de.wikipedia.org/wiki/Gemeiner_Lein"
+      }
+    ]
+  },
+  "lippia-dulcis": {
+    "useCase": "Die Blätter enthalten den Süßstoff Hernandulcin, der als Zuckerersatz wegen des gleichzeitig enthaltenen Kampfers aber kaum genutzt wird. In Mexiko wird die Pflanze traditionell bei Erkältungen, Husten, Bronchitis und Koliken verwendet. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Aztekisches Süßkraut",
+        "url": "https://de.wikipedia.org/wiki/Aztekisches_Süßkraut"
+      }
+    ]
+  },
+  "lobelia-inflata": {
+    "useCase": "Das Kraut enthält das Alkaloid Lobelin, das ähnlich wie Nikotin wirkt. Früher wurde es als Asthmamittel und in Mitteln zur Raucherentwöhnung eingesetzt; für die Raucherentwöhnung zeigte sich in Studien kein Nutzen. Die Pflanze ist giftig.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Indianertabak",
+        "url": "https://de.wikipedia.org/wiki/Indianertabak"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Lobelia_inflata_001.JPG",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Lobelia_inflata_001.JPG"
+  },
+  "lythrum-salicaria": {
+    "useCase": "Das Kraut ist reich an Gerbstoffen und wird volksmedizinisch vor allem bei Durchfall sowie zur Blutstillung eingesetzt. Eine Wirksamkeit ist nicht durch klinische Studien belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Gewöhnlicher Blutweiderich",
+        "url": "https://de.wikipedia.org/wiki/Gewöhnlicher_Blutweiderich"
+      }
+    ]
+  },
+  "malus-domestica": {
+    "useCase": "Äpfel sind vor allem Obst. Geriebener Apfel mit Schale ist ein altes Hausmittel bei leichtem Durchfall, was auf die enthaltenen Pektine zurückgeführt wird. Eine darüber hinausgehende Heilwirkung ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Kulturapfel",
+        "url": "https://de.wikipedia.org/wiki/Kulturapfel"
+      }
+    ]
+  },
+  "malva-sylvestris": {
+    "useCase": "Verwendet werden Blätter und Blüten, die viele Schleimstoffe enthalten. Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel an bei Reizungen der Mund- und Rachenschleimhaut mit trockenem Reizhusten sowie bei leichten Magen-Darm-Beschwerden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Mund & Rachen",
+      "Atemwege & Erkältung",
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Malvae sylvestris flos",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/malvae-sylvestris-flos"
+      },
+      {
+        "label": "EMA/HMPC: Malvae folium",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/malvae-folium"
+      },
+      {
+        "label": "Wikipedia: Wilde Malve",
+        "url": "https://de.wikipedia.org/wiki/Wilde_Malve"
+      }
+    ]
+  },
+  "marrubium-vulgare": {
+    "useCase": "Verwendet wird das Kraut (Marrubii herba), das den Bitterstoff Marrubiin enthält. Die EMA erkennt es als traditionelles pflanzliches Arzneimittel an: als schleimlösendes Mittel bei Husten im Rahmen einer Erkältung, bei leichten Verdauungsbeschwerden mit Blähungen und bei vorübergehender Appetitlosigkeit.",
+    "evidence": "traditionell",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Marrubii herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/marrubii-herba"
+      },
+      {
+        "label": "Wikipedia: Gewöhnlicher Andorn",
+        "url": "https://de.wikipedia.org/wiki/Gewöhnlicher_Andorn"
+      }
+    ]
+  },
+  "matricaria-chamomilla": {
+    "useCase": "Verwendet werden die Blütenköpfchen (Matricariae flos) und das ätherische Öl. Die EMA erkennt Kamillenblüten als traditionelles pflanzliches Arzneimittel für mehrere Anwendungen an: bei leichten Magen-Darm-Beschwerden mit Blähungen und Krämpfen, zur Inhalation bei Erkältungen, bei kleinen Geschwüren und Entzündungen in Mund und Rachen sowie äußerlich bei leichten Hautentzündungen, oberflächlichen Wunden und kleinen Furunkeln.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen",
+      "Krämpfe",
+      "Atemwege & Erkältung",
+      "Mund & Rachen",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Matricariae flos",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/matricariae-flos"
+      },
+      {
+        "label": "EMA/HMPC: Matricariae aetheroleum",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/matricariae-aetheroleum"
+      },
+      {
+        "label": "Wikipedia: Echte Kamille",
+        "url": "https://de.wikipedia.org/wiki/Echte_Kamille"
+      }
+    ]
+  },
+  "melissa-officinalis": {
+    "useCase": "Verwendet werden die Blätter (Melissae folium). Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel bei leichten Stresssymptomen, als Einschlafhilfe und bei leichten Verdauungsbeschwerden mit Blähungen an.",
+    "evidence": "traditionell",
+    "areas": [
+      "Nerven, Schlaf & Psyche",
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Melissae folium",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/melissae-folium"
+      },
+      {
+        "label": "Wikipedia: Zitronenmelisse",
+        "url": "https://de.wikipedia.org/wiki/Zitronenmelisse"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/7/70/Lemon_balm_plant.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Lemon_balm_plant.jpg"
+  },
+  "mentha-piperita": {
+    "useCase": "Verwendet werden die Blätter und das ätherische Öl. Nach Bewertung der EMA ist Pfefferminzöl durch Studien belegt bei Bauchkrämpfen, Blähungen und Bauchschmerzen, besonders beim Reizdarmsyndrom, sowie äußerlich auf Stirn und Schläfen bei leichten Spannungskopfschmerzen (nur Erwachsene). Die Blätter werden traditionell bei Verdauungsbeschwerden angewendet, das Öl außerdem bei Erkältungssymptomen.",
+    "evidence": "belegt",
+    "areas": [
+      "Verdauung & Magen",
+      "Krämpfe",
+      "Kopfschmerzen & Migräne",
+      "Atemwege & Erkältung"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Menthae piperitae aetheroleum",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/menthae-piperitae-aetheroleum"
+      },
+      {
+        "label": "EMA/HMPC: Menthae piperitae folium",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/menthae-piperitae-folium"
+      },
+      {
+        "label": "Wikipedia: Pfefferminze",
+        "url": "https://de.wikipedia.org/wiki/Pfefferminze"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/7/72/Pfefferminze_natur_peppermint.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Pfefferminze_natur_peppermint.jpg"
+  },
+  "mentha-villosa": {
+    "useCase": "Auf den Philippinen, wo die Pflanze „Yerba buena“ heißt, gehört sie zu den staatlich empfohlenen Heilpflanzen und wird vor allem als Tee oder Auflage gegen Schmerzen wie Kopf- und Gliederschmerzen verwendet. Belastbare klinische Studien fehlen.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Kopfschmerzen & Migräne",
+      "Rheuma, Gelenke & Schmerzen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia (en): Mentha × villosa",
+        "url": "https://en.wikipedia.org/wiki/Mentha_×_villosa"
+      }
+    ]
+  },
+  "mentha-aquatica": {
+    "useCase": "Im Mittelalter und in der frühen Neuzeit wurde die Wasserminze unter anderem gegen Seitenstechen eingesetzt. Heute hat sie keine nennenswerte medizinische Bedeutung.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Wasserminze",
+        "url": "https://de.wikipedia.org/wiki/Wasserminze"
+      }
+    ]
+  },
+  "mentha-arvensis": {
+    "useCase": "Aus dem Kraut wird ein ätherisches Öl mit sehr hohem Mentholgehalt gewonnen, das im Europäischen Arzneibuch als „Minzöl“ geführt wird. Es wird ähnlich wie Pfefferminzöl äußerlich bei Kopfschmerzen sowie zum Inhalieren bei Erkältungen verwendet. Eigene Studien zur Acker-Minze fehlen weitgehend.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Kopfschmerzen & Migräne",
+      "Atemwege & Erkältung"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Acker-Minze",
+        "url": "https://de.wikipedia.org/wiki/Acker-Minze"
+      }
+    ]
+  },
+  "mentha-spicata": {
+    "useCase": "Die Blätter werden vor allem als Küchenkraut und für Tee (zum Beispiel marokkanischen Minztee) verwendet. Volksmedizinisch dienen sie als Tee bei Blähungen und Verdauungsbeschwerden. Eine Wirksamkeit ist nicht durch klinische Studien belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Grüne Minze",
+        "url": "https://de.wikipedia.org/wiki/Grüne_Minze"
+      }
+    ]
+  },
+  "meum-athamanticum": {
+    "useCase": "Die Wurzel wurde im Mittelalter vielseitig als Heilmittel verwendet. Heute dient sie vor allem zur Herstellung von Kräuterlikören und Bärwurzschnaps, die traditionell als verdauungsfördernd gelten. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Bärwurz (Pflanze)",
+        "url": "https://de.wikipedia.org/wiki/Bärwurz_(Pflanze)"
+      }
+    ]
+  },
+  "momordica-charantia": {
+    "useCase": "Die Früchte werden in Asien als Gemüse gegessen. Volksmedizinisch und als Nahrungsergänzung werden sie zur Senkung des Blutzuckers bei Typ-2-Diabetes angeboten. Die klinische Datenlage dazu ist schlecht und die Präparate sind meist nicht standardisiert; sie ersetzen keine Diabetesbehandlung.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Diabetes"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Bittermelone",
+        "url": "https://de.wikipedia.org/wiki/Bittermelone"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Momordica_charantia_charantia_-_amantedarmanin_-_133139850.jpeg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Momordica_charantia_charantia_-_amantedarmanin_-_133139850.jpeg"
+  },
+  "mucuna-pruriens": {
+    "useCase": "Die Samen enthalten natürlicherweise L-Dopa, den Wirkstoff, der auch bei der Parkinson-Krankheit eingesetzt wird; im Ayurveda wird die Pflanze unter anderem in diesem Zusammenhang verwendet. Die Pflanze ist giftig, und die Haare der Hülsen verursachen starken Juckreiz. Eine Selbstbehandlung ist wegen schwankender Wirkstoffgehalte nicht ratsam.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Nerven, Schlaf & Psyche"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Juckbohne",
+        "url": "https://de.wikipedia.org/wiki/Juckbohne"
+      }
+    ]
+  },
+  "mutellina-adonidifolia": {
+    "useCase": "Die aromatischen Wurzeln wurden früher in der Volksmedizin bei Verdauungsbeschwerden und weiteren Leiden verwendet, und das Kraut galt als magenstärkend. Heute hat die Alpen-Mutterwurz keine medizinische Bedeutung.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Alpen-Mutterwurz",
+        "url": "https://de.wikipedia.org/wiki/Alpen-Mutterwurz"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/5/57/Ligusticum_mutellina_-_blossom_%28aka%29.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Ligusticum_mutellina_-_blossom_(aka).jpg"
+  },
+  "myosotis-arvensis": {
+    "useCase": "Die Pflanze wird nur in der Homöopathie verwendet, vor allem gegen Lymphknotenschwellungen. Diese Wirkung ist wissenschaftlich nicht bestätigt.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Acker-Vergissmeinnicht",
+        "url": "https://de.wikipedia.org/wiki/Acker-Vergissmeinnicht"
+      }
+    ]
+  },
+  "myrica-gale": {
+    "useCase": "Die Blätter wurden früher als Bierwürze (Grut) und als Mittel gegen Flöhe und Insekten verwendet, worauf alte Namen wie „Flohkraut“ hinweisen. Eine anerkannte medizinische Anwendung gibt es nicht; größere Mengen gelten als bedenklich.",
+    "evidence": "volksmedizin",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Gagelstrauch",
+        "url": "https://de.wikipedia.org/wiki/Gagelstrauch"
+      },
+      {
+        "label": "Wikipedia (en): Myrica gale",
+        "url": "https://en.wikipedia.org/wiki/Myrica_gale"
+      }
+    ]
+  },
+  "myristica-fragrans": {
+    "useCase": "Muskatnuss und Muskatblüte (Macis) sind Gewürze. Im Ayurveda wird Muskatnuss bei Durchfall und Verdauungsbeschwerden eingesetzt; belastbare klinische Studien fehlen. Schon wenige Gramm können wegen des Inhaltsstoffs Myristicin zu Vergiftungen führen.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Muskatnussbaum",
+        "url": "https://de.wikipedia.org/wiki/Muskatnussbaum"
+      }
+    ]
+  },
+  "myrtus-communis": {
+    "useCase": "Das ätherische Öl der Blätter fördert die Schleimlösung. Volksmedizinisch werden Myrte bzw. Myrtenöl bei Erkrankungen der Atemwege verwendet. In Deutschland sind Kapseln mit Myrtol, einem Destillat, das auch Myrtenöl enthält, bei Bronchitis und Nasennebenhöhlenentzündung zugelassen; zur Myrte allein fehlen eigene Studien.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Atemwege & Erkältung"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Myrte",
+        "url": "https://de.wikipedia.org/wiki/Myrte"
+      }
+    ]
+  },
+  "nardostachys-grandiflora": {
+    "useCase": "Aus dem Wurzelstock wird das Nardenöl gewonnen, das schon in der Bibel als Salböl erwähnt wird. Im Ayurveda wird die Pflanze (Jatamansi) ähnlich wie Baldrian bei Unruhe und Schlafstörungen eingesetzt. Eine Wirksamkeit ist nicht durch klinische Studien belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Nerven, Schlaf & Psyche"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Indische Narde",
+        "url": "https://de.wikipedia.org/wiki/Indische_Narde"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/2/23/Nardostachys_jatamansi_cultivated_outdoors_in_Yaroslavl_Oblast_with_developing_inflorescence.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Nardostachys_jatamansi_cultivated_outdoors_in_Yaroslavl_Oblast_with_developing_inflorescence.jpg"
+  },
+  "nasturtium-officinale": {
+    "useCase": "Die Blätter werden als Salat gegessen und sind reich an Vitamin C und Senfölen; früher dienten sie zur Vorbeugung von Skorbut. In der Naturheilkunde wird Brunnenkresse für Frühjahrskuren empfohlen. Darüber hinausgehende Heilwirkungen sind nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Echte Brunnenkresse",
+        "url": "https://de.wikipedia.org/wiki/Echte_Brunnenkresse"
+      }
+    ]
+  },
+  "ocimum-basilicum": {
+    "useCase": "Basilikum ist vor allem ein Küchenkraut. In der Volksmedizin des Mittelmeerraums wird das Kraut bei Appetitlosigkeit, Blähungen und Völlegefühl eingesetzt. Eine Wirksamkeit ist nicht belegt; das enthaltene Estragol gilt in größeren Mengen als bedenklich.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Basilikum",
+        "url": "https://de.wikipedia.org/wiki/Basilikum"
+      }
+    ]
+  },
+  "ocimum-tenuiflorum": {
+    "useCase": "Im Ayurveda ist Tulsi eine wichtige Heilpflanze und wird als Tee zur allgemeinen Stärkung und gegen Stress getrunken. Im Labor wirkt sie antibakteriell; einige kleine klinische Studien deuten auf eine stressmindernde Wirkung hin. Gut belegt ist eine Wirksamkeit bislang nicht.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Nerven, Schlaf & Psyche"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Indisches Basilikum",
+        "url": "https://de.wikipedia.org/wiki/Indisches_Basilikum"
+      }
+    ]
+  },
+  "oenothera-biennis": {
+    "useCase": "Verwendet wird das aus den Samen gepresste Nachtkerzenöl. Die EMA erkennt es als traditionelles pflanzliches Arzneimittel zur Linderung von Juckreiz bei kurz- und langfristig trockener Haut an. Für Neurodermitis und weitere in der Naturheilkunde genannte Anwendungen ist eine Wirksamkeit nicht ausreichend belegt.",
+    "evidence": "traditionell",
+    "areas": [
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Oenotherae oleum",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/oenotherae-oleum"
+      },
+      {
+        "label": "Wikipedia: Gemeine Nachtkerze",
+        "url": "https://de.wikipedia.org/wiki/Gemeine_Nachtkerze"
+      }
+    ]
+  },
+  "okoubaka-aubrevillei": {
+    "useCase": "In Westafrika wird die pulverisierte Rinde zur Vorbeugung von Vergiftungen und als Abkochung bei Hautkrankheiten verwendet. In Europa wird sie nur in der Homöopathie genutzt. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Okoubaka aubrevillei",
+        "url": "https://de.wikipedia.org/wiki/Okoubaka_aubrevillei"
+      }
+    ]
+  },
+  "oldenlandia-affinis": {
+    "useCase": "In Zentralafrika wird ein Tee aus der Pflanze traditionell getrunken, um bei der Geburt die Wehen zu fördern. Verantwortlich sind kleine ringförmige Eiweiße (Cyclotide wie Kalata B1), die heute in der Arzneimittelforschung untersucht werden. Eine sichere Anwendung der Pflanze selbst ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Frauenheilkunde"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia (en): Cyclotide",
+        "url": "https://en.wikipedia.org/wiki/Cyclotide"
+      }
+    ]
+  },
+  "olea-europaea": {
+    "useCase": "Verwendet werden die Blätter (Oleae folium). Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel an, um bei leichten Wassereinlagerungen die Ausscheidung über die Nieren zu fördern, nachdem ernste Ursachen ärztlich ausgeschlossen wurden. Das Olivenöl ist ein Lebensmittel und gilt wegen seiner ungesättigten Fettsäuren als günstig für Herz und Kreislauf.",
+    "evidence": "traditionell",
+    "areas": [
+      "Harnwege & Nieren"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Oleae folium",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/oleae-folium"
+      },
+      {
+        "label": "Wikipedia: Olivenbaum",
+        "url": "https://de.wikipedia.org/wiki/Olivenbaum"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Olive_tree_%28Olea_europaea%29_branch_with_immature_olives%2C_Pra%C3%A7a_Jo%C3%A3o_do_Rio%2C_Lisbon%2C_Portugal_julesvernex2.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Olive_tree_(Olea_europaea)_branch_with_immature_olives,_Pra%C3%A7a_Jo%C3%A3o_do_Rio,_Lisbon,_Portugal_julesvernex2.jpg"
+  },
+  "ononis-spinosa": {
+    "useCase": "Verwendet wird die Wurzel (Ononidis radix). Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel an, um bei leichten Beschwerden der Harnwege die Harnmenge zu erhöhen und die Harnwege durchzuspülen. Dabei soll reichlich getrunken werden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Harnwege & Nieren"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Ononidis radix",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/ononidis-radix"
+      },
+      {
+        "label": "Wikipedia: Dornige Hauhechel",
+        "url": "https://de.wikipedia.org/wiki/Dornige_Hauhechel"
+      }
+    ]
+  },
+  "origanum-dictamnus": {
+    "useCase": "Verwendet wird das Kraut als Tee. Die EMA erkennt es als traditionelles pflanzliches Arzneimittel an bei Husten im Rahmen einer Erkältung, bei leichten Magen-Darm-Beschwerden wie Völlegefühl sowie als Umschlag bei leichten Hautentzündungen und Prellungen.",
+    "evidence": "traditionell",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Verdauung & Magen",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Origani dictamni herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/origani-dictamni-herba"
+      },
+      {
+        "label": "Wikipedia: Diptam-Dost",
+        "url": "https://de.wikipedia.org/wiki/Diptam-Dost"
+      }
+    ]
+  },
+  "origanum-majorana": {
+    "useCase": "Verwendet wird das Kraut (Origani majoranae herba). Die EMA erkennt es als traditionelles pflanzliches Arzneimittel an: innerlich bei leichten Verdauungsbeschwerden mit Blähungen und als Salbe bei gereizter Haut an den Nasenlöchern, zum Beispiel bei Schnupfen.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Origani majoranae herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/origani-majoranae-herba"
+      },
+      {
+        "label": "Wikipedia (en): Marjoram",
+        "url": "https://en.wikipedia.org/wiki/Marjoram"
+      }
+    ]
+  },
+  "origanum-vulgare": {
+    "useCase": "Oregano ist vor allem ein Gewürz. Selten ist das Kraut Bestandteil von Teemischungen gegen krampfartige Magen-Darm-Beschwerden. Das ätherische Öl mit Thymol und Carvacrol wirkt im Labor antibakteriell; eine Wirksamkeit beim Menschen ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen",
+      "Krämpfe"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Oregano",
+        "url": "https://de.wikipedia.org/wiki/Oregano"
+      }
+    ]
+  },
+  "paeonia-officinalis": {
+    "useCase": "Früher wurden Blüten, Wurzeln und Samen der Pfingstrose medizinisch verwendet, unter anderem gegen Krampfanfälle. Für die Wurzeln verwandter Arten, die in der chinesischen Medizin genutzt werden, konnte die EMA keine Monographie erstellen, weil die Daten nicht ausreichen. Die Pflanze ist leicht giftig.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Paeoniae radix rubra",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/paeoniae-radix-rubra"
+      },
+      {
+        "label": "EMA/HMPC: Paeoniae radix alba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/paeoniae-radix-alba"
+      },
+      {
+        "label": "Wikipedia: Gemeine Pfingstrose",
+        "url": "https://de.wikipedia.org/wiki/Gemeine_Pfingstrose"
+      }
+    ]
+  },
+  "paliurus-spina-christi": {
+    "useCase": "Die Früchte werden in Mittelmeerländern volksmedizinisch bei Diabetes eingesetzt. Laborversuche zeigten, dass Fruchtextrakte die Aufnahme von Zucker in Zellen verbessern; Studien am Menschen fehlen bisher.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Diabetes"
+    ],
+    "sources": [
+      {
+        "label": "BMC Complementary Medicine and Therapies 2023",
+        "url": "https://doi.org/10.1186/s12906-023-03977-y"
+      }
+    ]
+  },
+  "panax-ginseng": {
+    "useCase": "Verwendet wird die Wurzel (Ginseng radix). Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel bei Schwächezuständen wie Müdigkeit und Erschöpfung an, nur für Erwachsene. Weitere zugeschriebene Wirkungen, etwa auf Immunsystem oder Gedächtnis, sind nicht ausreichend belegt.",
+    "evidence": "traditionell",
+    "areas": [
+      "Nerven, Schlaf & Psyche"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Ginseng radix",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/ginseng-radix"
+      },
+      {
+        "label": "Wikipedia: Ginseng",
+        "url": "https://de.wikipedia.org/wiki/Ginseng"
+      }
+    ]
+  },
+  "papaver-somniferum": {
+    "useCase": "Aus dem Milchsaft der unreifen Kapseln wird Opium gewonnen, das Morphin, Codein und weitere Alkaloide enthält. Diese isolierten Wirkstoffe gehören bis heute zu den wichtigsten Schmerz- und Hustenmitteln und sind verschreibungspflichtig. Die Pflanze selbst ist für die Selbstbehandlung nicht geeignet; ihr Anbau ist in Deutschland genehmigungspflichtig. Die Samen (Backmohn) sind ein Lebensmittel.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Schlafmohn",
+        "url": "https://de.wikipedia.org/wiki/Schlafmohn"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Papaver_somniferum_flowers.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Papaver_somniferum_flowers.jpg"
+  },
+  "papaver-rhoeas": {
+    "useCase": "Die Blütenblätter werden volksmedizinisch als Tee bei Husten und Heiserkeit sowie als mildes Beruhigungsmittel verwendet; vor allem dienen sie als Farbstoff in Teemischungen. Eine Wirksamkeit ist nicht belegt. Die Pflanze enthält das schwach giftige Alkaloid Rhoeadin.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Nerven, Schlaf & Psyche"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Klatschmohn",
+        "url": "https://de.wikipedia.org/wiki/Klatschmohn"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/7/72/Papaver_rhoeas_Lincolnshire_2026.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Papaver_rhoeas_Lincolnshire_2026.jpg"
+  },
+  "passiflora-incarnata": {
+    "useCase": "Verwendet wird das Kraut (Passiflorae herba). Die EMA erkennt es als traditionelles pflanzliches Arzneimittel bei leichten Stresssymptomen und als Einschlafhilfe an, ab 12 Jahren. Häufig ist es mit Baldrian, Hopfen oder Melisse kombiniert.",
+    "evidence": "traditionell",
+    "areas": [
+      "Nerven, Schlaf & Psyche"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Passiflorae herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/passiflorae-herba"
+      },
+      {
+        "label": "Wikipedia: Passiflora incarnata",
+        "url": "https://de.wikipedia.org/wiki/Passiflora_incarnata"
+      }
+    ]
+  },
+  "pausinystalia-yohimbe": {
+    "useCase": "Die Rinde enthält das Alkaloid Yohimbin und wird in Zentralafrika traditionell als Potenzmittel verwendet. Yohimbin war früher als Arzneistoff gegen Erektionsstörungen zugelassen, die Wirkung ist aber schwach belegt. Es kann Herzrasen, Blutdruckanstieg und Angstzustände auslösen; Rindenpräparate sind daher nicht zu empfehlen.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Yohimbe",
+        "url": "https://de.wikipedia.org/wiki/Yohimbe"
+      }
+    ]
+  },
+  "peganum-harmala": {
+    "useCase": "Die Samen werden im Nahen Osten und in Westasien traditionell zum Räuchern und als Farbstoff verwendet. Sie enthalten psychoaktive Harmala-Alkaloide, die die Wirkung vieler Medikamente und Lebensmittelbestandteile gefährlich verstärken können. Eine anerkannte medizinische Anwendung gibt es nicht; die Samen sind giftig.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Steppenraute",
+        "url": "https://de.wikipedia.org/wiki/Steppenraute"
+      }
+    ]
+  },
+  "petroselinum-crispum": {
+    "useCase": "Petersilie ist vor allem ein Küchenkraut. Volksmedizinisch werden Kraut und Wurzel als harntreibendes Mittel verwendet; eine Wirksamkeit ist nicht ausreichend belegt. Die Früchte enthalten viel Apiol, das giftig ist und Fehlgeburten auslösen kann; Petersilienfrüchte und -öl dürfen in der Schwangerschaft nicht angewendet werden.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Harnwege & Nieren"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Petersilie",
+        "url": "https://de.wikipedia.org/wiki/Petersilie"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Petroselinum_crispum_003.JPG",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Petroselinum_crispum_003.JPG"
+  },
+  "peumus-boldus": {
+    "useCase": "Verwendet werden die Blätter (Boldi folium). Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel bei Verdauungsbeschwerden und leichten Krämpfen im Magen-Darm-Bereich an, nur für Erwachsene. Bei Erkrankungen der Gallenwege soll Boldo nicht ohne ärztlichen Rat angewendet werden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen",
+      "Krämpfe"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Boldi folium",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/boldi-folium"
+      },
+      {
+        "label": "Wikipedia: Boldo",
+        "url": "https://de.wikipedia.org/wiki/Boldo"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/3/31/Peumus_boldus_%28boldo%29%2C_hembra_-_Flickr_-_Pato_Novoa.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Peumus_boldus_(boldo),_hembra_-_Flickr_-_Pato_Novoa.jpg"
+  },
+  "phytolacca-americana": {
+    "useCase": "Rohe Pflanzenteile, besonders Wurzeln und Samen, sind giftig. Früher wurden die Beeren zum Färben von Wein verwendet, und die Wurzel wurde in der nordamerikanischen Volksmedizin eingesetzt. Heute wird die Pflanze nur noch in der Homöopathie genutzt; eine Wirksamkeit ist nicht belegt.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Amerikanische Kermesbeere",
+        "url": "https://de.wikipedia.org/wiki/Amerikanische_Kermesbeere"
+      }
+    ]
+  },
+  "pimpinella-anisum": {
+    "useCase": "Verwendet werden die Früchte (Anisi fructus) und das ätherische Öl. Die EMA erkennt beide als traditionelles pflanzliches Arzneimittel bei leichten Verdauungsbeschwerden mit Blähungen und als schleimlösendes Mittel bei Husten im Rahmen einer Erkältung an. Sie sollen nicht länger als zwei Wochen eingenommen werden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen",
+      "Atemwege & Erkältung"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Anisi fructus",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/anisi-fructus"
+      },
+      {
+        "label": "EMA/HMPC: Anisi aetheroleum",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/anisi-aetheroleum"
+      },
+      {
+        "label": "Wikipedia: Anis",
+        "url": "https://de.wikipedia.org/wiki/Anis"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Anis-fleur.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Anis-fleur.jpg"
+  },
+  "pimpinella-saxifraga": {
+    "useCase": "Verwendet wird die Wurzel (Pimpinellae radix), die ätherisches Öl enthält. Volksmedizinisch wird sie als schleimlösendes Mittel bei Husten sowie zum Gurgeln bei Entzündungen im Mund- und Rachenraum eingesetzt. Eine Wirksamkeit ist nicht durch Studien belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Mund & Rachen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Kleine Bibernelle",
+        "url": "https://de.wikipedia.org/wiki/Kleine_Bibernelle"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/d/d9/20150705Pimpinella_saxifraga1.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:20150705Pimpinella_saxifraga1.jpg"
+  },
+  "piper-auritum": {
+    "useCase": "Die Blätter (Hoja santa) sind in Mexiko ein Gewürz. In der mexikanischen Volksmedizin dienen sie äußerlich zur Wundbehandlung und innerlich gegen Fieber und Durchfall. Eine Wirksamkeit ist nicht belegt; die Blätter enthalten Safrol, das als krebserregend gilt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Haut & Wunden",
+      "Fieber",
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Mexikanischer Blattpfeffer",
+        "url": "https://de.wikipedia.org/wiki/Mexikanischer_Blattpfeffer"
+      }
+    ]
+  },
+  "piper-cubeba": {
+    "useCase": "Die getrockneten Früchte sind ein Gewürz. Volksheilkundlich werden sie als schleimlösendes Mittel bei Bronchitis und bei Entzündungen der Harnwege verwendet. Eine Wirksamkeit ist nicht durch moderne Studien belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Harnwege & Nieren"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Kubeben-Pfeffer",
+        "url": "https://de.wikipedia.org/wiki/Kubeben-Pfeffer"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/5/57/Piper_cubeba_muda.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Piper_cubeba_muda.jpg"
+  },
+  "plantago-lanceolata": {
+    "useCase": "Verwendet werden die Blätter (Plantaginis lanceolatae folium), die Schleimstoffe enthalten. Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel zur Linderung von Reizungen in Mund und Rachen mit trockenem Reizhusten an. Volksmedizinisch werden zerriebene frische Blätter auch bei Insektenstichen aufgelegt; das ist nicht belegt.",
+    "evidence": "traditionell",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Mund & Rachen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Plantaginis lanceolatae folium",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/plantaginis-lanceolatae-folium"
+      },
+      {
+        "label": "Wikipedia: Spitzwegerich",
+        "url": "https://de.wikipedia.org/wiki/Spitzwegerich"
+      }
+    ]
+  },
+  "plantago-major": {
+    "useCase": "Volksmedizinisch werden frische, zerriebene Blätter auf kleine Wunden und Insektenstiche gelegt, und der Saft wird bei Husten verwendet. Im Labor zeigen Inhaltsstoffe wie Aucubin entzündungshemmende Wirkungen. Eine Wirksamkeit beim Menschen ist nicht durch Studien belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Haut & Wunden",
+      "Atemwege & Erkältung"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Breitwegerich",
+        "url": "https://de.wikipedia.org/wiki/Breitwegerich"
+      }
+    ]
+  },
+  "plantago-ovata": {
+    "useCase": "Verwendet werden die Samen und vor allem deren Schalen (Flohsamenschalen), die stark quellen. Nach Bewertung der EMA ist ihre Wirksamkeit durch Studien belegt bei gewohnheitsmäßiger Verstopfung, wenn ein weicher Stuhl erwünscht ist (etwa bei Hämorrhoiden), beim Reizdarm mit Verstopfung und ergänzend zur Diät bei erhöhtem Cholesterin. Sie müssen mit reichlich Flüssigkeit und zeitversetzt zu anderen Medikamenten eingenommen werden.",
+    "evidence": "belegt",
+    "areas": [
+      "Verdauung & Magen",
+      "Herz & Kreislauf"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Plantaginis ovatae seminis tegumentum",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/plantaginis-ovatae-seminis-tegumentum"
+      },
+      {
+        "label": "EMA/HMPC: Plantaginis ovatae semen",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/plantaginis-ovatae-semen"
+      },
+      {
+        "label": "Wikipedia: Flohsamen",
+        "url": "https://de.wikipedia.org/wiki/Flohsamen"
+      }
+    ]
+  },
+  "potentilla-erecta": {
+    "useCase": "Verwendet wird der gerbstoffreiche Wurzelstock (Tormentillae rhizoma). Die EMA erkennt ihn als traditionelles pflanzliches Arzneimittel bei leichtem Durchfall und bei leichten Entzündungen der Mundschleimhaut an, nur für Erwachsene.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen",
+      "Mund & Rachen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Tormentillae rhizoma",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/tormentillae-rhizoma"
+      },
+      {
+        "label": "Wikipedia: Blutwurz",
+        "url": "https://de.wikipedia.org/wiki/Blutwurz"
+      }
+    ]
+  },
+  "prunella-vulgaris": {
+    "useCase": "Volksmedizinisch wird das Kraut zum Gurgeln bei Entzündungen im Mund und Rachen sowie äußerlich bei Wunden verwendet; in der chinesischen Medizin werden die Fruchtstände eingesetzt. Eine Wirksamkeit ist nicht durch klinische Studien belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Mund & Rachen",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Kleine Braunelle",
+        "url": "https://de.wikipedia.org/wiki/Kleine_Braunelle"
+      }
+    ]
+  },
+  "prunus-spinosa": {
+    "useCase": "Die Früchte werden nach dem ersten Frost zu Saft, Mus oder Likör verarbeitet. In der historischen Heilkunde wurden Blüten und Früchte vor allem bei Durchfall, Blasenbeschwerden und als Stärkungsmittel eingesetzt; die Früchte enthalten Gerbstoffe. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Schlehdorn",
+        "url": "https://de.wikipedia.org/wiki/Schlehdorn"
+      }
+    ]
+  },
+  "ptelea-trifoliata": {
+    "useCase": "Die bittere Rinde wurde in der Kräutermedizin nordamerikanischer Ureinwohner verwendet; heute wird die Kleeulme nur noch in der Homöopathie genutzt. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Kleeulme",
+        "url": "https://de.wikipedia.org/wiki/Kleeulme"
+      }
+    ]
+  },
+  "pulicaria-dysenterica": {
+    "useCase": "Das Kraut wurde früher gegen Ruhr (Dysenterie) eingesetzt, worauf der Name „Ruhrwurz“ zurückgeht; die Blüten dienten auch zur Verfälschung von Arnika. Im Labor zeigt es eine antibakterielle Wirkung. Heute hat es keine medizinische Bedeutung.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Großes Flohkraut",
+        "url": "https://de.wikipedia.org/wiki/Großes_Flohkraut"
+      }
+    ]
+  },
+  "pulmonaria-officinalis": {
+    "useCase": "Das Kraut enthält Schleimstoffe, Gerbstoffe und Kieselsäure. Volksmedizinisch wird es, wie der Name andeutet, bei Husten und Erkrankungen der Atemwege verwendet. Eine Wirksamkeit ist nicht durch Studien belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Atemwege & Erkältung"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Geflecktes Lungenkraut",
+        "url": "https://de.wikipedia.org/wiki/Geflecktes_Lungenkraut"
+      }
+    ]
+  },
+  "pulsatilla-vulgaris": {
+    "useCase": "Die frische Pflanze ist giftig und reizt die Haut stark. In der Volksmedizin wurde sie deshalb kaum verwendet; heute wird sie nur noch in der Homöopathie genutzt. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Gewöhnliche Kuhschelle",
+        "url": "https://de.wikipedia.org/wiki/Gewöhnliche_Kuhschelle"
+      }
+    ]
+  },
+  "quassia-amara": {
+    "useCase": "Holz und Rinde enthalten den stark bitteren Stoff Quassin. Sie werden als Bittermittel bei Appetitlosigkeit und Verdauungsbeschwerden verwendet und außerdem als natürliches Insektenmittel („Fliegenholz“). Eine Wirksamkeit bei Verdauungsbeschwerden ist nicht durch moderne Studien belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Quassia amara",
+        "url": "https://de.wikipedia.org/wiki/Quassia_amara"
+      }
+    ]
+  },
+  "rhamnus-prinoides": {
+    "useCase": "Im südlichen Afrika werden Zweige traditionell als Schutzzauber verwendet, und Früchte und Blätter werden kräutermedizinisch bei verschiedenen Krankheiten eingenommen. In Äthiopien dienen die Blätter (Gesho) zum Würzen von Honigwein und Bier. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Afrikanischer Faulbaum",
+        "url": "https://de.wikipedia.org/wiki/Afrikanischer_Faulbaum"
+      }
+    ]
+  },
+  "rheum-rhaponticum": {
+    "useCase": "Verwendet wird die Wurzel, die östrogenähnliche Pflanzenstoffe (Hydroxystilbene) enthält. Ein Spezialextrakt ist in Deutschland zur Behandlung von Wechseljahresbeschwerden zugelassen; mehrere kontrollierte Studien zeigten eine Linderung von Hitzewallungen. Anders als andere Rhabarberarten wirkt die Wurzel nicht abführend.",
+    "evidence": "belegt",
+    "areas": [
+      "Frauenheilkunde"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Rhapontik-Rhabarber",
+        "url": "https://de.wikipedia.org/wiki/Rhapontik-Rhabarber"
+      }
+    ]
+  },
+  "rhodiola-rosea": {
+    "useCase": "Verwendet werden Wurzel und Wurzelstock. Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel zur vorübergehenden Linderung von Stresssymptomen wie Müdigkeit und Schwächegefühl an, nur für Erwachsene. Weitere zugeschriebene Wirkungen, etwa auf Gedächtnis und Konzentration, sind nicht ausreichend belegt.",
+    "evidence": "traditionell",
+    "areas": [
+      "Nerven, Schlaf & Psyche"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Rhodiolae roseae rhizoma et radix",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/rhodiolae-roseae-rhizoma-et-radix"
+      },
+      {
+        "label": "Wikipedia: Rosenwurz",
+        "url": "https://de.wikipedia.org/wiki/Rosenwurz"
+      }
+    ]
+  },
+  "ricinus-communis": {
+    "useCase": "Verwendet wird das aus den Samen gepresste Rizinusöl. Nach Bewertung der EMA ist es zur kurzfristigen Anwendung bei gelegentlicher Verstopfung belegt, nur für Erwachsene und höchstens eine Woche ohne ärztliche Aufsicht. Die Samen selbst sind wegen des Eiweißgifts Rizin stark giftig; im Öl ist es nicht enthalten.",
+    "evidence": "belegt",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Ricini oleum",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/ricini-oleum"
+      },
+      {
+        "label": "Wikipedia: Ricinus communis",
+        "url": "https://de.wikipedia.org/wiki/Ricinus_communis"
+      }
+    ]
+  },
+  "rosa-pendulina": {
+    "useCase": "Die Hagebutten werden ähnlich wie die der Hundsrose verwendet. Sie sind reich an Vitamin C und werden volksheilkundlich bei erhöhtem Bedarf, etwa bei Erkältungen, als Tee oder Mus eingenommen. Eine darüber hinausgehende Heilwirkung ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Atemwege & Erkältung"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Gebirgs-Rose",
+        "url": "https://de.wikipedia.org/wiki/Gebirgs-Rose"
+      }
+    ]
+  },
+  "rosmarinus-officinalis": {
+    "useCase": "Verwendet werden die Blätter (Rosmarini folium) und das ätherische Öl. Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel an: innerlich bei Verdauungsbeschwerden und leichten Krämpfen im Magen-Darm-Bereich, äußerlich (etwa als Badezusatz) unterstützend bei leichten Muskel- und Gelenkschmerzen und leichten Durchblutungsstörungen. Zu hohe Dosen können Krämpfe auslösen; in der Schwangerschaft wird von einer Anwendung abgeraten.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen",
+      "Krämpfe",
+      "Rheuma, Gelenke & Schmerzen",
+      "Herz & Kreislauf"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Rosmarini folium",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/rosmarini-folium"
+      },
+      {
+        "label": "EMA/HMPC: Rosmarini aetheroleum",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/rosmarini-aetheroleum"
+      },
+      {
+        "label": "Wikipedia: Rosmarin",
+        "url": "https://de.wikipedia.org/wiki/Rosmarin"
+      }
+    ]
+  },
+  "rubus-chamaemorus": {
+    "useCase": "Die Beeren sind ein Lebensmittel und reich an Vitamin C; früher dienten sie Seeleuten im Norden zur Vorbeugung von Skorbut. Die gerbstoffhaltigen Blätter werden volksmedizinisch bei Durchfall verwendet. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Moltebeere",
+        "url": "https://de.wikipedia.org/wiki/Moltebeere"
+      }
+    ]
+  },
+  "rubus-odoratus": {
+    "useCase": "Einige nordamerikanische Ureinwohner verwendeten Früchte, Blätter und Wurzeln unter anderem bei Husten, Durchfall und Zahnschmerzen. In Europa wird die Zimt-Himbeere vor allem als Zierpflanze angebaut. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Zimt-Himbeere",
+        "url": "https://de.wikipedia.org/wiki/Zimt-Himbeere"
+      }
+    ]
+  },
+  "rumex-alpinus": {
+    "useCase": "Die Wurzel wurde im Mittelalter als einheimischer Ersatz für die abführende Rhabarberwurzel verwendet („Mönchsrhabarber“), die Blätter dienten als Viehfutter und Notgemüse. Heute hat der Alpen-Ampfer keine medizinische Bedeutung.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Alpen-Ampfer",
+        "url": "https://de.wikipedia.org/wiki/Alpen-Ampfer"
+      }
+    ]
+  },
+  "rheum-palmatum": {
+    "useCase": "Verwendet werden Wurzel und Wurzelstock (Rhei radix), die abführend wirkende Anthrachinone enthalten. Nach Bewertung der EMA ist die Rhabarberwurzel zur kurzfristigen Anwendung bei gelegentlicher Verstopfung belegt, ab 12 Jahren und höchstens eine Woche lang.",
+    "evidence": "belegt",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Rhei radix",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/rhei-radix"
+      },
+      {
+        "label": "Wikipedia: Rheum palmatum",
+        "url": "https://de.wikipedia.org/wiki/Rheum_palmatum"
+      }
+    ]
+  },
+  "rosa-damascena": {
+    "useCase": "Verwendet werden die Blütenblätter; aus ihnen werden außerdem Rosenöl und Rosenwasser gewonnen. Die EMA erkennt Rosenblüten als traditionelles pflanzliches Arzneimittel bei leichten Entzündungen der Haut und der Mund- und Rachenschleimhaut an. Weitere Wirkungen, etwa in der Aromatherapie, sind nicht belegt.",
+    "evidence": "traditionell",
+    "areas": [
+      "Haut & Wunden",
+      "Mund & Rachen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Rosae flos",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/rosae-flos"
+      },
+      {
+        "label": "Wikipedia: Rosa damascena",
+        "url": "https://de.wikipedia.org/wiki/Rosa_damascena"
+      }
+    ]
+  },
+  "salvadora-persica": {
+    "useCase": "Zweige und Wurzeln werden als natürliche Zahnbürste (Miswak) gekaut. Studien zeigen, dass sie Zahnbeläge ähnlich gut entfernen können wie eine Zahnbürste; zusätzlich wirken Inhaltsstoffe im Labor antibakteriell. Eine darüber hinausgehende Heilwirkung ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Mund & Rachen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Zahnbürstenbaum",
+        "url": "https://de.wikipedia.org/wiki/Zahnbürstenbaum"
+      }
+    ]
+  },
+  "salvia-miltiorrhiza": {
+    "useCase": "In der traditionellen chinesischen Medizin wird die Wurzel (Danshen) vor allem bei Herz-Kreislauf-Erkrankungen eingesetzt. Die EMA konnte keine Monographie erstellen, weil die Daten nicht ausreichen. Zusammen mit gerinnungshemmenden Medikamenten wie Warfarin kann sie das Blutungsrisiko erhöhen.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Herz & Kreislauf"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Salviae miltiorrhizae radix et rhizoma",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/salviae-miltiorrhizae-radix-et-rhizoma"
+      },
+      {
+        "label": "Wikipedia: Rotwurzel-Salbei",
+        "url": "https://de.wikipedia.org/wiki/Rotwurzel-Salbei"
+      }
+    ]
+  },
+  "salvia-officinalis": {
+    "useCase": "Verwendet werden die Blätter (Salviae officinalis folium). Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel an bei Entzündungen im Mund und Rachen, bei leichten Verdauungsbeschwerden, bei übermäßigem Schwitzen sowie äußerlich bei leichten Hautentzündungen. Das ätherische Öl enthält giftiges Thujon; für das Öl allein hat die EMA keine Monographie erstellt, und Salbeitee sollte nicht dauerhaft getrunken werden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Mund & Rachen",
+      "Verdauung & Magen",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Salviae officinalis folium",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/salviae-officinalis-folium"
+      },
+      {
+        "label": "EMA/HMPC: Salviae officinalis aetheroleum",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/salviae-officinalis-aetheroleum"
+      },
+      {
+        "label": "Wikipedia: Echter Salbei",
+        "url": "https://de.wikipedia.org/wiki/Echter_Salbei"
+      }
+    ]
+  },
+  "salvia-sclarea": {
+    "useCase": "Aus den Blütenständen wird ein ätherisches Öl gewonnen, das vor allem in Parfüms und in der Aromatherapie verwendet wird, etwa zur Entspannung und bei Menstruationsbeschwerden. Die Forschung dazu befindet sich in einem frühen Stadium; eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Muskatellersalbei",
+        "url": "https://de.wikipedia.org/wiki/Muskatellersalbei"
+      }
+    ]
+  },
+  "sambucus-nigra": {
+    "useCase": "Verwendet werden vor allem die Blüten (Sambuci flos). Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel zur Linderung beginnender Erkältungssymptome an. Für die Beeren konnte die EMA keine Monographie erstellen; sie sind roh leicht giftig und müssen vor dem Verzehr erhitzt werden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Atemwege & Erkältung"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Sambuci flos",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/sambuci-flos"
+      },
+      {
+        "label": "EMA/HMPC: Sambuci fructus",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/sambuci-fructus"
+      },
+      {
+        "label": "Wikipedia: Schwarzer Holunder",
+        "url": "https://de.wikipedia.org/wiki/Schwarzer_Holunder"
+      }
+    ]
+  },
+  "sanguisorba-officinalis": {
+    "useCase": "Wurzel und Kraut sind reich an Gerbstoffen. Volksmedizinisch werden sie, wie der Name (lateinisch „Blut aufsaugen“) andeutet, zur Blutstillung sowie bei Durchfall eingesetzt. Eine Wirksamkeit ist nicht durch klinische Studien belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Großer Wiesenknopf",
+        "url": "https://de.wikipedia.org/wiki/Großer_Wiesenknopf"
+      }
+    ]
+  },
+  "satureja-hortensis": {
+    "useCase": "Bohnenkraut ist vor allem ein Gewürz, besonders zu Hülsenfrüchten. Volksmedizinisch wird es bei Blähungen und Verdauungsbeschwerden verwendet. Das ätherische Öl mit Carvacrol wirkt im Labor antibakteriell; eine Wirksamkeit beim Menschen ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Sommer-Bohnenkraut",
+        "url": "https://de.wikipedia.org/wiki/Sommer-Bohnenkraut"
+      }
+    ]
+  },
+  "saussurea-costus": {
+    "useCase": "Die Wurzel wird im Ayurveda und in der chinesischen Medizin vor allem bei Verdauungsbeschwerden und Atemwegserkrankungen eingesetzt; ihr Öl dient auch als Duftstoff. Eine Wirksamkeit ist nicht belegt. Die Pflanze ist durch Übersammlung gefährdet und international geschützt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen",
+      "Atemwege & Erkältung"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Indische Kostuswurzel",
+        "url": "https://de.wikipedia.org/wiki/Indische_Kostuswurzel"
+      }
+    ]
+  },
+  "schisandra-chinensis": {
+    "useCase": "In der chinesischen Heilkunde werden die Beeren als Stärkungsmittel und bei sehr vielen Beschwerden eingesetzt, unter anderem bei Schlaflosigkeit und Lebererkrankungen. Kleine Studien deuten auf eine leistungssteigernde und leberschützende Wirkung hin. Für die meisten genannten Anwendungen gibt es keine belastbaren Belege.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Nerven, Schlaf & Psyche",
+      "Leber & Galle"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Chinesisches Spaltkörbchen",
+        "url": "https://de.wikipedia.org/wiki/Chinesisches_Spaltkörbchen"
+      }
+    ]
+  },
+  "scutellaria-baicalensis": {
+    "useCase": "Die Wurzel gehört zu den meistverwendeten Heilpflanzen der traditionellen chinesischen Medizin, vor allem bei Entzündungen und fieberhaften Infekten. Im Labor wirken Inhaltsstoffe wie Baicalin entzündungshemmend und antibakteriell. Eine Wirksamkeit beim Menschen ist nicht belegt; es gibt Berichte über Leberschäden durch Präparate.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Entzündungen & Infektionen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Baikal-Helmkraut",
+        "url": "https://de.wikipedia.org/wiki/Baikal-Helmkraut"
+      }
+    ]
+  },
+  "sechium-edule": {
+    "useCase": "Die Frucht (Chayote) ist ein Gemüse. In der traditionellen Pflanzenheilkunde Lateinamerikas wird aus den Blättern ein Tee bei Nierensteinen zubereitet. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Harnwege & Nieren"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Chayote",
+        "url": "https://de.wikipedia.org/wiki/Chayote"
+      }
+    ]
+  },
+  "senegalia-catechu": {
+    "useCase": "Aus dem Kernholz wird Catechu gewonnen, ein gerbstoffreicher Extrakt. Im Ayurveda wird er bei Durchfall sowie zum Gurgeln bei Entzündungen im Mund und Rachen eingesetzt. Eine Wirksamkeit ist nicht durch moderne Studien belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen",
+      "Mund & Rachen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Gerber-Akazie",
+        "url": "https://de.wikipedia.org/wiki/Gerber-Akazie"
+      }
+    ]
+  },
+  "senegalia-senegal": {
+    "useCase": "Der Baum liefert Gummi arabicum, das als Verdickungsmittel (E 414) in Lebensmitteln und Arzneimitteln dient. Pharmazeutisch wird es als Hilfsstoff und in Lutschpastillen verwendet, die die Rachenschleimhaut beruhigen sollen. Eine eigenständige Heilwirkung ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Mund & Rachen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Gummiarabikumbaum",
+        "url": "https://de.wikipedia.org/wiki/Gummiarabikumbaum"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Acacia_Senegalia_%2851876192447%29.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Acacia_Senegalia_(51876192447).jpg"
+  },
+  "senna-alexandrina": {
+    "useCase": "Verwendet werden die Blätter und Früchte (Sennesblätter, Sennesschoten), die abführend wirkende Anthranoide enthalten. Nach Bewertung der EMA sind sie zur kurzfristigen Anwendung bei gelegentlicher Verstopfung belegt, ab 12 Jahren und höchstens eine Woche lang. Dauerhafte Einnahme kann den Darm schädigen und zu Kaliummangel führen.",
+    "evidence": "belegt",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Sennae folium",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/sennae-folium"
+      },
+      {
+        "label": "EMA/HMPC: Sennae fructus",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/sennae-fructus"
+      },
+      {
+        "label": "Wikipedia: Alexandrinische Senna",
+        "url": "https://de.wikipedia.org/wiki/Alexandrinische_Senna"
+      }
+    ]
+  },
+  "sigesbeckia-orientalis": {
+    "useCase": "In der traditionellen chinesischen Medizin wird das Kraut (Xi Xian Cao) bei rheumatischen Gelenkbeschwerden eingesetzt; außerdem wird es volksmedizinisch äußerlich auf Wunden und bei Hautproblemen verwendet. Eine Wirksamkeit ist durch klinische Studien nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Rheuma, Gelenke & Schmerzen",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia (en): Sigesbeckia orientalis",
+        "url": "https://en.wikipedia.org/wiki/Sigesbeckia_orientalis"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/0/04/Sigesbeckia_orientalis_flowers_03.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Sigesbeckia_orientalis_flowers_03.jpg"
+  },
+  "silybum-marianum": {
+    "useCase": "Verwendet werden die Früchte (Silybi mariani fructus), die den Wirkstoffkomplex Silymarin enthalten. Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel bei Verdauungsbeschwerden mit Völlegefühl und zur Unterstützung der Leberfunktion an, nachdem ernste Erkrankungen ärztlich ausgeschlossen wurden. Bei Lebererkrankungen ist eine Wirksamkeit nicht ausreichend belegt. Der isolierte Wirkstoff Silibinin wird in der Klinik bei Knollenblätterpilzvergiftungen eingesetzt.",
+    "evidence": "traditionell",
+    "areas": [
+      "Leber & Galle",
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Silybi mariani fructus",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/silybi-mariani-fructus"
+      },
+      {
+        "label": "Wikipedia: Mariendistel",
+        "url": "https://de.wikipedia.org/wiki/Mariendistel"
+      }
+    ]
+  },
+  "siraitia-grosvenorii": {
+    "useCase": "Die Frucht (Mönchsfrucht) wird heute vor allem als kalorienfreies Süßungsmittel verwendet. In der traditionellen chinesischen Medizin dient sie als Tee bei Husten und Halsschmerzen. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Atemwege & Erkältung"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Luo Han Guo",
+        "url": "https://de.wikipedia.org/wiki/Luo_Han_Guo"
+      }
+    ]
+  },
+  "sisymbrium-officinale": {
+    "useCase": "Verwendet wird das Kraut (Sisymbrii officinalis herba). Die EMA erkennt es als traditionelles pflanzliches Arzneimittel bei Heiserkeit und Halsschmerzen an, etwa in Form von Lutschtabletten. Daher stammt der alte Name „Sängerkraut“.",
+    "evidence": "traditionell",
+    "areas": [
+      "Mund & Rachen",
+      "Atemwege & Erkältung"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Sisymbrii officinalis herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/sisymbrii-officinalis-herba"
+      },
+      {
+        "label": "Wikipedia: Weg-Rauke",
+        "url": "https://de.wikipedia.org/wiki/Weg-Rauke"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Weg-Rauke_Passau.JPG",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Weg-Rauke_Passau.JPG"
+  },
+  "smallanthus-sonchifolius": {
+    "useCase": "Die Knollen (Yacón) sind ein Lebensmittel aus den Anden. Sie enthalten viel Fructooligosaccharide, die nur wenig verdaut werden und als Ballaststoff die Darmflora fördern; Yaconsirup wird deshalb als Zuckerersatz verwendet. Eine Wirksamkeit bei Verstopfung oder Diabetes ist nur in kleinen Studien untersucht und nicht ausreichend belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen",
+      "Diabetes"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Yacón",
+        "url": "https://de.wikipedia.org/wiki/Yac%C3%B3n"
+      }
+    ]
+  },
+  "solidago-virgaurea": {
+    "useCase": "Verwendet wird das blühende Kraut (Solidaginis virgaureae herba). Die EMA erkennt es als traditionelles pflanzliches Arzneimittel an, um bei leichten Beschwerden der Harnwege die Harnmenge zu erhöhen und die Harnwege durchzuspülen. Dabei soll reichlich getrunken werden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Harnwege & Nieren"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Solidaginis virgaureae herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/solidaginis-virgaureae-herba"
+      },
+      {
+        "label": "Wikipedia: Gewöhnliche Goldrute",
+        "url": "https://de.wikipedia.org/wiki/Gewöhnliche_Goldrute"
+      }
+    ]
+  },
+  "sorbus-aucuparia": {
+    "useCase": "Die Beeren sind roh wegen der Parasorbinsäure schwer verträglich, gekocht aber essbar und reich an Vitamin C; früher dienten sie zur Vorbeugung von Skorbut. Heute werden sie vor allem zu Marmelade und Schnaps verarbeitet. Eine darüber hinausgehende Heilwirkung ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Vogelbeere",
+        "url": "https://de.wikipedia.org/wiki/Vogelbeere"
+      }
+    ]
+  },
+  "stellaria-media": {
+    "useCase": "Die jungen Triebe werden als Wildgemüse und Salat gegessen und sind reich an Vitamin C. Volksmedizinisch wird das Kraut äußerlich als Umschlag oder Salbe bei juckender Haut und kleinen Wunden verwendet. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Gewöhnliche Vogelmiere",
+        "url": "https://de.wikipedia.org/wiki/Gewöhnliche_Vogelmiere"
+      }
+    ]
+  },
+  "stevia-rebaudiana": {
+    "useCase": "Die Blätter enthalten Steviolglykoside, die rund 300-mal süßer sind als Zucker und als Süßungsmittel (E 960) zugelassen sind. Damit lässt sich Zucker ersetzen, etwa bei Diabetes oder zur Kalorienreduktion. Eine eigene Heilwirkung, etwa auf Blutdruck oder Blutzucker, ist nicht ausreichend belegt.",
+    "evidence": "volksmedizin",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Stevia rebaudiana",
+        "url": "https://de.wikipedia.org/wiki/Stevia_rebaudiana"
+      }
+    ]
+  },
+  "symphytum-officinale": {
+    "useCase": "Verwendet wird die Wurzel (Symphyti radix), nur äußerlich als Salbe oder Umschlag. Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel bei leichten Verstauchungen und Prellungen an, nur für Erwachsene und höchstens zehn Tage lang. Innerlich darf Beinwell wegen der leberschädigenden Pyrrolizidinalkaloide nicht angewendet werden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Rheuma, Gelenke & Schmerzen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Symphyti radix",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/symphyti-radix"
+      },
+      {
+        "label": "Wikipedia: Echter Beinwell",
+        "url": "https://de.wikipedia.org/wiki/Echter_Beinwell"
+      }
+    ]
+  },
+  "tanacetum-balsamita": {
+    "useCase": "In der Naturheilkunde wird ein Tee aus den Blättern gegen krampfartige Magen-Darm-Beschwerden und Blähungen angeboten. In der Medizin wird die Frauenminze nicht mehr eingesetzt; eine Wirksamkeit ist nicht belegt. Heute dient sie vor allem als Duftpflanze.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Frauenminze",
+        "url": "https://de.wikipedia.org/wiki/Frauenminze"
+      }
+    ]
+  },
+  "tanacetum-parthenium": {
+    "useCase": "Verwendet wird das Kraut (Tanaceti parthenii herba). Die EMA erkennt es als traditionelles pflanzliches Arzneimittel zur Vorbeugung von Migräne an, nachdem ernste Ursachen ärztlich ausgeschlossen wurden; es muss dafür meist über zwei Monate eingenommen werden. In der Schwangerschaft darf es nicht angewendet werden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Kopfschmerzen & Migräne"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Tanaceti parthenii herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/tanaceti-parthenii-herba"
+      },
+      {
+        "label": "Wikipedia: Mutterkraut",
+        "url": "https://de.wikipedia.org/wiki/Mutterkraut"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Feverfew.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Feverfew.jpg"
+  },
+  "tanacetum-vulgare": {
+    "useCase": "Rainfarn wurde früher gegen Wurmerkrankungen eingesetzt. Schon wenige Gramm verursachen wegen des enthaltenen Thujons Vergiftungen; heute stehen besser verträgliche Wurmmittel zur Verfügung. Die Pflanze wird deshalb medizinisch nicht mehr verwendet.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Rainfarn",
+        "url": "https://de.wikipedia.org/wiki/Rainfarn"
+      }
+    ]
+  },
+  "taraxacum-sect-ruderalia": {
+    "useCase": "Verwendet werden Wurzel und Kraut (Taraxaci radix cum herba) sowie die Blätter. Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel an, um bei leichten Beschwerden der Harnwege die Harnmenge zu erhöhen, sowie bei leichten Verdauungsbeschwerden mit Völlegefühl und bei vorübergehender Appetitlosigkeit. Die jungen Blätter werden auch als Salat gegessen.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen",
+      "Harnwege & Nieren"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Taraxaci radix cum herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/taraxaci-radix-cum-herba"
+      },
+      {
+        "label": "EMA/HMPC: Taraxaci folium",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/taraxaci-folium"
+      },
+      {
+        "label": "EMA/HMPC: Taraxaci officinalis radix",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/taraxaci-officinalis-radix-0"
+      },
+      {
+        "label": "Wikipedia: Gewöhnlicher Löwenzahn",
+        "url": "https://de.wikipedia.org/wiki/Gewöhnlicher_Löwenzahn"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/0/06/Maskros_2.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Maskros_2.jpg"
+  },
+  "terminalia-catappa": {
+    "useCase": "Die Samen (Katappennüsse) sind essbar. Der Rinde werden volksmedizinisch Wirkungen gegen Durchfall und Magenkrämpfe zugeschrieben; die gerbstoffreichen Blätter werden in der Aquaristik genutzt. Eine Wirksamkeit beim Menschen ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Katappenbaum",
+        "url": "https://de.wikipedia.org/wiki/Katappenbaum"
+      }
+    ]
+  },
+  "teucrium-chamaedrys": {
+    "useCase": "Gamander wurde früher bei Fieber und Gicht verwendet. Nachdem Tee aus der Pflanze zur Gewichtsreduktion zu schweren Leberschäden geführt hat, wird heute von jeder Anwendung abgeraten.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Edel-Gamander",
+        "url": "https://de.wikipedia.org/wiki/Edel-Gamander"
+      }
+    ]
+  },
+  "teucrium-scorodonia": {
+    "useCase": "Regional wurde der Salbei-Gamander ähnlich wie Salbei als Wundmittel verwendet. Heute wird er nur noch in der Homöopathie genutzt; eine Wirksamkeit ist nicht belegt. Verwandte Gamander-Arten können die Leber schädigen.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Salbei-Gamander",
+        "url": "https://de.wikipedia.org/wiki/Salbei-Gamander"
+      }
+    ]
+  },
+  "thuja-occidentalis": {
+    "useCase": "Alle Pflanzenteile sind giftig, vor allem wegen des Thujons im ätherischen Öl. Zubereitungen wurden früher in der Volksmedizin und in Präparaten zur Stärkung der Abwehrkräfte verwendet; heute wird der Lebensbaum fast nur noch in der Homöopathie, etwa gegen Warzen, genutzt. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Abendländischer Lebensbaum",
+        "url": "https://de.wikipedia.org/wiki/Abendländischer_Lebensbaum"
+      }
+    ]
+  },
+  "thymus-vulgaris": {
+    "useCase": "Verwendet werden das Kraut (Thymi herba) und das ätherische Öl. Die EMA erkennt beide als traditionelles pflanzliches Arzneimittel bei Husten mit Auswurf im Rahmen einer Erkältung an; das Öl auch äußerlich oder als Badezusatz bei Erkältungssymptomen. Thymian ist häufig mit Efeu oder Primel in Hustensäften kombiniert.",
+    "evidence": "traditionell",
+    "areas": [
+      "Atemwege & Erkältung"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Thymi herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/thymi-herba"
+      },
+      {
+        "label": "EMA/HMPC: Thymi aetheroleum",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/thymi-aetheroleum"
+      },
+      {
+        "label": "Wikipedia: Echter Thymian",
+        "url": "https://de.wikipedia.org/wiki/Echter_Thymian"
+      }
+    ]
+  },
+  "tilia-platyphyllos": {
+    "useCase": "Verwendet werden die Blüten (Tiliae flos) von Sommer- und Winterlinde. Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel zur Linderung von Erkältungssymptomen und bei leichten Stresssymptomen an. Die oft genannte schweißtreibende Wirkung ist durch Studien kaum gestützt.",
+    "evidence": "traditionell",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Nerven, Schlaf & Psyche"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Tiliae flos",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/tiliae-flos"
+      },
+      {
+        "label": "Wikipedia: Sommerlinde",
+        "url": "https://de.wikipedia.org/wiki/Sommerlinde"
+      }
+    ]
+  },
+  "trachyspermum-ammi": {
+    "useCase": "Die Früchte (Ajowan) sind ein Gewürz der indischen Küche und enthalten viel Thymol. In der indischen Volksmedizin werden sie bei Verdauungsbeschwerden und Blähungen sowie bei Husten eingesetzt. Eine Wirksamkeit ist nicht durch klinische Studien belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Verdauung & Magen",
+      "Atemwege & Erkältung"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Ajowan",
+        "url": "https://de.wikipedia.org/wiki/Ajowan"
+      }
+    ]
+  },
+  "trigonella-foenum-graecum": {
+    "useCase": "Verwendet werden die Samen (Trigonellae foenugraeci semen). Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel an: innerlich bei vorübergehender Appetitlosigkeit und äußerlich als Umschlag bei leichten Hautentzündungen. Eine blutzuckersenkende Wirkung wird untersucht, ist aber nicht ausreichend belegt.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Trigonellae foenugraeci semen",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/trigonellae-foenugraeci-semen"
+      },
+      {
+        "label": "Wikipedia: Bockshornklee",
+        "url": "https://de.wikipedia.org/wiki/Bockshornklee"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Blankenburg%2C_Kloster_Michaelstein%2C_der_Klostergarten%2C_Bockshornklee.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Blankenburg,_Kloster_Michaelstein,_der_Klostergarten,_Bockshornklee.jpg"
+  },
+  "turnera-diffusa": {
+    "useCase": "Die Blätter werden in Mexiko als Tee oder Likör getrunken, traditionell vor allem als Aphrodisiakum sowie bei Erkältungen. Eine Wirksamkeit ist durch klinische Studien nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Damiana",
+        "url": "https://de.wikipedia.org/wiki/Damiana"
+      }
+    ]
+  },
+  "tussilago-farfara": {
+    "useCase": "Die Blätter gehören zu den ältesten Hustenmitteln und enthalten reizlindernde Schleimstoffe. Die Pflanze enthält jedoch leberschädigende und möglicherweise krebserregende Pyrrolizidinalkaloide. Wild gesammelter Huflattich sollte daher nicht verwendet werden; in Apotheken gibt es allenfalls spezielle, alkaloidfreie Züchtungen.",
+    "evidence": "keine",
+    "areas": [
+      "Atemwege & Erkältung"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Huflattich",
+        "url": "https://de.wikipedia.org/wiki/Huflattich"
+      }
+    ]
+  },
+  "uncaria-tomentosa": {
+    "useCase": "In Peru wird die Rinde volksmedizinisch bei Entzündungen und Gelenkbeschwerden verwendet und als Mittel zur Stärkung des Immunsystems angeboten. Im Labor beeinflussen Inhaltsstoffe Immunzellen. Die EMA konnte keine Monographie erstellen, weil die Daten nicht ausreichen.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Rheuma, Gelenke & Schmerzen"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Uncariae tomentosae cortex",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/uncariae-tomentosae-cortex"
+      },
+      {
+        "label": "Wikipedia: Katzenkralle",
+        "url": "https://de.wikipedia.org/wiki/Katzenkralle"
+      }
+    ],
+    "picture": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Corteza_y_espina_curva_de_u%C3%B1a_de_gato_%28Uncaria_tomentosa%29.jpg",
+    "pictureSource": "https://commons.wikimedia.org/wiki/File:Corteza_y_espina_curva_de_u%C3%B1a_de_gato_(Uncaria_tomentosa).jpg"
+  },
+  "urtica-dioica": {
+    "useCase": "Verwendet werden Blätter bzw. Kraut und die Wurzel. Die EMA erkennt Kraut und Blätter als traditionelles pflanzliches Arzneimittel an, um bei leichten Beschwerden der Harnwege die Harnmenge zu erhöhen, sowie bei leichten Gelenkschmerzen; das Kraut zusätzlich bei fettiger Haut. Die Wurzel ist traditionell bei Beschwerden beim Wasserlassen infolge einer gutartigen Prostatavergrößerung anerkannt, nachdem ernste Ursachen ärztlich ausgeschlossen wurden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Harnwege & Nieren",
+      "Rheuma, Gelenke & Schmerzen",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Urticae folium",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/urticae-folium"
+      },
+      {
+        "label": "EMA/HMPC: Urticae herba",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/urticae-herba"
+      },
+      {
+        "label": "EMA/HMPC: Urticae radix",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/urticae-radix"
+      },
+      {
+        "label": "Wikipedia: Große Brennnessel",
+        "url": "https://de.wikipedia.org/wiki/Große_Brennnessel"
+      }
+    ]
+  },
+  "vaccinium-myrtillus": {
+    "useCase": "Verwendet werden die Früchte. Die EMA erkennt getrocknete Heidelbeeren als traditionelles pflanzliches Arzneimittel bei leichtem Durchfall und leichten Entzündungen der Mundschleimhaut an. Frische Heidelbeeren sind traditionell bei schweren Beinen infolge leichter Durchblutungsstörungen anerkannt. Frische Beeren wirken bei Durchfall nicht stopfend.",
+    "evidence": "traditionell",
+    "areas": [
+      "Verdauung & Magen",
+      "Mund & Rachen",
+      "Herz & Kreislauf"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Myrtilli fructus siccus",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/myrtilli-fructus-siccus"
+      },
+      {
+        "label": "EMA/HMPC: Myrtilli fructus recens",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/myrtilli-fructus-recens"
+      },
+      {
+        "label": "Wikipedia: Heidelbeere",
+        "url": "https://de.wikipedia.org/wiki/Heidelbeere"
+      }
+    ]
+  },
+  "valeriana-officinalis": {
+    "useCase": "Verwendet wird die Wurzel (Valerianae radix). Nach Bewertung der EMA ist ein Trockenextrakt bei leichter nervöser Anspannung und bei Einschlafstörungen durch Studien belegt; andere Zubereitungen und das ätherische Öl sind traditionell bei leichten Stresssymptomen und als Einschlafhilfe anerkannt. Die Wirkung setzt oft erst nach zwei bis vier Wochen regelmäßiger Einnahme ein.",
+    "evidence": "belegt",
+    "areas": [
+      "Nerven, Schlaf & Psyche"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Valerianae radix",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/valerianae-radix"
+      },
+      {
+        "label": "EMA/HMPC: Valerianae aetheroleum",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/valerianae-aetheroleum"
+      },
+      {
+        "label": "Wikipedia: Echter Baldrian",
+        "url": "https://de.wikipedia.org/wiki/Echter_Baldrian"
+      }
+    ]
+  },
+  "verbena-officinalis": {
+    "useCase": "Dem Kraut wurden traditionell harntreibende, gallenflussfördernde und antirheumatische Wirkungen zugeschrieben. Es ist Bestandteil eines in Deutschland zugelassenen Kombinationspräparats bei Nasennebenhöhlenentzündung. Für das Eisenkraut allein ist eine Wirksamkeit nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia: Echtes Eisenkraut",
+        "url": "https://de.wikipedia.org/wiki/Echtes_Eisenkraut"
+      }
+    ]
+  },
+  "veronica-officinalis": {
+    "useCase": "Verwendet wird das blühende Kraut (Veronicae herba). Volksmedizinisch dient es als Tee bei Husten und Erkrankungen der Atemwege sowie äußerlich bei Hautbeschwerden. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Echter Ehrenpreis",
+        "url": "https://de.wikipedia.org/wiki/Echter_Ehrenpreis"
+      }
+    ]
+  },
+  "viola-odorata": {
+    "useCase": "Seit der Antike wird das Duftveilchen als Heilpflanze verwendet, volksmedizinisch vor allem als Hustensirup und äußerlich bei Ekzemen. Inhaltsstoffe wie Saponine und Schleimstoffe könnten eine reizlindernde Wirkung erklären. Durch klinische Studien belegt ist eine Wirksamkeit nicht.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Haut & Wunden"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Duftveilchen",
+        "url": "https://de.wikipedia.org/wiki/Duftveilchen"
+      }
+    ]
+  },
+  "vitex-agnus-castus": {
+    "useCase": "Verwendet werden die Früchte (Agni casti fructus). Nach Bewertung der EMA ist ein bestimmter Trockenextrakt bei prämenstruellem Syndrom (PMS) durch Studien belegt, bei Einnahme über drei Monate. Andere Zubereitungen sind traditionell bei leichten Beschwerden vor der Menstruation anerkannt.",
+    "evidence": "belegt",
+    "areas": [
+      "Frauenheilkunde"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Agni casti fructus",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/agni-casti-fructus"
+      },
+      {
+        "label": "Wikipedia: Mönchspfeffer",
+        "url": "https://de.wikipedia.org/wiki/Mönchspfeffer"
+      }
+    ]
+  },
+  "warburgia-salutaris": {
+    "useCase": "Die pfeffrig schmeckende Rinde wird im südlichen Afrika von traditionellen Heilern bei vielen Beschwerden eingesetzt, vor allem bei Erkältungen, Husten und Infektionen. Im Labor wirken Inhaltsstoffe antibakteriell und gegen Pilze. Durch klinische Studien belegt ist eine Wirksamkeit nicht; der Baum ist durch Übernutzung stark gefährdet.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Atemwege & Erkältung",
+      "Entzündungen & Infektionen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Warburgia salutaris",
+        "url": "https://de.wikipedia.org/wiki/Warburgia_salutaris"
+      }
+    ]
+  },
+  "crataegus-spec": {
+    "useCase": "Verwendet werden Blätter mit Blüten (Crataegi folium cum flore). Die EMA erkennt sie als traditionelles pflanzliches Arzneimittel bei vorübergehenden nervösen Herzbeschwerden wie Herzklopfen an, nachdem ernste Ursachen ärztlich ausgeschlossen wurden, sowie bei leichten Stresssymptomen. Eine Herzschwäche darf damit nicht selbst behandelt werden.",
+    "evidence": "traditionell",
+    "areas": [
+      "Herz & Kreislauf"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Crataegi folium cum flore",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/crataegi-folium-cum-flore"
+      },
+      {
+        "label": "Wikipedia: Weißdorne",
+        "url": "https://de.wikipedia.org/wiki/Weißdorne"
+      }
+    ]
+  },
+  "xanthium-sibiricum": {
+    "useCase": "In der traditionellen chinesischen Medizin werden die Früchte (Cang Er Zi) bei Nasennebenhöhlenentzündung und Kopfschmerzen eingesetzt. Früchte und Keimlinge sind giftig und können schwere Leberschäden verursachen. Eine Wirksamkeit ist nicht belegt.",
+    "evidence": "keine",
+    "areas": [],
+    "sources": [
+      {
+        "label": "Wikipedia (en): Xanthium strumarium",
+        "url": "https://en.wikipedia.org/wiki/Xanthium_strumarium"
+      }
+    ]
+  },
+  "xysmalobium-undulatum": {
+    "useCase": "Verwendet wird die Wurzel, die herzwirksame Glykoside enthält, die vor allem die Darmbewegung hemmen. Ein Uzara-Extrakt ist in Deutschland als Arzneimittel bei unspezifischem akutem Durchfall zugelassen. Er soll nicht zusammen mit herzwirksamen Medikamenten (Digitalis) eingenommen werden.",
+    "evidence": "belegt",
+    "areas": [
+      "Verdauung & Magen"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Uzara",
+        "url": "https://de.wikipedia.org/wiki/Uzara"
+      }
+    ]
+  },
+  "zingiber-officinale": {
+    "useCase": "Verwendet wird der Wurzelstock (Zingiberis rhizoma). Nach Bewertung der EMA ist Ingwerpulver zur Vorbeugung von Übelkeit und Erbrechen bei Reisekrankheit belegt; traditionell wird er außerdem bei leichten krampfartigen Magen-Darm-Beschwerden mit Blähungen angewendet. Weitere zugeschriebene Wirkungen, etwa bei Rheuma, sind nicht ausreichend belegt.",
+    "evidence": "belegt",
+    "areas": [
+      "Verdauung & Magen",
+      "Krämpfe"
+    ],
+    "sources": [
+      {
+        "label": "EMA/HMPC: Zingiberis rhizoma",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/zingiberis-rhizoma"
+      },
+      {
+        "label": "Wikipedia: Ingwer",
+        "url": "https://de.wikipedia.org/wiki/Ingwer"
+      }
+    ]
+  },
+  "ziziphus-jujuba": {
+    "useCase": "Die Früchte (Jujube, Chinesische Dattel) sind ein Lebensmittel. In der traditionellen chinesischen Medizin gelten sie als verdauungskräftigend und beruhigend, die Samen werden bei Schlafstörungen eingesetzt. Eine Wirksamkeit ist nicht durch klinische Studien belegt.",
+    "evidence": "volksmedizin",
+    "areas": [
+      "Nerven, Schlaf & Psyche"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Chinesische Jujube",
+        "url": "https://de.wikipedia.org/wiki/Chinesische_Jujube"
+      }
+    ]
+  }
+}
